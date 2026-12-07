@@ -251,6 +251,27 @@ const DNY_AI_PHOTOS = [
   },
 ];
 
+const INNOFORUM_PHOTOS = [
+  {
+    src: "/photos/news/innoforum/stanek-tym.webp",
+    width: 768,
+    height: 1024,
+    alt: {
+      cs: "Tým CTRL Europe u stánku na konferenci INNOFORUM 2026 v pražském DOXu",
+      en: "The CTRL Europe team at the stand at the INNOFORUM 2026 conference at DOX in Prague",
+    },
+  },
+  {
+    src: "/photos/news/innoforum/stanek-dva.webp",
+    width: 768,
+    height: 1024,
+    alt: {
+      cs: "Rozhovor u stánku CTRL Europe ve startupové zóně INNOFORUM 2026",
+      en: "A conversation at the CTRL Europe stand in the INNOFORUM 2026 startup zone",
+    },
+  },
+];
+
 const VIDENSKA_PHOTOS = [
   {
     src: "/photos/news/videnska/prednaska-produkt.webp",
@@ -263,7 +284,409 @@ const VIDENSKA_PHOTOS = [
   },
 ];
 
+const ERASMUS_FAKTICKY_PHOTOS = [
+  {
+    src: "/photos/news/erasmus-fakticky/skupina.webp",
+    width: 1024,
+    height: 473,
+    alt: {
+      cs: "Studenti v kruhu při skupinové práci na workshopu Erasmus+ s Fak(e)ticky",
+      en: "Students in a circle during group work at the Erasmus+ workshop with Fak(e)ticky",
+    },
+  },
+];
+
 export const NEWS = [
+  {
+    slug: "erasmus-fakticky",
+    date: "2026-12-07",
+    published: "2026-12-07",
+    cover: "/photos/news/erasmus-fakticky/cover.webp",
+    coverWidth: 631,
+    coverHeight: 473,
+    category: { cs: "Erasmus+", en: "Erasmus+" },
+    title: {
+      cs: "Týden v Evropě: naši studenti na Erasmu+ díky Fak(e)ticky",
+      en: "A week in Europe: our students on Erasmus+ thanks to Fak(e)ticky",
+    },
+    excerpt: {
+      cs: "Díky spolupráci s organizací Fak(e)ticky se naši studenti zúčastnili mezinárodního projektu Erasmus+. Týden s mladými lidmi z celé Evropy a ekonomika, která není jen teorie z učebnice.",
+      en: "Thanks to Fak(e)ticky, our students joined an international Erasmus+ project. A week with young people from across Europe, and economics that is more than a chapter in a textbook.",
+    },
+    meta: {
+      cs: {
+        title: "Týden v Evropě: naši studenti na Erasmu+ díky Fak(e)ticky | CTRL Europe",
+        description:
+          "Naši studenti strávili týden na mezinárodním projektu Erasmus+ díky Fak(e)ticky. Vlastní měna, nabídka a poptávka, digitální euro a noví kamarádi z celé Evropy.",
+        image: "/photos/news/erasmus-fakticky/cover.webp",
+      },
+      en: {
+        title: "A week in Europe: our students on Erasmus+ thanks to Fak(e)ticky | CTRL Europe",
+        description:
+          "Our students spent a week on an international Erasmus+ project thanks to Fak(e)ticky. Their own currency, supply and demand, the digital euro, and new friends from across Europe.",
+        image: "/photos/news/erasmus-fakticky/cover.webp",
+      },
+    },
+    sections: [
+      {
+        type: "marquee",
+        phrases: {
+          cs: ["Erasmus+.", "Fak(e)ticky.", "CTRL Exchange."],
+          en: ["Erasmus+.", "Fak(e)ticky.", "CTRL Exchange."],
+        },
+      },
+      {
+        type: "p",
+        cs: "Díky spolupráci s organizací Fak(e)ticky se naši studenti zúčastnili mezinárodního projektu Erasmus+. Strávili týden s mladými lidmi z různých evropských zemí a zjistili, že ekonomika není jen nudná teorie z učebnice.",
+        en: "Thanks to our cooperation with Fak(e)ticky, our students joined an international Erasmus+ project. They spent a week with young people from different European countries and found that economics is not just a dry theory from a textbook.",
+      },
+      {
+        type: "facts",
+        items: [
+          {
+            label: { cs: "Program", en: "Programme" },
+            value: { cs: "Erasmus+", en: "Erasmus+" },
+          },
+          {
+            label: { cs: "Partner", en: "Partner" },
+            value: { cs: "Fak(e)ticky", en: "Fak(e)ticky" },
+          },
+          {
+            label: { cs: "Délka", en: "Length" },
+            value: { cs: "týden", en: "one week" },
+          },
+          {
+            label: { cs: "U nás", en: "With us" },
+            value: { cs: "CTRL Exchange", en: "CTRL Exchange" },
+          },
+        ],
+      },
+      {
+        type: "h2",
+        id: "program",
+        cs: "Peníze, trh a vlastní měna",
+        en: "Money, the market and a currency of their own",
+      },
+      {
+        type: "p",
+        cs: "Program se točil kolem peněz a toho, jak funguje trh. Studenti si vyzkoušeli vlastní malou ekonomiku s vlastní měnou, ve které obchodovali, nastavovali ceny a v praxi zažili, jak funguje nabídka a poptávka. Mluvilo se také o digitálním euru, alternativních měnách a nových způsobech placení, o recyklaci a cirkulární ekonomice a o tom, jak se mohou mladí lidé zapojit do rozhodování o veřejných penězích.",
+        en: "The programme was about money and how a market works. Students tried a small economy of their own, with its own currency: they traded, set prices and saw in practice how supply and demand work. They also talked about the digital euro, alternative currencies and new ways to pay, about recycling and the circular economy, and about how young people can take part in decisions on public money.",
+      },
+      {
+        type: "quote",
+        cs: "Ekonomika není jen nudná teorie z učebnice.",
+        en: "Economics is not just a dry theory from a textbook.",
+        author: { cs: "Z týdne s Fak(e)ticky", en: "From the week with Fak(e)ticky" },
+      },
+      {
+        type: "h2",
+        id: "lide",
+        cs: "Hlavní byli lidé",
+        en: "The people mattered most",
+      },
+      {
+        type: "p",
+        cs: "Workshopy byly postavené na skupinové práci, diskuzích a hrách, takže se nikdo nenudil. Hlavní ale byli lidé. Ve volném čase se společně smáli, povídali si, dívali se na filmy a užili si i pár společných večerů. Odvezli si nové kamarády z celé Evropy a spoustu vzpomínek.",
+        en: "The workshops were built on group work, discussion and games, so nobody was bored. The people mattered most, though. In their free time they laughed together, talked, watched films and shared a few evenings. They left with new friends from across Europe and plenty of memories.",
+      },
+      {
+        type: "h2",
+        id: "z-tydne",
+        cs: "Z týdne",
+        en: "From the week",
+      },
+      {
+        type: "gallery",
+        items: ERASMUS_FAKTICKY_PHOTOS,
+      },
+      {
+        type: "videos",
+        items: [
+          {
+            src: "/photos/news/erasmus-fakticky/workshop.mp4",
+            poster: "/photos/news/erasmus-fakticky/workshop.webp",
+            width: 360,
+            height: 640,
+            muted: true,
+            caption: {
+              cs: "Workshop během týdne s Fak(e)ticky",
+              en: "A workshop during the week with Fak(e)ticky",
+            },
+          },
+          {
+            src: "/photos/news/erasmus-fakticky/vecer.mp4",
+            poster: "/photos/news/erasmus-fakticky/vecer.webp",
+            width: 360,
+            height: 640,
+            muted: true,
+            caption: {
+              cs: "Společný večer",
+              en: "An evening together",
+            },
+          },
+        ],
+      },
+      {
+        type: "p",
+        cs: "Děkujeme Fak(e)ticky za příležitost. Takové výměny jsou přesně to, co děláme v programu CTRL Exchange: propojujeme mladé lidi napříč Evropou a ukazujeme jim, jak svět funguje v praxi.",
+        en: "Thank you to Fak(e)ticky for the opportunity. Exchanges like this are exactly what we do in the CTRL Exchange programme: we connect young people across Europe and show them how the world works in practice.",
+      },
+    ],
+  },
+  {
+    slug: "innoforum-2026-dox",
+    date: "2026-11-25",
+    published: "2026-12-07",
+    cover: "/photos/news/innoforum/cover.webp",
+    coverWidth: 1024,
+    coverHeight: 768,
+    category: { cs: "Proběhlá akce", en: "Past event" },
+    title: {
+      cs: "CTRL Europe na INNOFORUM 2026 v DOXu",
+      en: "CTRL Europe at INNOFORUM 2026 at DOX",
+    },
+    excerpt: {
+      cs: "V listopadu jsme měli vlastní stánek ve startupové zóně konference INNOFORUM 2026 v pražském centru DOX. Pozvalo nás Středočeské inovační centrum.",
+      en: "In November we had our own stand in the startup zone of the INNOFORUM 2026 conference at the DOX centre in Prague. The Central Bohemian Innovation Center invited us.",
+    },
+    meta: {
+      cs: {
+        title: "CTRL Europe na INNOFORUM 2026 v DOXu | CTRL Europe",
+        description:
+          "V listopadu jsme na konferenci INNOFORUM 2026 v pražském DOXu představili naši práci. Ve startupové zóně jsme měli vlastní stánek.",
+        image: "/photos/news/innoforum/cover.webp",
+      },
+      en: {
+        title: "CTRL Europe at INNOFORUM 2026 at DOX | CTRL Europe",
+        description:
+          "In November we presented our work at the INNOFORUM 2026 conference at DOX in Prague. We had our own stand in the startup zone.",
+        image: "/photos/news/innoforum/cover.webp",
+      },
+    },
+    sections: [
+      {
+        type: "marquee",
+        phrases: {
+          cs: ["INNOFORUM 2026.", "DOX Praha.", "Vaše odolnost v době změny."],
+          en: ["INNOFORUM 2026.", "DOX Prague.", "Your resilience in a time of change."],
+        },
+      },
+      {
+        type: "p",
+        cs: "V listopadu jsme byli na konferenci INNOFORUM 2026 v pražském centru DOX, kam nás pozvalo Středočeské inovační centrum (SIC). Ve startupové zóně jsme měli vlastní stánek a představovali tam naši práci.",
+        en: "In November we were at the INNOFORUM 2026 conference at the DOX centre in Prague, where the Central Bohemian Innovation Center (SIC) invited us. In the startup zone we had our own stand and presented our work there.",
+      },
+      {
+        type: "p",
+        cs: "Letošní téma „Vaše odolnost v době změny“ k nám sedělo přesně. Na konferenci se řešila odolnost firem, lídrů i celé společnosti: od bezpečnosti a kritické infrastruktury po umělou inteligenci. My věříme, že odolná společnost začíná u lidí, kteří umí poznat manipulaci, deepfake nebo podvod s AI. Proto se věnujeme vzdělávání mladé generace.",
+        en: "This year’s theme, “Your resilience in a time of change”, fit us exactly. The conference looked at the resilience of companies, leaders and society as a whole: from security and critical infrastructure to artificial intelligence. We believe a resilient society starts with people who can recognise manipulation, a deepfake or an AI scam. That is why we focus on educating the young generation.",
+      },
+      {
+        type: "p",
+        cs: "Potkali jsme podnikatele, investory, vědce i lidi z oblasti bezpečnosti a odnesli si spoustu inspirace i nových kontaktů. Děkujeme SIC za pozvání a za podporu, kterou nám jako členům svého programu dává.",
+        en: "We met entrepreneurs, investors, scientists and people working in security, and came away with plenty of inspiration and new contacts. Thank you to SIC for the invitation and for the support it gives us as members of its programme.",
+      },
+      {
+        type: "gallery",
+        items: INNOFORUM_PHOTOS,
+      },
+      {
+        type: "videos",
+        items: [
+          {
+            src: "/photos/news/innoforum/stanek.mp4",
+            poster: "/photos/news/innoforum/stanek-video.webp",
+            width: 720,
+            height: 1280,
+            caption: {
+              cs: "Stánek CTRL Europe ve startupové zóně INNOFORUM 2026",
+              en: "The CTRL Europe stand in the INNOFORUM 2026 startup zone",
+            },
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "skoleni-gen-digital",
+    date: "2026-12-11",
+    published: "2026-12-07",
+    banner: {
+      variant: "watermark",
+      mark: { cs: "11", en: "11" },
+      date: { cs: "11. prosince", en: "11 December" },
+      title: { cs: "Gen Digital", en: "Gen Digital" },
+      lead: {
+        cs: "Školení pro náš tým",
+        en: "Training for our team",
+      },
+      points: {
+        cs: ["Norton", "Avast", "Kybernetické hrozby"],
+        en: ["Norton", "Avast", "Cyber threats"],
+      },
+    },
+    category: { cs: "Spolupráce", en: "Cooperation" },
+    title: {
+      cs: "Učíme se od nejlepších: školení od Gen Digital",
+      en: "Learning from the best: training from Gen Digital",
+    },
+    excerpt: {
+      cs: "11. prosince pro náš tým uspořádá školení společnost Gen Digital, která stojí za značkami jako Norton nebo Avast.",
+      en: "On 11 December, Gen Digital — the company behind brands such as Norton and Avast — will hold a training session for our team.",
+    },
+    meta: {
+      cs: {
+        title: "Učíme se od nejlepších: školení od Gen Digital | CTRL Europe",
+        description:
+          "11. prosince 2026 uspořádá Gen Digital školení pro tým CTRL Europe o kybernetických hrozbách, podvodech a ochraně v online světě. Know-how pak předáme na workshopech pro školy a veřejnost.",
+      },
+      en: {
+        title: "Learning from the best: training from Gen Digital | CTRL Europe",
+        description:
+          "On 11 December 2026, Gen Digital will train the CTRL Europe team on cyber threats, scams and staying safe online. We will then pass the know-how on in workshops for schools and the public.",
+      },
+    },
+    sections: [
+      {
+        type: "marquee",
+        phrases: {
+          cs: ["11. prosince.", "Gen Digital.", "Norton a Avast."],
+          en: ["11 December.", "Gen Digital.", "Norton and Avast."],
+        },
+      },
+      {
+        type: "p",
+        cs: "11. prosince pro náš tým uspořádá školení společnost Gen Digital, která stojí za značkami jako Norton nebo Avast. Naši lektoři a členové se dozví víc o aktuálních kybernetických hrozbách, podvodech a ochraně v online světě. Hned to pak předáme dál na workshopech pro školy a veřejnost.",
+        en: "On 11 December, Gen Digital — the company behind brands such as Norton and Avast — will hold a training session for our team. Our lecturers and members will learn more about current cyber threats, scams and staying safe online. We will then pass it straight on in our workshops for schools and the public.",
+      },
+      {
+        type: "facts",
+        items: [
+          {
+            label: { cs: "Kdy", en: "When" },
+            value: { cs: "pátek 11. prosince 2026", en: "Friday 11 December 2026" },
+          },
+          {
+            label: { cs: "Kdo", en: "Who" },
+            value: { cs: "Gen Digital", en: "Gen Digital" },
+          },
+          {
+            label: { cs: "Značky", en: "Brands" },
+            value: { cs: "Norton, Avast", en: "Norton, Avast" },
+          },
+          {
+            label: { cs: "Pro koho", en: "For whom" },
+            value: { cs: "lektoři a členové CTRL Europe", en: "CTRL Europe lecturers and members" },
+          },
+        ],
+      },
+      {
+        type: "p",
+        cs: "Děkujeme Gen Digital, že se o své know-how dělí s mladou generací.",
+        en: "Thank you to Gen Digital for sharing its know-how with the young generation.",
+      },
+    ],
+  },
+  {
+    slug: "den-hejtmanem-workshopy",
+    date: "2026-12-16",
+    published: "2026-12-07",
+    banner: {
+      variant: "watermark",
+      mark: { cs: "16", en: "16" },
+      date: { cs: "16. prosince", en: "16 December" },
+      title: { cs: "Den hejtmanem", en: "Den hejtmanem" },
+      lead: {
+        cs: "Workshopy pro kandidáty",
+        en: "Workshops for the candidates",
+      },
+      points: {
+        cs: ["Zahájeno", "16. 12.", "Online kampaně"],
+        en: ["Launched", "16 Dec", "Online campaigns"],
+      },
+    },
+    category: { cs: "Spolupráce", en: "Cooperation" },
+    title: {
+      cs: "Den hejtmanem + workshopy pro kandidáty",
+      en: "Den hejtmanem and workshops for the candidates",
+    },
+    excerpt: {
+      cs: "Zahájili jsme Den hejtmanem, 16. 12. přijdou na řadu workshopy.",
+      en: "We helped launch Den hejtmanem. On 16 December, the workshops are next.",
+    },
+    meta: {
+      cs: {
+        title: "Den hejtmanem + workshopy pro kandidáty | CTRL Europe",
+        description:
+          "Soutěž Den hejtmanem jsme pomohli zahájit. 16. prosince 2026 povedeme pro kandidáty workshopy o kampaních na sociálních sítích a o rozpoznání manipulace.",
+      },
+      en: {
+        title: "Den hejtmanem and workshops for the candidates | CTRL Europe",
+        description:
+          "We helped launch Den hejtmanem. On 16 December 2026 we will lead workshops for the candidates on social-media campaigns and spotting manipulation.",
+      },
+    },
+    sections: [
+      {
+        type: "marquee",
+        phrases: {
+          cs: ["Den hejtmanem.", "16. prosince.", "Workshopy pro kandidáty."],
+          en: ["Den hejtmanem.", "16 December.", "Workshops for the candidates."],
+        },
+      },
+      {
+        type: "p",
+        cs: "Zahájili jsme Den hejtmanem, 16. 12. přijdou na řadu workshopy.",
+        en: "We helped launch Den hejtmanem. On 16 December, the workshops are next.",
+      },
+      {
+        type: "p",
+        cs: "Soutěž Den hejtmanem jsme pomohli zahájit, prezident CTRL Europe Jan Krejčí na zahájení představil naši organizaci. Jako partner soutěže se do ní zapojujeme i dál.",
+        en: "We helped launch the Den hejtmanem competition, and CTRL Europe president Jan Krejčí introduced our organisation at the opening. As a partner of the competition, we stay involved.",
+      },
+      {
+        type: "facts",
+        items: [
+          {
+            label: { cs: "Zahájení", en: "Opening" },
+            value: { cs: "Proběhlo", en: "Held" },
+          },
+          {
+            label: { cs: "Workshopy", en: "Workshops" },
+            value: { cs: "16. 12. 2026", en: "16 Dec 2026" },
+          },
+          {
+            label: { cs: "Pro koho", en: "For whom" },
+            value: { cs: "Kandidáti", en: "The candidates" },
+          },
+          {
+            label: { cs: "Role", en: "Role" },
+            value: { cs: "Partner soutěže", en: "Competition partner" },
+          },
+        ],
+      },
+      {
+        type: "h2",
+        id: "workshopy",
+        cs: "16. prosince: workshopy pro kandidáty",
+        en: "16 December: workshops for the candidates",
+      },
+      {
+        type: "p",
+        cs: "16. prosince povedeme workshopy pro kandidáty. Ukážeme jim, jak fungují politické kampaně na sociálních sítích, jak si postavit vlastní online kampaň a jak u toho poznat manipulaci a nepodlehnout jí. Kandidátům držíme palce a těšíme se na ně!",
+        en: "On 16 December we will lead workshops for the candidates. We will show them how political campaigns work on social media, how to build their own online campaign, and how to spot manipulation and not fall for it. We are keeping our fingers crossed for the candidates, and we look forward to seeing them.",
+      },
+      {
+        type: "quote",
+        cs: "Poznat manipulaci a nepodlehnout jí.",
+        en: "Spot manipulation, and don't fall for it.",
+        author: {
+          cs: "Z workshopů pro kandidáty Den hejtmanem",
+          en: "From the workshops for Den hejtmanem candidates",
+        },
+      },
+    ],
+  },
   {
     slug: "innoforum-2026",
     date: "2026-11-25",
