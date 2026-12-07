@@ -37,6 +37,31 @@
     <priority>0.2</priority>
   </url>
   <url>
+    <loc>https://ctrleurope.com/news/erasmus-fakticky</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ctrleurope.com/news/innoforum-2026-dox</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ctrleurope.com/news/skoleni-gen-digital</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ctrleurope.com/news/den-hejtmanem-workshopy</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ctrleurope.com/news/innoforum-2026</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ctrleurope.com/news/ctrl-challenge-registrace</loc>
     <lastmod>2026-11-05</lastmod>
     <priority>0.6</priority>

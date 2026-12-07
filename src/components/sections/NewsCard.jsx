@@ -27,7 +27,7 @@ export function NewsCard({ article }) {
             width={width}
             height={height}
             loading="lazy"
-            className="news-card-banner__media absolute inset-0 h-full w-full object-cover"
+            className={`news-card-banner__media absolute inset-0 h-full w-full object-cover${article.invite && !article.cover ? " news-card-banner__media--flat" : ""}`}
           />
         ) : (
           <div className={`news-card-banner__fallback news-invite-placeholder${article.banner?.variant ? ` news-card-banner__fallback--${article.banner.variant}` : ""}`}>

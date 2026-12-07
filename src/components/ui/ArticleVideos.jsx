@@ -8,6 +8,7 @@ function ArticleVideo({ item }) {
       <video
         controls
         playsInline
+        muted={item.muted || undefined}
         preload="metadata"
         poster={item.poster}
         width={item.width}

@@ -9,6 +9,8 @@ const ACCENTS = [
   "Slovensko",
   "Slovakia",
   "CTRL Day",
+  "Gen Digital",
+  "Fak(e)ticky",
 ];
 
 export function NewsTitleText({ text }) {
