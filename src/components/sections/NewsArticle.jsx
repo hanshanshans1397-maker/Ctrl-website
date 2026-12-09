@@ -13,6 +13,7 @@ import {
   RunRegisterInline,
 } from '../ui/RunRegisterCta';
 import { ChallengeRegisterForm } from '../ui/ChallengeRegisterForm';
+import { CtrlDayRegisterForm } from '../ui/CtrlDayRegisterForm';
 import { getLenis } from '../../hooks/useLenis';
 import {
   ArticleFacts,
@@ -144,6 +145,10 @@ function ArticleBlock({ block }) {
     return <ChallengeRegisterForm />;
   }
 
+  if (block.type === 'ctrl-day-register') {
+    return <CtrlDayRegisterForm />;
+  }
+
   if (block.type === 'facts') {
     return <ArticleFacts block={block} />;
   }
@@ -183,7 +188,7 @@ function ArticleBlock({ block }) {
   );
 }
 
-function scrollToChallengeRegister() {
+function scrollToRegister() {
   const target = document.getElementById('registrace');
   if (!target) return;
   const lenis = getLenis();
@@ -201,6 +206,7 @@ export function NewsArticle({ article }) {
     Math.max(article.title.cs.length, article.title.en.length) > 48;
   const hasRunRegister = article.sections.some((block) => block.type === 'register');
   const hasChallengeRegister = article.sections.some((block) => block.type === 'challenge-register');
+  const hasCtrlDayRegister = article.sections.some((block) => block.type === 'ctrl-day-register');
 
   return (
     <RunRegisterFrame enabled={hasRunRegister}>
@@ -240,9 +246,21 @@ export function NewsArticle({ article }) {
                   <span className="cs">8. prosince · KUMST Brno · zdarma</span>
                   <span className="en">8 December · KUMST Brno · free</span>
                 </p>
-                <button type="button" className="run-register-btn" onClick={scrollToChallengeRegister}>
+                <button type="button" className="run-register-btn" onClick={scrollToRegister}>
                   <span className="cs">Přihlásit tým</span>
                   <span className="en">Register a team</span>
+                </button>
+              </div>
+            ) : null}
+            {hasCtrlDayRegister ? (
+              <div className="article-register-lead">
+                <p className="article-register-lead__meta">
+                  <span className="cs">19. ledna 2027 · Brno · do 5. ledna</span>
+                  <span className="en">19 January 2027 · Brno · until 5 January</span>
+                </p>
+                <button type="button" className="run-register-btn" onClick={scrollToRegister}>
+                  <span className="cs">Registrovat se</span>
+                  <span className="en">Register</span>
                 </button>
               </div>
             ) : null}

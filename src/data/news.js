@@ -804,30 +804,30 @@ export const NEWS = [
       variant: "rail",
       date: { cs: "8. prosince", en: "8 December" },
       points: {
-        cs: ["Registrace otevřená", "Zdarma", "17 týmů"],
-        en: ["Registration open", "Free", "17 teams"],
+        cs: ["Registrace uzavřená", "Zdarma", "17 týmů"],
+        en: ["Registration closed", "Free", "17 teams"],
       },
     },
     category: { cs: "Soutěž", en: "Competition" },
     title: {
-      cs: "Registrace na CTRL Challenge je spuštěná",
-      en: "CTRL Challenge registration is open",
+      cs: "Registrace na CTRL Challenge je uzavřená",
+      en: "CTRL Challenge registration is closed",
     },
     excerpt: {
-      cs: "Máte rádi záhady a nevěříte všemu, co vidíte na internetu? Registrace studentských týmů na CTRL Challenge je otevřená a je zdarma. 8. prosince v KUMST v Brně.",
-      en: "You like a mystery and you don't believe everything you see online? Registration for student teams at CTRL Challenge is open, and it is free. 8 December at KUMST in Brno.",
+      cs: "Máte rádi záhady a nevěříte všemu, co vidíte na internetu? Registrace studentských týmů na CTRL Challenge je uzavřená. 8. prosince v KUMST v Brně.",
+      en: "You like a mystery and you don't believe everything you see online? Registration for student teams at CTRL Challenge is closed. 8 December at KUMST in Brno.",
     },
     meta: {
       cs: {
-        title: "Registrace na CTRL Challenge je spuštěná | CTRL Europe",
+        title: "Registrace na CTRL Challenge je uzavřená | CTRL Europe",
         description:
-          "Přihlaste tým střední školy na CTRL Challenge. 8. prosince 2026 v KUMST v Brně, zdarma, 17 týmů. Digitální vyšetřování bez umělé inteligence.",
+          "Registrace týmů středních škol na CTRL Challenge je uzavřená. 8. prosince 2026 v KUMST v Brně, zdarma, 17 týmů. Digitální vyšetřování bez umělé inteligence.",
         image: "/photos/news/challenge-cs.webp",
       },
       en: {
-        title: "CTRL Challenge registration is open | CTRL Europe",
+        title: "CTRL Challenge registration is closed | CTRL Europe",
         description:
-          "Register a secondary-school team for CTRL Challenge. 8 December 2026 at KUMST in Brno, free, 17 teams. A digital investigation with no artificial intelligence.",
+          "Registration for secondary-school teams at CTRL Challenge is closed. 8 December 2026 at KUMST in Brno, free, 17 teams. A digital investigation with no artificial intelligence.",
         image: "/photos/news/challenge-en.webp",
       },
     },
@@ -835,14 +835,14 @@ export const NEWS = [
       {
         type: "marquee",
         phrases: {
-          cs: ["Registrace je otevřená.", "Zdarma.", "17 týmů."],
-          en: ["Registration is open.", "Free.", "17 teams."],
+          cs: ["Registrace je uzavřená.", "Zdarma.", "17 týmů."],
+          en: ["Registration is closed.", "Free.", "17 teams."],
         },
       },
       {
         type: "p",
-        cs: "Máte rádi záhady, nevěříte všemu, co vidíte na internetu, a umíte pracovat v týmu? Pak je CTRL Challenge přesně pro vás. Registrace pro střední školy z celé České republiky je otevřená a je zdarma.",
-        en: "You like a mystery, you don't believe everything you see online, and you can work in a team? Then CTRL Challenge is for you. Registration for secondary schools from across the Czech Republic is open, and it is free.",
+        cs: "Máte rádi záhady, nevěříte všemu, co vidíte na internetu, a umíte pracovat v týmu? Pak je CTRL Challenge přesně pro vás. Registrace pro střední školy z celé České republiky je uzavřená.",
+        en: "You like a mystery, you don't believe everything you see online, and you can work in a team? Then CTRL Challenge is for you. Registration for secondary schools from across the Czech Republic is closed.",
       },
       {
         type: "p",
@@ -878,8 +878,8 @@ export const NEWS = [
       },
       {
         type: "p",
-        cs: "Soutěž je pro studenty středních škol z celé České republiky. Účast je zdarma. Kapacita je 70 míst, tedy 17 týmů. Místa se plní podle pořadí přihlášek, proto se vyplatí registrovat se co nejdříve. Na nejlepší týmy čekají zajímavé ceny.",
-        en: "The contest is for secondary-school students from across the Czech Republic. Entry is free. Capacity is 70 places, which means 17 teams. Places fill in the order applications arrive, so it pays to register early. The best teams leave with prizes worth having.",
+        cs: "Soutěž je pro studenty středních škol z celé České republiky. Účast je zdarma. Kapacita je 70 míst, tedy 17 týmů. Registrace je uzavřená. Na nejlepší týmy čekají zajímavé ceny.",
+        en: "The contest is for secondary-school students from across the Czech Republic. Entry is free. Capacity is 70 places, which means 17 teams. Registration is closed. The best teams leave with prizes worth having.",
       },
       {
         type: "quote",
@@ -887,7 +887,6 @@ export const NEWS = [
         en: "No help from artificial intelligence. Just your own head and the team.",
         author: { cs: "CTRL Challenge", en: "CTRL Challenge" },
       },
-      { type: "challenge-register" },
       {
         type: "p",
         cs: [
@@ -1948,12 +1947,12 @@ export const NEWS = [
       cs: {
         title: "CTRL Challenge: staňte se digitálním vyšetřovatelem | CTRL Europe",
         description:
-          "8. prosince 2026 CTRL Challenge v Brně. Týmy středoškoláků vyšetřují reálné případy manipulace bez umělé inteligence. Registrace je otevřená.",
+          "8. prosince 2026 CTRL Challenge v Brně. Týmy středoškoláků vyšetřují reálné případy manipulace bez umělé inteligence. Registrace je uzavřená.",
       },
       en: {
         title: "CTRL Challenge: become a digital investigator | CTRL Europe",
         description:
-          "CTRL Challenge on 8 December 2026. Secondary-school teams investigate real cases of manipulation, without artificial intelligence. Registration is open.",
+          "CTRL Challenge on 8 December 2026. Secondary-school teams investigate real cases of manipulation, without artificial intelligence. Registration is closed.",
       },
     },
     sections: [
@@ -2002,7 +2001,7 @@ export const NEWS = [
           },
           {
             label: { cs: "Registrace", en: "Registration" },
-            value: { cs: "Otevřená", en: "Open" },
+            value: { cs: "Uzavřená", en: "Closed" },
           },
         ],
       },
@@ -2079,29 +2078,16 @@ export const NEWS = [
         },
       },
       {
-        type: "h2",
-        cs: "Přihlas svůj tým",
-        en: "Register your team",
-      },
-      {
         type: "p",
-        cs: [
-          "Registrace je spuštěná a je zdarma. ",
-          { text: "Přihlásit tým", href: "/news/ctrl-challenge-registrace#registrace" },
-          " můžete rovnou na webu. Místa se plní podle pořadí přihlášek.",
-        ],
-        en: [
-          "Registration is open and free. ",
-          { text: "Register your team", href: "/news/ctrl-challenge-registrace#registrace" },
-          " on the website. Places fill in the order applications arrive.",
-        ],
+        cs: "Registrace týmů je uzavřená.",
+        en: "Team registration is closed.",
       },
     ],
   },
   {
     slug: "ctrl-day",
-    date: "2027-01-14",
-    published: "2026-09-27",
+    date: "2027-01-19",
+    published: "2026-12-07",
     invite: {
       cs: "/photos/news/ctrl-day-cs.webp",
       en: "/photos/news/ctrl-day-en.webp",
@@ -2110,171 +2096,272 @@ export const NEWS = [
     inviteHeight: NEWS_INVITE.height,
     banner: {
       variant: "watermark",
-      mark: { cs: "14", en: "14" },
-      date: { cs: "14. ledna 2027", en: "14 January 2027" },
+      mark: { cs: "19", en: "19" },
+      date: { cs: "19. ledna 2027", en: "19 January 2027" },
       lead: {
-        cs: "První studentská konference pro celý Jihomoravský kraj",
-        en: "The first student conference for the whole South Moravian Region",
+        cs: "Den, kdy mladí převezmou kontrolu",
+        en: "The day young people take control",
       },
       points: {
-        cs: ["Brno", "300–800 studentů", "Celý kraj"],
-        en: ["Brno", "300–800 students", "The whole region"],
+        cs: ["Brno", "130 míst", "Zdarma"],
+        en: ["Brno", "130 places", "Free"],
       },
     },
     category: { cs: "Konference", en: "Conference" },
     title: {
-      cs: "CTRL Day",
-      en: "CTRL Day",
+      cs: "CTRL Day 2027: den, kdy mladí převezmou kontrolu",
+      en: "CTRL Day 2027: the day young people take control",
     },
     excerpt: {
-      cs: "14. ledna 2027 pořádáme v Brně první velkou studentskou konferenci CTRL Day pro celý Jihomoravský kraj.",
-      en: "On 14 January 2027 we are holding CTRL Day in Brno — our first large student conference, for the whole South Moravian Region.",
+      cs: "19. ledna 2027 v aule Krajského úřadu Jihomoravského kraje. Studentská konference, kde mají hlavní slovo mladí. 130 míst, vstup zdarma s registrací.",
+      en: "19 January 2027 in the assembly hall of the South Moravian Region. A student conference where young people have the floor. 130 places, free with registration.",
     },
     meta: {
       cs: {
-        title: "CTRL Day | CTRL Europe",
+        title: "CTRL Day 2027: den, kdy mladí převezmou kontrolu | CTRL Europe",
         description:
-          "CTRL Day 14. ledna 2027 v Brně. Studentská konference pro Jihomoravský kraj, kapacita 300 až 800 studentů, přednášky, stánky partnerů a networking.",
+          "CTRL Day 19. ledna 2027 v Brně na Cejlu. Konference pro studenty středních škol: přednášky, debata a studentský parlament. 130 míst, vstup zdarma s registrací.",
       },
       en: {
-        title: "CTRL Day | CTRL Europe",
+        title: "CTRL Day 2027: the day young people take control | CTRL Europe",
         description:
-          "CTRL Day on 14 January 2027 in Brno. A student conference for the South Moravian Region, capacity 300 to 800 students, talks, partner stands and networking.",
+          "CTRL Day on 19 January 2027 in Brno. A conference for secondary-school students: talks, a live debate and a student parliament. 130 places, free with registration.",
       },
     },
     sections: [
       {
         type: "marquee",
         phrases: {
-          cs: ["14. ledna 2027.", "Brno.", "Celý kraj."],
-          en: ["14 January 2027.", "Brno.", "The whole region."],
+          cs: ["19. ledna 2027.", "130 míst.", "Hlas mají mladí."],
+          en: ["19 January 2027.", "130 places.", "Young people have the floor."],
         },
       },
       {
         type: "p",
-        cs: "CTRL Day je naše první velká studentská konference v Brně — pro celý Jihomoravský kraj. Termín je 14. ledna 2027.",
-        en: "CTRL Day is our first large student conference in Brno — for the whole South Moravian Region. The date is 14 January 2027.",
-      },
-      {
-        type: "h2",
-        id: "den",
-        cs: "Jeden den, celý kraj",
-        en: "One day, the whole region",
+        cs: "Telefon máme v ruce od rána do večera. Aplikace vědí, co nás baví, co nás naštve a kdy jsme nejvíc unavení. Deepfaky jsou k nerozeznání od skutečnosti a umělá inteligence umí napsat zprávu, která zní jako od kamaráda. Kdo má dnes kontrolu, my, nebo naše obrazovky?",
+        en: "We have a phone in our hands from morning to night. Apps know what we enjoy, what makes us angry and when we are most tired. Deepfakes are hard to tell from the real thing, and artificial intelligence can write a message that sounds like it came from a friend. Who is in control today, us, or our screens?",
       },
       {
         type: "p",
-        cs: "Pořádáme ji pro střední školy a gymnázia z celého Jihomoravského kraje. Bude to místo, kde se potkají studenti, naši partneři a odborníci — s přednáškami, stánky a příležitostí k networkingu.",
-        en: "We are organising it for secondary schools and grammar schools from across the South Moravian Region. It will be a place where students, our partners and practitioners meet — with talks, stands and time to network.",
-      },
-      {
-        type: "p",
-        cs: "Podle zájmu upravujeme prostory za pochodu. Zájem zatím roste rychle.",
-        en: "We are adjusting the venue as interest comes in. So far, that interest is growing fast.",
-      },
-      {
-        type: "h2",
-        id: "kapacita",
-        cs: "Od 300 do 800 studentů",
-        en: "From 300 to 800 students",
-      },
-      {
-        type: "p",
-        cs: "Aktuální kapacita je nastavená na 300 studentů. Prostory jsme připraveni rozšířit až na 500–800 účastníků, pokud bude zájem větší. Záleží na tom, kolik škol se do CTRL Day zapojí.",
-        en: "Capacity is currently set at 300 students. We are ready to expand the venue to 500–800 participants if interest is higher. It depends on how many schools join CTRL Day.",
+        cs: "Přesně tohle bude téma CTRL Day, studentské konference, kterou pořádá CTRL Europe. Nebude to další den, kdy dospělí sedí na pódiu a studenti v lavicích jen poslouchají. Na CTRL Day budou mít hlavní slovo mladí: budou se ptát, diskutovat, hlasovat a formulovat návrhy, které nezůstanou jen v sále.",
+        en: "That is the subject of CTRL Day, a student conference organised by CTRL Europe. It will not be another day of adults on the stage and students in the seats, only listening. At CTRL Day, young people have the floor: they will ask, discuss, vote and draft proposals that will not stay inside the hall.",
       },
       {
         type: "facts",
         items: [
           {
             label: { cs: "Kdy", en: "When" },
-            value: { cs: "14. 1. 2027", en: "14 Jan 2027" },
+            value: { cs: "19. 1. 2027", en: "19 Jan 2027" },
           },
           {
             label: { cs: "Kde", en: "Where" },
-            value: { cs: "Brno", en: "Brno" },
+            value: { cs: "Cejl, Brno", en: "Cejl, Brno" },
           },
           {
             label: { cs: "Kapacita", en: "Capacity" },
-            value: { cs: "300–800", en: "300–800" },
+            value: { cs: "130 míst", en: "130 places" },
           },
           {
-            label: { cs: "Dosah", en: "Reach" },
-            value: { cs: "Jihomoravský kraj", en: "South Moravia" },
+            label: { cs: "Vstup", en: "Entry" },
+            value: { cs: "zdarma", en: "free" },
           },
         ],
       },
       {
         type: "h2",
-        id: "program-dne",
-        cs: "Program pro všechny",
-        en: "A programme for everyone",
-      },
-      {
-        type: "h3",
-        cs: "Přednášky odborníků",
-        en: "Talks by practitioners",
+        id: "proc",
+        cs: "Proč CTRL Day",
+        en: "Why CTRL Day",
       },
       {
         type: "p",
-        cs: "Vystoupení expertů z partnerských organizací na témata digitální bezpečnosti a mediální gramotnosti.",
-        en: "Talks by experts from partner organisations on digital safety and media literacy.",
-      },
-      {
-        type: "h3",
-        cs: "Stánky partnerů",
-        en: "Partner stands",
+        cs: "CTRL Europe se věnuje dvěma tématům, která se týkají každého z nás: digitální závislosti a manipulaci v online světě. Z nich vycházejí otázky, které mladí řeší každý den. Je normální scrollovat do dvou do rána? Jak poznat deepfake? Proč nám algoritmus pořád ukazuje to samé? Kdo stojí za dezinformacemi a jak na ně nenaletět? Jak používat AI tak, aby pomáhala, a ne ovládala?",
+        en: "CTRL Europe works on two subjects that concern every one of us: digital addiction and manipulation online. They lead to questions young people deal with every day. Is it normal to scroll until two in the morning? How do you spot a deepfake? Why does the algorithm keep showing the same thing? Who is behind disinformation, and how do you avoid falling for it? How do you use AI so that it helps, rather than takes over?",
       },
       {
         type: "p",
-        cs: "Prostor pro spolupracující organizace, aby představily vlastní práci a projekty.",
-        en: "Space for partner organisations to present their own work and projects.",
-      },
-      {
-        type: "h3",
-        cs: "Networking",
-        en: "Networking",
-      },
-      {
-        type: "p",
-        cs: "Setkání studentů napříč školami z celého kraje na jednom místě.",
-        en: "Students from schools across the region, meeting in one place.",
-      },
-      {
-        type: "h3",
-        cs: "Prostor pro vaši školu",
-        en: "A slot for your school",
-      },
-      {
-        type: "p",
-        cs: "Otevřený slot i pro přednášku z vašich řad. Máte co říct? Ozvěte se.",
-        en: "An open slot for a talk from your own ranks. Have something to say? Get in touch.",
-      },
-      {
-        type: "quote",
-        cs: "CTRL Day má být místo, kde se studenti z celého kraje poprvé potkají naživo — ne jen na sociálních sítích.",
-        en: "CTRL Day should be a place where students from across the region meet in person for the first time — not only on social media.",
-        author: {
-          cs: "Jan Krejčí, Prezident & Zakladatel, CTRL Europe",
-          en: "Jan Krejčí, President & Founder, CTRL Europe",
-        },
+        cs: "Na CTRL Day dostanou tyhle otázky prostor, odpovědi od odborníků a hlavně hlas studentů.",
+        en: "At CTRL Day these questions get room, answers from practitioners, and above all the voice of students.",
       },
       {
         type: "h2",
-        cs: "Přihlas svou školu",
-        en: "Register your school",
+        id: "program",
+        cs: "Jak bude den vypadat",
+        en: "What the day looks like",
+      },
+      {
+        type: "h3",
+        cs: "Dopoledne: přednášky, které si vybereš sám",
+        en: "Morning: talks you choose yourself",
       },
       {
         type: "p",
+        cs: "Program nebude stejný pro všechny. Dopoledne proběhnou tři bloky paralelních přednášek, v každém bloku zhruba tři najednou, celkem 10 až 12 přednášek. Až zveřejníme seznam, každý účastník si předem vybere, na které chce jít. Přednášky povedou odborníci, se kterými CTRL Europe spolupracuje, například psychologové, psychiatři, pedagogové, odborníci na kybernetickou bezpečnost a umělou inteligenci, a také mladí lektoři CTRL Europe.",
+        en: "The programme will not be the same for everyone. The morning has three blocks of parallel talks, about three at a time in each block, 10 to 12 talks in all. Once we publish the list, every participant chooses in advance which ones to attend. The talks will be led by practitioners CTRL Europe works with — psychologists, psychiatrists, teachers, specialists in cybersecurity and artificial intelligence — and by young lecturers from CTRL Europe.",
+      },
+      {
+        type: "timeline",
+        items: [
+          {
+            time: "01",
+            cs: "Digitální závislost. Co dělá nekonečný scroll s mozkem, spánkem a soustředěním, a jak si vzít kontrolu zpět.",
+            en: "Digital addiction. What endless scrolling does to the brain, sleep and focus, and how to take control back.",
+          },
+          {
+            time: "02",
+            cs: "Deepfakes a AI podvody. Jak vznikají, jak je poznat a proč se na ně chytají i chytří lidé.",
+            en: "Deepfakes and AI scams. How they are made, how to recognise them, and why even smart people fall for them.",
+          },
+          {
+            time: "03",
+            cs: "Dezinformace a manipulace. Jak funguje manipulace na sociálních sítích a kdo z ní má prospěch.",
+            en: "Disinformation and manipulation. How manipulation works on social media, and who benefits from it.",
+          },
+          {
+            time: "04",
+            cs: "Algoritmy a bubliny. Proč vidíme to, co vidíme, a co s tím.",
+            en: "Algorithms and bubbles. Why we see what we see, and what to do about it.",
+          },
+          {
+            time: "05",
+            cs: "Umělá inteligence v životě mladých. Jak ji používat chytře, bezpečně a férově.",
+            en: "Artificial intelligence in young people's lives. How to use it wisely, safely and fairly.",
+          },
+          {
+            time: "06",
+            cs: "Kyberbezpečnost v praxi. Hesla, podvodné zprávy, ochrana účtů a soukromí.",
+            en: "Cybersecurity in practice. Passwords, scam messages, and protecting accounts and privacy.",
+          },
+          {
+            time: "07",
+            cs: "Duševní zdraví v online světě. Srovnávání se, tlak sociálních sítí, kyberšikana.",
+            en: "Mental health online. Comparison, the pressure of social media, cyberbullying.",
+          },
+        ],
+      },
+      {
+        type: "p",
+        cs: "Konkrétní seznam přednášek a jmen řečníků zveřejníme brzy.",
+        en: "We will publish the exact list of talks and speakers soon.",
+      },
+      {
+        type: "h3",
+        cs: "Otázky a živá debata",
+        en: "Questions and a live debate",
+      },
+      {
+        type: "p",
+        cs: "Po přednáškách se všichni sejdou v hlavním sále. Na řadě bude Q&A s odborníky: žádné připravené otázky, ptát se budou studenti. Pak následuje živá debata o tom, kam mají pravidla pro digitální svět směřovat, kde končí svoboda a kde začíná ochrana. Hlasovat bude i publikum.",
+        en: "After the talks, everyone meets in the main hall. Next is a Q&A with the practitioners: no prepared questions, the students ask. Then a live debate on where the rules for the digital world should go, where freedom ends and protection begins. The audience votes too.",
+      },
+      {
+        type: "h3",
+        cs: "Odpoledne: studentský parlament",
+        en: "Afternoon: a student parliament",
+      },
+      {
+        type: "p",
+        cs: "Vrcholem dne bude simulovaný studentský parlament. Účastníci se rozdělí do týmů a každý tým si zvolí mluvčího. Týmy připraví vlastní návrhy a zkušenosti: co by mělo platit pro sociální sítě, ochranu mladých online, školy nebo platformy. Mluvčí je pak přednesou v hlavním sále, ostatní reagují, diskutují a nakonec hlasují.",
+        en: "The peak of the day is a simulated student parliament. Participants split into teams and each team elects a spokesperson. Teams prepare their own proposals and experience: what should apply to social networks, the protection of young people online, schools or platforms. The spokespeople then present them in the main hall, others respond, discuss and finally vote.",
+      },
+      {
+        type: "p",
+        cs: "A nezůstane to jen u simulace. Výstupy studentského parlamentu chceme ve spolupráci s Českým telekomunikačním úřadem (ČTÚ) předat dál, směrem k evropským institucím, které se pravidly pro digitální platformy zabývají v rámci Aktu o digitálních službách (DSA). Hlas studentů z Brna se tak může dostat tam, kde se o online prostoru skutečně rozhoduje.",
+        en: "And it will not stay a simulation. Together with the Czech Telecommunication Office (ČTÚ), we want to pass the parliament's outputs on, toward the European institutions that set the rules for digital platforms under the Digital Services Act (DSA). The voice of students from Brno can reach the place where the online space is actually decided.",
+      },
+      {
+        type: "h2",
+        id: "odneses",
+        cs: "Co si odneseš",
+        en: "What you take away",
+      },
+      {
+        type: "timeline",
+        items: [
+          {
+            time: "01",
+            cs: "Praktické znalosti, které využiješ hned druhý den v telefonu i ve škole.",
+            en: "Practical knowledge you can use the next day, on your phone and at school.",
+          },
+          {
+            time: "02",
+            cs: "Možnost zeptat se odborníků na to, co tě opravdu zajímá.",
+            en: "A chance to ask practitioners about what actually interests you.",
+          },
+          {
+            time: "03",
+            cs: "Zkušenost s debatou a veřejným vystupováním.",
+            en: "Experience of debate and speaking in public.",
+          },
+          {
+            time: "04",
+            cs: "Šanci, aby tvůj názor slyšeli i lidé, kteří o pravidlech rozhodují.",
+            en: "A chance for people who decide the rules to hear your view.",
+          },
+          {
+            time: "05",
+            cs: "Nové kontakty se studenty z dalších škol a s týmem CTRL Europe.",
+            en: "New contacts with students from other schools and with the CTRL Europe team.",
+          },
+          {
+            time: "06",
+            cs: "Potvrzení o účasti od CTRL Europe.",
+            en: "A confirmation of attendance from CTRL Europe.",
+          },
+        ],
+      },
+      {
+        type: "h2",
+        id: "skoly",
+        cs: "Pro školy a učitele",
+        en: "For schools and teachers",
+      },
+      {
+        type: "p",
+        cs: "CTRL Day je určený pro studenty středních škol. Školy mohou přihlásit skupinu studentů s pedagogickým doprovodem. Program se dá využít jako projektový den v oblasti mediální výchovy, informatiky, občanské výchovy a prevence rizikového chování. Kapacita je 130 míst a registrace končí 5. ledna 2027.",
+        en: "CTRL Day is for secondary-school students. Schools can register a group of students with a teacher accompanying them. The programme works as a project day in media education, computer science, civics and the prevention of risky behaviour. Capacity is 130 places, and registration closes on 5 January 2027.",
+      },
+      {
+        type: "h2",
+        id: "registrace",
+        cs: "Registrace",
+        en: "Registration",
+      },
+      {
+        type: "p",
+        cs: "Účast je zdarma, ale registrace je povinná a končí 5. ledna 2027. Přihlásíš se formulářem na této stránce, sám za sebe nebo jako škola se skupinou studentů. Výběr dopoledních přednášek do přihlášky doplníme, až bude jejich seznam venku.",
+        en: "Taking part is free, but registration is required and closes on 5 January 2027. Register with the form on this page, for yourself or as a school with a group of students. The morning-talk choice will be added once the list is published.",
+      },
+      { type: "ctrl-day-register" },
+      {
+        type: "p",
         cs: [
-          "Zástupci organizací mohou žádat o vlastní stánek nebo přednáškový slot. Studenti a školy napište na ",
+          "Dotazy pište na ",
           { text: CONTACT_EMAIL, href: `mailto:${CONTACT_EMAIL}` },
           ".",
         ],
         en: [
-          "Organisations can ask for their own stand or a talk slot. Students and schools, write to ",
+          "Questions: write to ",
           { text: CONTACT_EMAIL, href: `mailto:${CONTACT_EMAIL}` },
           ".",
         ],
+      },
+      {
+        type: "h2",
+        id: "kdo",
+        cs: "Kdo za akcí stojí",
+        en: "Who is behind it",
+      },
+      {
+        type: "p",
+        cs: "CTRL Day pořádá CTRL Europe, z. s., mládežnická organizace z Brna, která učí mladé lidi po Evropě rozpoznat manipulaci, zvládat digitální závislost a používat technologie s rozumem. Akce se koná v prostorách Jihomoravského kraje, v aule Krajského úřadu na ulici Cejl.",
+        en: "CTRL Day is organised by CTRL Europe, z. s., a youth organisation from Brno that teaches young people across Europe to recognise manipulation, handle digital addiction and use technology with a clear head. The event takes place in the premises of the South Moravian Region, in the assembly hall of the Regional Authority on Cejl.",
+      },
+      {
+        type: "quote",
+        cs: "CTRL Day. Den, kdy kontrolu převezmeš ty.",
+        en: "CTRL Day. The day you take control.",
+        author: { cs: "CTRL Europe", en: "CTRL Europe" },
       },
     ],
   },

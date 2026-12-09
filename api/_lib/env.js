@@ -13,6 +13,8 @@ const TEMP_RUN_SHEETS_WEBHOOK_URL =
   'https://script.google.com/macros/s/AKfycbx-lmy-k0ujqbsfGNJEoUhk582zi1UnODeArt-tgT5aY0CWmduYeo_1ZBldnVezFw-s_g/exec';
 const TEMP_CHALLENGE_SHEETS_WEBHOOK_URL =
   'https://script.google.com/macros/s/AKfycbzXk21k4a3C-W-1wIX8IWeQJJfEvY3J19RiiIZPSd5P7Lkrhq7HVfLSmccwzluxaVJz/exec';
+const TEMP_CTRL_DAY_SHEETS_WEBHOOK_URL =
+  'https://script.google.com/macros/s/AKfycbysR6ehoOdaZ7Fn6h8BmlWahhdZ7HOTs0RuZR2Obt92PCbm05MVrLNIU4p11sjAL8LE3A/exec';
 
 export function getResendApiKey() {
   return process.env.RESEND_API_KEY || '';
@@ -36,4 +38,8 @@ export function getRunSheetsWebhookUrl() {
 
 export function getChallengeSheetsWebhookUrl() {
   return process.env.CHALLENGE_SHEETS_WEBHOOK_URL || TEMP_CHALLENGE_SHEETS_WEBHOOK_URL;
+}
+
+export function getCtrlDaySheetsWebhookUrl() {
+  return process.env.CTRL_DAY_SHEETS_WEBHOOK_URL || TEMP_CTRL_DAY_SHEETS_WEBHOOK_URL;
 }

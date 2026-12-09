@@ -8,6 +8,7 @@ import {
   buildUnsubscribedEmail,
   sendNewsletterTransactional,
 } from './newsletter-emails.js';
+import { fetchWithRetry } from './network.js';
 
 export { isValidUnsubscribeToken };
 export const NEWSLETTER_GROUPS = ['workshops', 'summit', 'run', 'partners', 'media'];
@@ -68,6 +69,7 @@ export function getSupabaseAdmin() {
 
   return createClient(url, key, {
     auth: { persistSession: false, autoRefreshToken: false },
+    global: { fetch: fetchWithRetry },
   });
 }
 
