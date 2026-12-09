@@ -28,7 +28,13 @@ export function normalizeChallengeRegistration(body = {}) {
   };
 }
 
+export const REGISTRATION_CLOSED = true;
+
 export function validateChallengeRegistration(registration) {
+  if (REGISTRATION_CLOSED) {
+    return { ok: false, fields: ['closed'] };
+  }
+
   const fields = [];
 
   if (registration.school.length < 2) fields.push('school');
