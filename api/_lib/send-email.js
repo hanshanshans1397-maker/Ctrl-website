@@ -497,6 +497,86 @@ export function buildChallengeRegisterConfirmationEmail(registration, lang) {
   };
 }
 
+export function buildCtrlDayRegisterOrgEmail(registration) {
+  const students = (
+    registration.kind === 'school' ? registration.students : [registration.name]
+  )
+    .map((name, index) => `${index + 1}. ${name}`)
+    .join('\n');
+  return buildWorkshopInquiryEmail({
+    subject: `CTRL Day — nová registrace: ${registration.school}`,
+    replyTo: registration.email,
+    fields: [
+      ['Typ', registration.kind === 'school' ? 'Škola' : 'Student'],
+      ['Jméno', registration.name],
+      ['E-mail', registration.email],
+      ['Telefon', registration.phone],
+      ['Škola', registration.school],
+      ['Město', registration.city],
+      ['Počet', String(registration.kind === 'school' ? registration.students.length : 1)],
+      ['Studenti', students],
+      ['Poznámka', registration.note],
+    ],
+  });
+}
+
+export function buildCtrlDayRegisterConfirmationEmail(registration, lang) {
+  const isEn = lang === 'en';
+  const siteUrl = getSiteUrl();
+  const articleUrl = `${siteUrl}/news/ctrl-day`;
+  const firstName = registration.name.trim().split(/\s+/)[0];
+  const students = (
+    registration.kind === 'school' ? registration.students : [registration.name]
+  ).join('\n');
+  const isSchool = registration.kind === 'school';
+
+  const rows = [
+    confirmationRow(isEn ? 'When' : 'Kdy', isEn ? '19 January 2027' : '19. ledna 2027'),
+    confirmationRow(
+      isEn ? 'Where' : 'Kde',
+      isEn
+        ? 'Assembly hall of the South Moravian Regional Authority, Cejl, Brno'
+        : 'Aula Krajského úřadu Jihomoravského kraje, Cejl, Brno',
+    ),
+    confirmationRow(isEn ? 'School' : 'Škola', registration.school),
+    confirmationRow(isEn ? 'City' : 'Město', registration.city),
+    confirmationRow(isEn ? 'Name' : 'Jméno', registration.name),
+    confirmationRow(
+      isEn ? 'Registering' : 'Přihláška',
+      isSchool ? (isEn ? 'School group' : 'Skupina ze školy') : (isEn ? 'Myself' : 'Sám za sebe'),
+    ),
+    confirmationRow(isEn ? 'Students' : 'Studenti', students),
+  ].join('');
+
+  return {
+    subject: isEn
+      ? 'CTRL Day registration received — CTRL Europe'
+      : 'Přihláška na CTRL Day dorazila — CTRL Europe',
+    html: wrapConfirmationEmail({
+      isEn,
+      eyebrow: 'CTRL Day',
+      headline: isEn ? 'You’re registered.' : 'Jste přihlášeni.',
+      greeting: isEn
+        ? `Hi${firstName ? ` ${firstName}` : ''},`
+        : `Dobrý den${firstName ? `, ${firstName}` : ''},`,
+      intro: isEn
+        ? 'Thank you for registering for CTRL Day. Entry is free. There are 130 places and we take them in the order applications arrive — we will write if anything else is needed. You will choose the morning talks once we publish the list.'
+        : 'Děkujeme za přihlášku na CTRL Day. Vstup je zdarma. Míst je 130 a bereme je podle pořadí přihlášek — ozveme se, kdybychom ještě něco potřebovali. Dopolední přednášky si vyberete, až zveřejníme jejich seznam.',
+      summaryTitle: isEn ? 'Your registration' : 'Vaše přihláška',
+      rows,
+      outro: isEn
+        ? 'Questions? Write to info@ctrleurope.com. See you on 19 January.'
+        : 'Máte otázky? Napište na info@ctrleurope.com. Uvidíme se 19. ledna.',
+      ctaHref: articleUrl,
+      ctaLabel: isEn ? 'Open the announcement' : 'Otevřít aktualitu',
+      secondaryCtaHref: siteUrl,
+      secondaryCtaLabel: 'ctrleurope.com',
+    }),
+    to: registration.email,
+    replyTo: 'info@ctrleurope.com',
+  };
+}
+
 export function buildWorkshopInquiryEmail({ subject, replyTo, fields }) {
   const rows = fields.map(([label, value]) => emailRow(label, value)).join("");
   return {

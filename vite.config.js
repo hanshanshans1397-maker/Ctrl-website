@@ -11,6 +11,7 @@ import {
 } from './api/_lib/newsletter.js';
 import { handleRunRegisterSubmission } from './api/_lib/handle-run-register.js';
 import { handleChallengeRegisterSubmission } from './api/_lib/handle-challenge-register.js';
+import { handleCtrlDayRegisterSubmission } from './api/_lib/handle-ctrl-day-register.js';
 
 function readJsonBody(req) {
   return new Promise((resolve, reject) => {
@@ -124,6 +125,11 @@ export default defineConfig(({ mode }) => {
         {
           path: '/api/challenge-register',
           handler: handleChallengeRegisterSubmission,
+          errorMessage: 'Failed to save registration',
+        },
+        {
+          path: '/api/ctrl-day-register',
+          handler: handleCtrlDayRegisterSubmission,
           errorMessage: 'Failed to save registration',
         },
         {
