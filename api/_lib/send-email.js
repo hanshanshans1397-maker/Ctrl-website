@@ -1,4 +1,5 @@
 import { getApplyToEmail, getResendApiKey, getResendFromEmail, getSiteUrl } from './env.js';
+import { fetchWithRetry } from './network.js';
 
 function escapeHtml(value) {
   return String(value ?? "")
@@ -227,7 +228,7 @@ export async function sendEmail({ subject, html, to, replyTo }) {
     throw new Error("RESEND_API_KEY is not configured");
   }
 
-  const response = await fetch("https://api.resend.com/emails", {
+  const response = await fetchWithRetry("https://api.resend.com/emails", {
     method: "POST",
     headers: {
       Authorization: `Bearer ${apiKey}`,
