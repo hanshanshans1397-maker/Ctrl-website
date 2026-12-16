@@ -17,6 +17,7 @@ const pages = [
   ['/workshops', 0.9],
   ['/events', 0.8],
   ['/about', 0.8],
+  ['/diplomacie', 0.8],
   ['/news', 0.7],
   ['/join', 0.6],
   ['/newsletter', 0.4],

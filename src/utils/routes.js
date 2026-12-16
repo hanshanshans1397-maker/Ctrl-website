@@ -2,6 +2,7 @@ export const DARK_HERO_ROUTES = [
   '/',
   '/summit',
   '/about',
+  '/diplomacie',
   '/workshops',
   '/events',
   '/join',

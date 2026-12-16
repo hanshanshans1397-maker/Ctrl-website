@@ -31,8 +31,8 @@ export function SummitPageContent() {
           */}
           <div className="px-5 z-[3]">
             <span className="block text-xl text-accent mb-3">
-              <span className="cs">Léto 2027</span>
-              <span className="en">Summer 2027</span>
+              <span className="cs">Říjen 2027</span>
+              <span className="en">October 2027</span>
             </span>
             <div className="flex items-baseline gap-[0.15em] text-[clamp(42px,11vw,58px)] font-extrabold leading-[0.95] tracking-[-2px] text-bg">
               <span>Summit</span>
@@ -53,8 +53,8 @@ export function SummitPageContent() {
             className="mb-10 flex translate-y-4 items-center gap-5 opacity-0 max-sm:hidden"
           >
             <span className="text-xl text-accent">
-              <span className="cs">Léto 2027</span>
-              <span className="en">Summer 2027</span>
+              <span className="cs">Říjen 2027</span>
+              <span className="en">October 2027</span>
             </span>
           </div>
 
@@ -158,10 +158,10 @@ export function SummitPageContent() {
           </div>
           <div className="px-9 py-7 max-sm:px-4 max-sm:py-[18px]">
             <div className="cs font-mono text-[28px] font-bold text-white">
-              Léto
+              Říjen
             </div>
             <div className="en font-mono text-[28px] font-bold text-white">
-              Summer
+              October
             </div>
             <div className="mt-1 font-mono text-[10px] tracking-[2px] text-[rgba(255,255,255,0.6)] uppercase">
               2027
@@ -211,11 +211,17 @@ export function SummitPageContent() {
                 modern Europe. And young people should have a place where these
                 are discussed and where they co-decide.
               </p>
-              <p className="cs text-base leading-[1.85] font-light text-mid">
+              <p className="cs mb-5 text-base leading-[1.85] font-light text-mid">
                 CTRL Summit je takové místo.
               </p>
-              <p className="en text-base leading-[1.85] font-light text-mid">
+              <p className="en mb-5 text-base leading-[1.85] font-light text-mid">
                 CTRL Summit is that place.
+              </p>
+              <p className="cs text-base leading-[1.85] font-light text-mid">
+                Výstupy summitu předáme institucím, které rozhodují o digitální politice.
+              </p>
+              <p className="en text-base leading-[1.85] font-light text-mid">
+                We will hand the summit&apos;s outputs to the institutions that decide on digital policy.
               </p>
             </div>
             <div className="rev d2 about-side flex flex-col gap-4 pt-2 max-md:pt-0">
@@ -343,7 +349,7 @@ export function SummitPageContent() {
                 </h3>
                 <p className="cs text-sm leading-[1.8] font-light text-mid">
                   Jak AI mění práci, vzdělávání a demokratické procesy. Co to
-                  znamená pro mladé lidi kterí vyrůstají uvnitř těchto změn.
+                  znamená pro mladé lidi, kteří vyrůstají uvnitř těchto změn.
                 </p>
                 <p className="en text-sm leading-[1.8] font-light text-mid">
                   How AI is changing work, education and democratic processes.
@@ -416,7 +422,7 @@ export function SummitPageContent() {
                   Media and Democracy
                 </h3>
                 <p className="cs text-sm leading-[1.8] font-light text-mid">
-                  Algoritmy, echo chambers a filtráční bubliny. Jak digitální
+                  Algoritmy, echo chambers a filtrační bubliny. Jak digitální
                   média formují politické názory mladé generace.
                 </p>
                 <p className="en text-sm leading-[1.8] font-light text-mid">
@@ -935,26 +941,11 @@ export function SummitPageContent() {
                   stroke="currentColor"
                   strokeWidth="1.3"
                 >
-                  <circle cx="5.5" cy="8" r="2.5" />
-                  <circle
-                    cx="5.5"
-                    cy="8"
-                    r="0.7"
-                    fill="currentColor"
-                    stroke="none"
-                    opacity="0.7"
-                  />
-                  <path
-                    d="M10 5.5c1 .9 1.5 1.5 1.5 2.5S11 10.5 10 11"
-                    strokeLinecap="round"
-                  />
-                  <path
-                    d="M12.5 3.5c1.5 1.5 2 3 2 4.5S14 11 12.5 12.5"
-                    strokeLinecap="round"
-                    opacity="0.4"
-                  />
+                  <path d="M8 1.6 2 5h12L8 1.6Z" strokeLinejoin="round" />
+                  <path d="M3.5 6v6.2M6.5 6v6.2M9.5 6v6.2M12.5 6v6.2" strokeLinecap="round" />
+                  <path d="M2 12.5h12" strokeLinecap="round" />
                 </svg>
-                Média a podcast
+                Setkání s institucemi
               </h3>
               <h3 className="en mb-3 flex items-center gap-2 text-lg font-semibold tracking-[-0.3px] text-dark">
                 <svg
@@ -964,33 +955,17 @@ export function SummitPageContent() {
                   stroke="currentColor"
                   strokeWidth="1.3"
                 >
-                  <circle cx="5.5" cy="8" r="2.5" />
-                  <circle
-                    cx="5.5"
-                    cy="8"
-                    r="0.7"
-                    fill="currentColor"
-                    stroke="none"
-                    opacity="0.7"
-                  />
-                  <path
-                    d="M10 5.5c1 .9 1.5 1.5 1.5 2.5S11 10.5 10 11"
-                    strokeLinecap="round"
-                  />
-                  <path
-                    d="M12.5 3.5c1.5 1.5 2 3 2 4.5S14 11 12.5 12.5"
-                    strokeLinecap="round"
-                    opacity="0.4"
-                  />
+                  <path d="M8 1.6 2 5h12L8 1.6Z" strokeLinejoin="round" />
+                  <path d="M3.5 6v6.2M6.5 6v6.2M9.5 6v6.2M12.5 6v6.2" strokeLinecap="round" />
+                  <path d="M2 12.5h12" strokeLinecap="round" />
                 </svg>
-                Media &amp; Podcast
+                Meetings with institutions
               </h3>
               <p className="cs text-[13px] leading-[1.75] font-light text-mid">
-                Mediální zóna, live podcast a výroba obsahu přímo během akce.
+                Studenti diskutují s představiteli evropských a národních institucí a předávají jim své návrhy.
               </p>
               <p className="en text-[13px] leading-[1.75] font-light text-mid">
-                Media zone, live podcast and content creation directly during
-                the event.
+                Students discuss with representatives of European and national institutions and hand them their proposals.
               </p>
             </div>
             <div className="offer-card rev d4 relative overflow-hidden bg-card px-9 py-11 transition-colors duration-300 before:absolute before:right-0 before:bottom-0 before:left-0 before:h-0.5 before:origin-left before:scale-x-0 before:bg-accent before:transition-transform before:duration-400 hover:bg-bg2 hover:before:scale-x-100 max-lg:px-6 max-lg:py-8 max-sm:px-5 max-sm:py-7">
@@ -1114,7 +1089,7 @@ export function SummitPageContent() {
               </div>
               <p className="for-desc cs text-[13px] leading-[1.7] font-light text-mid">
                 Studentské organizace a youth platformy které chtějí navázat
-                spolupráci a sdílet zkusenosti.
+                spolupráci a sdílet zkušenosti.
               </p>
               <p className="for-desc en text-[13px] leading-[1.7] font-light text-mid">
                 Student organizations and youth platforms that want to build
@@ -1129,7 +1104,7 @@ export function SummitPageContent() {
                 Experts and speakers
               </div>
               <p className="for-desc cs text-[13px] leading-[1.7] font-light text-mid">
-                Odborníci na AI, média, právo a společnost kterí chtějí sdílet
+                Odborníci na AI, média, právo a společnost kteří chtějí sdílet
                 své zkušenosti s mladými.
               </p>
               <p className="for-desc en text-[13px] leading-[1.7] font-light text-mid">
@@ -1292,10 +1267,10 @@ export function SummitPageContent() {
             Digital Resilience
           </div>
           <div className="ticker-item cs flex shrink-0 items-center gap-11 px-11 font-mono text-[11px] font-normal tracking-[2px] text-mid uppercase">
-            Léto 2027
+            Říjen 2027
           </div>
           <div className="ticker-item en flex shrink-0 items-center gap-11 px-11 font-mono text-[11px] font-normal tracking-[2px] text-mid uppercase">
-            Summer 2027
+            October 2027
           </div>
           <div className="ticker-item cs flex shrink-0 items-center gap-11 px-11 font-mono text-[11px] font-normal tracking-[2px] text-mid uppercase">
             2 dny

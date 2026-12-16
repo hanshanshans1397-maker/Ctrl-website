@@ -32,9 +32,16 @@ const COOP_TYPES = [
   ],
   [
     'summit',
-    'CTRL Summit 2026', 'CTRL Summit 2026',
+    'CTRL Summit 2027', 'CTRL Summit 2027',
     'Institucionální registrace nebo sponzorství summitu.',
     'Institutional registration or summit sponsorship.',
+  ],
+  [
+    'diplomacy',
+    'Chci se zapojit do diplomatické a mezinárodní práce',
+    'I want to get involved in diplomatic and international work',
+    'Jednání s institucemi a práce v mezinárodní síti.',
+    'Work with institutions and in the international network.',
   ],
   [
     'other',
@@ -182,8 +189,8 @@ export function JoinPageContent() {
                 </div>
                 <div className="flex items-center gap-4 py-5 text-sm font-light text-mid transition-[color,padding-left] duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] hover:pl-2.5 hover:text-dark">
                   <div className="h-1 w-1 shrink-0 rounded-full bg-accent" aria-hidden="true" />
-                  <span className="cs">CTRL Summit 2026: registrace</span>
-                  <span className="en">CTRL Summit 2026: registration</span>
+                  <span className="cs">CTRL Summit 2027: registrace</span>
+                  <span className="en">CTRL Summit 2027: registration</span>
                 </div>
               </div>
             </div>
@@ -476,7 +483,7 @@ export function JoinPageContent() {
             Digital Resilience
           </div>
           <div className="ticker-item flex shrink-0 items-center gap-11 px-11 font-mono text-[11px] font-normal tracking-[2px] text-mid uppercase">
-            CTRL Summit 2026
+            CTRL Summit 2027
           </div>
           <div className="ticker-item cs flex shrink-0 items-center gap-11 px-11 font-mono text-[11px] font-normal tracking-[2px] text-mid uppercase">
             AI povědomí

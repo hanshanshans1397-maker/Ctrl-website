@@ -9,7 +9,8 @@ Web je dvojjazyčný (čeština / angličtina), jazyk se přepíná na stránce.
 
 - [Domů / Home](https://ctrleurope.com/): Poslání a přehled aktivit CTRL Europe.
 - [O nás / About](https://ctrleurope.com/about): Kdo jsme, na co se zaměřujeme a proč.
-- [CTRL Summit 2026](https://ctrleurope.com/summit): Vlajková konference CTRL Europe v Brně.
+- [Diplomacie / Diplomacy](https://ctrleurope.com/diplomacie): Diplomatická a advokační práce — hlas mladých tam, kde se rozhoduje o pravidlech digitálního světa. / Diplomatic and advocacy work — the voice of young people where the rules of the digital world are decided.
+- [CTRL Summit 2027](https://ctrleurope.com/summit): Vlajková konference CTRL Europe v Brně.
 - [Workshopy / Workshops](https://ctrleurope.com/workshops): Zážitkové workshopy o manipulaci, dezinformacích a deepfacích pro školy i veřejnost.
 - [Akce / Events](https://ctrleurope.com/events): CTRL RUN, CTRL CHALLENGE, CTRL DAY, CTRL EXCHANGE, CTRL WORKSHOP DAY, CTRL DEBATE.
 - [Aktuality / News](https://ctrleurope.com/news): Novinky, články a oznámení.

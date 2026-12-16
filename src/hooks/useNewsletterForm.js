@@ -37,8 +37,8 @@ export const NEWSLETTER_PREFERENCE_OPTIONS = [
     value: 'media',
     cs: 'Média a podcasty',
     en: 'Media and podcasts',
-    descCs: 'Nové epizody podcastu CTRL+ALT a další video obsah.',
-    descEn: 'New episodes of the CTRL+ALT podcast and other video content.',
+    descCs: 'Video a další mediální obsah CTRL Europe.',
+    descEn: 'Video and other media from CTRL Europe.',
   },
 ];
 

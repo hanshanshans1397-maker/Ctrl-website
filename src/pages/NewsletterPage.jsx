@@ -83,11 +83,11 @@ export default function NewsletterPage() {
             <h1 className="page-title en text-bg">Your pick, in your inbox.</h1>
           </div>
           <p className="page-sub cs max-w-[600px] text-lg leading-[1.65] font-light text-[rgba(245,245,243,0.65)] max-sm:text-[15px]">
-            Summit v Brně, workshopy na školách, charitativní běhy, podcast CTRL+ALT. Napíšeme vám
+            Summit v Brně, workshopy na školách a charitativní běhy. Napíšeme vám
             jen o tom, co vás opravdu zajímá.
           </p>
           <p className="page-sub en max-w-[600px] text-lg leading-[1.65] font-light text-[rgba(245,245,243,0.65)] max-sm:text-[15px]">
-            The summit in Brno, workshops in schools, charity runs, the CTRL+ALT podcast. We will
+            The summit in Brno, workshops in schools and charity runs. We will
             write to you only about what you actually care about.
           </p>
 

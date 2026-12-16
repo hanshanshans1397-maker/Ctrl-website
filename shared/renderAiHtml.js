@@ -1,3 +1,4 @@
+import { DIPLOMACY } from './diplomacy.js';
 import { EVENTS } from './events.js';
 import { NEWS, getNewsBySlug } from '../src/data/news.js';
 import { SITE_NAME, getPageKeyForPath, getPageMeta, normalizePath } from './pageMetaData.js';
@@ -55,6 +56,40 @@ function renderArticle(article, lang) {
 <p><time datetime="${esc(article.published || article.date)}">${esc(article.published || article.date)}</time></p>
 <p>${esc(article.excerpt?.[lang])}</p>
 ${(article.sections || []).map((s) => renderSection(s, lang)).join('\n')}
+</article>`;
+}
+
+function renderDiplomacy(lang) {
+  const text = (field) => esc(String(field?.[lang] ?? '').replace(/\n/g, ' '));
+  const pillars = DIPLOMACY.pillars.items
+    .map((item) => `<h3>${text(item.title)}</h3><p>${text(item.body)}</p>`)
+    .join('');
+  const steps = DIPLOMACY.process.steps
+    .map(
+      (step) =>
+        `<li>${text(step.title)}${step.detail ? ` (${text(step.detail)})` : ''}</li>`,
+    )
+    .join('');
+  const visits = DIPLOMACY.timeline.items
+    .map((item) => `<li>${text(item.title)}${item.meta ? ` — ${text(item.meta)}` : ''}</li>`)
+    .join('');
+
+  return `<article lang="${lang}">
+<h2>${text(DIPLOMACY.hero.title)}</h2>
+<p><strong>${text(DIPLOMACY.hero.subtitle)}</strong></p>
+<p>${text(DIPLOMACY.hero.body)}</p>
+<h2>${text(DIPLOMACY.pillars.title)} ${text(DIPLOMACY.pillars.titleEm)}</h2>
+${pillars}
+<h2>${text(DIPLOMACY.process.title)} ${text(DIPLOMACY.process.titleEm)}</h2>
+<ol>${steps}</ol>
+<h2>${text(DIPLOMACY.timeline.title)} ${text(DIPLOMACY.timeline.titleEm)}</h2>
+<ul>${visits}</ul>
+<p>${text(DIPLOMACY.timeline.note)}</p>
+<h2>${text(DIPLOMACY.impartiality.lead)}</h2>
+<p>${text(DIPLOMACY.impartiality.body)}</p>
+<h2>${text(DIPLOMACY.institutions.title)}</h2>
+<p>${text(DIPLOMACY.institutions.inviteLead)} CTRL Day ${text(DIPLOMACY.institutions.inviteAnd)} CTRL Summit.</p>
+<blockquote><p>${text(DIPLOMACY.quote)}</p></blockquote>
 </article>`;
 }
 
@@ -129,6 +164,7 @@ export function renderAiHtml({ pathname, origin }) {
 
     let extra = '';
     if (pageKey === 'events') extra = renderEvents(lang, origin);
+    if (pageKey === 'diplomacy') extra = renderDiplomacy(lang);
     if (pageKey === 'aktuality') extra = renderNewsList(lang, origin);
     return `<section lang="${lang}"><h1>${esc(meta.title)}</h1><p>${esc(meta.description)}</p></section>${extra}`;
   }).join('\n<hr />\n');

@@ -287,13 +287,13 @@ export function AboutPageContent() {
                   thinking are especially important for this part of Europe.
                 </p>
                 <p className="cs text-base font-light leading-[1.85] text-mid mb-5">
-                  Nejsme aktivistická organizace. Nejsme politická platforma.
-                  Jsme vzdělávací a výzkumná youth organizace s mezinárodními
-                  ambicemi.
+                  Nejsme politická strana ani aktivistická skupina. Jsme
+                  nestranná vzdělávací, výzkumná a diplomatická youth
+                  organizace s mezinárodními ambicemi.
                 </p>
                 <p className="en text-base font-light leading-[1.85] text-mid mb-5">
-                  We are not an activist organization. We are not a political
-                  platform. We are an educational and research youth
+                  We are not a political party or an activist group. We are a
+                  non-partisan educational, research and diplomatic youth
                   organization with international ambitions.
                 </p>
               </div>
@@ -325,6 +325,15 @@ export function AboutPageContent() {
                   </span>
                   <span className="text-[15px] font-normal text-dark en">
                     Educational and research focus
+                  </span>
+                </div>
+                <div className="bg-card py-7 px-8 flex items-center gap-4 transition-[padding-left] duration-300 hover:pl-11">
+                  <div className="w-1 h-1 bg-accent rounded-full shrink-0"></div>
+                  <span className="text-[15px] font-normal text-dark cs">
+                    Diplomacie a advokace za mladé
+                  </span>
+                  <span className="text-[15px] font-normal text-dark en">
+                    Diplomacy and advocacy for young people
                   </span>
                 </div>
                 <div className="bg-card py-7 px-8 flex items-center gap-4 transition-[padding-left] duration-300 hover:pl-11">
@@ -372,19 +381,59 @@ export function AboutPageContent() {
           <div className="area-stack mt-10 flex flex-col max-lg:mt-8">
             <div className="area-item rev d1 py-10 px-8 grid grid-cols-[132px_1fr] gap-10 items-start max-lg:grid-cols-1 max-lg:gap-4 max-lg:py-8 max-lg:px-5">
               <div className="font-mono text-[11px] tracking-[2px] uppercase text-accent pt-1 max-lg:hidden">
-                <span className="cs">01 Výzkum</span>
-                <span className="en">01 Research</span>
+                <span className="cs">01 Diplomacie</span>
+                <span className="en">01 Diplomacy</span>
               </div>
               <div>
                 <h3 className="text-[22px] font-semibold tracking-[-0.5px] mb-4 text-dark cs max-lg:flex max-lg:items-baseline max-lg:gap-3 max-lg:text-xl max-lg:mb-3">
                   <span className="hidden max-lg:inline font-mono text-accent text-lg font-bold tracking-normal">
                     01
                   </span>
-                  Výzkum
+                  Diplomacie a mezinárodní politika
                 </h3>
                 <h3 className="text-[22px] font-semibold tracking-[-0.5px] mb-4 text-dark en max-lg:flex max-lg:items-baseline max-lg:gap-3 max-lg:text-xl max-lg:mb-3">
                   <span className="hidden max-lg:inline font-mono text-accent text-lg font-bold tracking-normal">
                     01
+                  </span>
+                  Diplomacy and international policy
+                </h3>
+                <p className="text-[15px] font-light leading-[1.8] text-mid cs max-lg:text-base max-lg:font-normal max-lg:leading-[1.7] max-lg:text-dark/75">
+                  Jednáme s kraji, městy, státními a evropskými institucemi a
+                  posouváme návrhy mladých tam, kde se rozhoduje o pravidlech
+                  digitálního světa. Budujeme mezinárodní síť mládežnických a
+                  vzdělávacích organizací ve střední Evropě.
+                </p>
+                <p className="text-[15px] font-light leading-[1.8] text-mid en max-lg:text-base max-lg:font-normal max-lg:leading-[1.7] max-lg:text-dark/75">
+                  We work with regions, cities, national and European
+                  institutions, bringing young people&apos;s proposals to where
+                  the rules of the digital world are made. We are building an
+                  international network of youth and education organisations
+                  across Central Europe.
+                </p>
+                <Link
+                  to="/diplomacie"
+                  className="mt-5 inline-block text-[13px] font-medium tracking-[-0.1px] text-accent no-underline transition-colors duration-200 hover:text-dark"
+                >
+                  <span className="cs">Více o diplomacii →</span>
+                  <span className="en">More on diplomacy →</span>
+                </Link>
+              </div>
+            </div>
+            <div className="area-item rev d2 py-10 px-8 grid grid-cols-[132px_1fr] gap-10 items-start max-lg:grid-cols-1 max-lg:gap-4 max-lg:py-8 max-lg:px-5">
+              <div className="font-mono text-[11px] tracking-[2px] uppercase text-accent pt-1 max-lg:hidden">
+                <span className="cs">02 Výzkum</span>
+                <span className="en">02 Research</span>
+              </div>
+              <div>
+                <h3 className="text-[22px] font-semibold tracking-[-0.5px] mb-4 text-dark cs max-lg:flex max-lg:items-baseline max-lg:gap-3 max-lg:text-xl max-lg:mb-3">
+                  <span className="hidden max-lg:inline font-mono text-accent text-lg font-bold tracking-normal">
+                    02
+                  </span>
+                  Výzkum
+                </h3>
+                <h3 className="text-[22px] font-semibold tracking-[-0.5px] mb-4 text-dark en max-lg:flex max-lg:items-baseline max-lg:gap-3 max-lg:text-xl max-lg:mb-3">
+                  <span className="hidden max-lg:inline font-mono text-accent text-lg font-bold tracking-normal">
+                    02
                   </span>
                   Research
                 </h3>
@@ -392,33 +441,33 @@ export function AboutPageContent() {
                   Analyzujeme digitální hrozby v kontextu střední Evropy.
                   Zkoumáme vliv dezinformací na mladé voliče, šíření deepfakes v
                   mediálním prostoru a dopady algoritmické manipulace na
-                  politické názory. Naše výstupy jsou určeny pro školy, média,
+                  politické názory. Naše výstupy budou určeny pro školy, média,
                   think tanky a evropské instituce.
                 </p>
                 <p className="text-[15px] font-light leading-[1.8] text-mid en max-lg:text-base max-lg:font-normal max-lg:leading-[1.7] max-lg:text-dark/75">
                   We analyze digital threats in the context of Central Europe.
                   We study the influence of disinformation on young voters, the
                   spread of deepfakes in the media and the impact of algorithmic
-                  manipulation on political views. Our outputs are intended for
-                  schools, media, think tanks and European institutions.
+                  manipulation on political views. Our outputs will be intended
+                  for schools, media, think tanks and European institutions.
                 </p>
               </div>
             </div>
-            <div className="area-item rev d2 py-10 px-8 grid grid-cols-[132px_1fr] gap-10 items-start max-lg:grid-cols-1 max-lg:gap-4 max-lg:py-8 max-lg:px-5">
+            <div className="area-item rev d3 py-10 px-8 grid grid-cols-[132px_1fr] gap-10 items-start max-lg:grid-cols-1 max-lg:gap-4 max-lg:py-8 max-lg:px-5">
               <div className="font-mono text-[11px] tracking-[2px] uppercase text-accent pt-1 max-lg:hidden">
-                <span className="cs">02 Vzdělávání</span>
-                <span className="en">02 Edu</span>
+                <span className="cs">03 Workshopy</span>
+                <span className="en">03 Workshops</span>
               </div>
               <div>
                 <h3 className="text-[22px] font-semibold tracking-[-0.5px] mb-4 text-dark cs max-lg:flex max-lg:items-baseline max-lg:gap-3 max-lg:text-xl max-lg:mb-3">
                   <span className="hidden max-lg:inline font-mono text-accent text-lg font-bold tracking-normal">
-                    02
+                    03
                   </span>
                   Workshopy
                 </h3>
                 <h3 className="text-[22px] font-semibold tracking-[-0.5px] mb-4 text-dark en max-lg:flex max-lg:items-baseline max-lg:gap-3 max-lg:text-xl max-lg:mb-3">
                   <span className="hidden max-lg:inline font-mono text-accent text-lg font-bold tracking-normal">
-                    02
+                    03
                   </span>
                   Workshops
                 </h3>
@@ -436,40 +485,6 @@ export function AboutPageContent() {
                   how to maintain a critical perspective on digital content. For
                   partner schools we look for funding so the workshops can be
                   free for them.
-                </p>
-              </div>
-            </div>
-            <div className="area-item rev d3 py-10 px-8 grid grid-cols-[132px_1fr] gap-10 items-start max-lg:grid-cols-1 max-lg:gap-4 max-lg:py-8 max-lg:px-5">
-              <div className="font-mono text-[11px] tracking-[2px] uppercase text-accent pt-1 max-lg:hidden">
-                <span className="cs">03 Média</span>
-                <span className="en">03 Media</span>
-              </div>
-              <div>
-                <h3 className="text-[22px] font-semibold tracking-[-0.5px] mb-4 text-dark cs max-lg:flex max-lg:items-baseline max-lg:gap-3 max-lg:text-xl max-lg:mb-3">
-                  <span className="hidden max-lg:inline font-mono text-accent text-lg font-bold tracking-normal">
-                    03
-                  </span>
-                  Média a podcasty
-                </h3>
-                <h3 className="text-[22px] font-semibold tracking-[-0.5px] mb-4 text-dark en max-lg:flex max-lg:items-baseline max-lg:gap-3 max-lg:text-xl max-lg:mb-3">
-                  <span className="hidden max-lg:inline font-mono text-accent text-lg font-bold tracking-normal">
-                    03
-                  </span>
-                  Media and podcasts
-                </h3>
-                <p className="text-[15px] font-light leading-[1.8] text-mid cs max-lg:text-base max-lg:font-normal max-lg:leading-[1.7] max-lg:text-dark/75">
-                  Podcast CTRL+ALT přináší rozhovory s experty, novináři a lidmi
-                  z evropských institucí. Témata: AI, mediální gramotnost,
-                  svoboda slova online, dezinformace a budoucnost demokracie.
-                  Tvoříme obsah který skutečně vzdělává. Na platformách kde
-                  mladí lidé jsou.
-                </p>
-                <p className="text-[15px] font-light leading-[1.8] text-mid en max-lg:text-base max-lg:font-normal max-lg:leading-[1.7] max-lg:text-dark/75">
-                  The CTRL+ALT podcast brings conversations with experts,
-                  journalists and people from European institutions. Topics: AI,
-                  media literacy, online freedom of speech, disinformation and
-                  the future of democracy. We create content that truly
-                  educates. On platforms where young people actually are.
                 </p>
               </div>
             </div>
@@ -526,14 +541,14 @@ export function AboutPageContent() {
                   Conferences and summits
                 </h3>
                 <p className="text-[15px] font-light leading-[1.8] text-mid cs max-lg:text-base max-lg:font-normal max-lg:leading-[1.7] max-lg:text-dark/75">
-                  CTRL Summit 2026 bude první mezinárodní konferencí CTRL
-                  Europe. Brno, léto 2026, dva dny. Keynotes, panelové diskuze,
+                  CTRL Summit 2027 bude první mezinárodní konferencí CTRL
+                  Europe. Brno, říjen 2027, dva dny. Keynotes, panelové diskuze,
                   workshopy. Místo kde se setkává mladá středoevropská generace
                   a buduje společnou odpověď na digitální výzvy současnosti.
                 </p>
                 <p className="text-[15px] font-light leading-[1.8] text-mid en max-lg:text-base max-lg:font-normal max-lg:leading-[1.7] max-lg:text-dark/75">
-                  CTRL Summit 2026 will be the first international CTRL Europe
-                  conference. Brno, summer 2026, two days. Keynotes, panel discussions,
+                  CTRL Summit 2027 will be the first international CTRL Europe
+                  conference. Brno, October 2027, two days. Keynotes, panel discussions,
                   workshops. Where the young Central European generation meets
                   and builds a common response to today's digital challenges.
                 </p>
@@ -939,7 +954,7 @@ export function AboutPageContent() {
                   <strong className="font-medium text-dark">
                     Hlavní rada
                   </strong>{" "}
-                  propojuje předsednictvo s národními týmy. Předsedá mu Dominik
+                  propojuje předsednictvo s národními týmy. Předsedá jí Dominik
                   Ševela. Rada drží společný směr napříč zeměmi, aniž by stíral
                   místní kontext.
                 </p>
@@ -1084,7 +1099,7 @@ export function AboutPageContent() {
               </div>
               <blockquote className="mt-8 max-w-[540px] border-l-[3px] border-l-accent pl-6 sm:pl-7">
                 <p className="cs text-[15px] font-medium leading-[1.75] text-dark">
-                  Neslibujeme revoluci. Slibujeme poctivé práci na problému
+                  Neslibujeme revoluci. Slibujeme poctivou práci na problému
                   který je skutečný a který dlouhodobě záleží.
                 </p>
                 <p className="en text-[15px] font-medium leading-[1.75] text-dark">

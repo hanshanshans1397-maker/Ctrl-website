@@ -2,6 +2,7 @@ import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { Layout } from './components/Layout';
 import { LangProvider } from './context/LangContext';
 import AboutPage from './pages/AboutPage';
+import DiplomacyPage from './pages/DiplomacyPage';
 import ArticleTemplatePage from './pages/ArticleTemplatePage';
 import HomePage from './pages/HomePage';
 import ApplyPage from './pages/ApplyPage';
@@ -28,6 +29,7 @@ export default function App() {
           <Route element={<Layout />}>
             <Route index element={<HomePage />} />
             <Route path="about" element={<AboutPage />} />
+            <Route path="diplomacie" element={<DiplomacyPage />} />
             <Route path="news" element={<AktualityPage />} />
             <Route path="news/:slug" element={<NewsArticlePage />} />
             {/* Články a výzkum se nyní píší v Aktualitách — staré cesty přesměrováváme */}

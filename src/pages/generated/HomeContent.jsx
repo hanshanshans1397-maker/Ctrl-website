@@ -182,7 +182,7 @@ export function HomePageContent() {
                 </p>
                 <p className="cs text-base font-light leading-[1.85] text-mid mb-5">
                   <strong className="text-dark font-medium">
-                    CTRL Europe tuto propast překlenžuje. Ne akademicky.
+                    CTRL Europe tuto propast překlenuje. Ne akademicky.
                     Prakticky. Přímo tam, kde mladí lidé jsou.
                   </strong>
                 </p>
@@ -329,13 +329,80 @@ export function HomePageContent() {
             </h2>
           </div>
           <div className="what-grid grid grid-cols-4 sep-grid max-lg:grid-cols-2 max-sm:grid-cols-1">
-            {/* 01 — Výzkum */}
+            {/* 01 — Diplomacie */}
             <Link
-              to="/news"
+              to="/diplomacie"
               className="what-card rev d1 group flex h-full min-w-0 flex-col bg-card py-[52px] px-10 max-sm:py-10 max-sm:px-6 relative overflow-hidden no-underline text-inherit transition-colors duration-300 hover:bg-bg2 after:content-[''] after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-accent after:scale-x-0 after:origin-left after:transition-transform after:duration-400 hover:after:scale-x-100"
             >
               <div className="what-num font-mono text-[32px] leading-none font-bold text-accent max-lg:text-2xl mb-8 max-sm:mb-5">
                 01
+              </div>
+              {/* Columned institution — diplomacy and policy */}
+              <svg
+                className="what-icon w-12 h-12 mb-7 max-sm:mb-5"
+                viewBox="0 0 48 48"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M6 18 L24 6 L42 18 Z"
+                  fill="rgba(74,123,255,0.1)"
+                  stroke="#4a7bff"
+                  strokeWidth="1.5"
+                  strokeLinejoin="round"
+                />
+                <path
+                  d="M8 18h32"
+                  stroke="#4a7bff"
+                  strokeWidth="1.5"
+                />
+                <path
+                  d="M14 20v16M21 20v16M28 20v16M35 20v16"
+                  stroke="#4a7bff"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
+                />
+                <path
+                  d="M21 36v-7h6v7"
+                  stroke="#4a7bff"
+                  strokeWidth="1.2"
+                  opacity="0.55"
+                />
+                <path
+                  d="M8 36h32M6 41h36"
+                  stroke="#4a7bff"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
+                />
+              </svg>
+              <h3 className="what-name cs text-[22px] max-sm:text-xl font-semibold tracking-[-0.5px] text-dark mb-4 leading-tight">
+                Diplomacie a mezinárodní politika
+              </h3>
+              <h3 className="what-name en text-[22px] max-sm:text-xl font-semibold tracking-[-0.5px] text-dark mb-4 leading-tight">
+                Diplomacy and international policy
+              </h3>
+              <p className="what-desc cs text-sm font-light leading-[1.75] text-mid">
+                Jednáme s kraji, městy, státními a evropskými institucemi a
+                posouváme návrhy mladých tam, kde se rozhoduje o pravidlech
+                digitálního světa. Budujeme mezinárodní síť mládežnických a
+                vzdělávacích organizací ve střední Evropě.
+              </p>
+              <p className="what-desc en text-sm font-light leading-[1.75] text-mid">
+                We work with regions, cities, national and European
+                institutions, bringing young people&apos;s proposals to where
+                the rules of the digital world are made. We are building an
+                international network of youth and education organisations
+                across Central Europe.
+              </p>
+            </Link>
+
+            {/* 02 — Výzkum */}
+            <Link
+              to="/news"
+              className="what-card rev d2 group flex h-full min-w-0 flex-col bg-card py-[52px] px-10 max-sm:py-10 max-sm:px-6 relative overflow-hidden no-underline text-inherit transition-colors duration-300 hover:bg-bg2 after:content-[''] after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-accent after:scale-x-0 after:origin-left after:transition-transform after:duration-400 hover:after:scale-x-100"
+            >
+              <div className="what-num font-mono text-[32px] leading-none font-bold text-accent max-lg:text-2xl mb-8 max-sm:mb-5">
+                02
               </div>
               {/* CPU chip + magnifying glass — digital threat research */}
               <svg
@@ -408,24 +475,22 @@ export function HomePageContent() {
                 Research
               </h3>
               <p className="what-desc cs text-sm font-light leading-[1.75] text-mid">
-                Analyzujeme digitální hrozby, dezinformace a vliv AI na
-                středoevropskou společnost. Produkujeme výzkumné zprávy pro
-                školy, média a instituce.
+                Připravujeme výzkum digitálních hrozeb, dezinformací a vlivu AI
+                na středoevropskou společnost.
               </p>
               <p className="what-desc en text-sm font-light leading-[1.75] text-mid">
-                We analyze digital threats, disinformation and the impact of AI
-                on Central European society. We produce research reports for
-                schools, media and institutions.
+                We are preparing research on digital threats, disinformation
+                and the impact of AI on Central European society.
               </p>
             </Link>
 
-            {/* 02 — Workshopy */}
+            {/* 03 — Workshopy */}
             <Link
               to="/workshops"
-              className="what-card rev d2 group flex h-full min-w-0 flex-col bg-card py-[52px] px-10 max-sm:py-10 max-sm:px-6 relative overflow-hidden no-underline text-inherit transition-colors duration-300 hover:bg-bg2 after:content-[''] after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-accent after:scale-x-0 after:origin-left after:transition-transform after:duration-400 hover:after:scale-x-100"
+              className="what-card rev d3 group flex h-full min-w-0 flex-col bg-card py-[52px] px-10 max-sm:py-10 max-sm:px-6 relative overflow-hidden no-underline text-inherit transition-colors duration-300 hover:bg-bg2 after:content-[''] after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-accent after:scale-x-0 after:origin-left after:transition-transform after:duration-400 hover:after:scale-x-100"
             >
               <div className="what-num font-mono text-[32px] leading-none font-bold text-accent max-lg:text-2xl mb-8 max-sm:mb-5">
-                02
+                03
               </div>
               {/* Terminal window >_ — hands-on digital education */}
               <svg
@@ -500,90 +565,6 @@ export function HomePageContent() {
               </p>
             </Link>
 
-            {/* 03 — Média */}
-            <Link
-              to="/news"
-              className="what-card rev d3 group flex h-full min-w-0 flex-col bg-card py-[52px] px-10 max-sm:py-10 max-sm:px-6 relative overflow-hidden no-underline text-inherit transition-colors duration-300 hover:bg-bg2 after:content-[''] after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-accent after:scale-x-0 after:origin-left after:transition-transform after:duration-400 hover:after:scale-x-100"
-            >
-              <div className="what-num font-mono text-[32px] leading-none font-bold text-accent max-lg:text-2xl mb-8 max-sm:mb-5">
-                03
-              </div>
-              {/* Eye with viewfinder + scan lines — critical media literacy */}
-              <svg
-                className="what-icon w-12 h-12 mb-7 max-sm:mb-5"
-                viewBox="0 0 48 48"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  d="M4 24c5-9 11-14 20-14s15 5 20 14c-5 9-11 14-20 14S9 33 4 24z"
-                  fill="rgba(74,123,255,0.08)"
-                  stroke="#4a7bff"
-                  strokeWidth="1.5"
-                />
-                <circle
-                  cx="24"
-                  cy="24"
-                  r="7"
-                  fill="rgba(74,123,255,0.15)"
-                  stroke="#4a7bff"
-                  strokeWidth="1.5"
-                />
-                <circle cx="24" cy="24" r="3" fill="#4a7bff" opacity="0.55" />
-                <path
-                  d="M4 20h6M38 20h6M4 28h6M38 28h6"
-                  stroke="#4a7bff"
-                  strokeWidth="1"
-                  strokeLinecap="round"
-                  opacity="0.3"
-                />
-                <path
-                  d="M7 7v6M7 7h6"
-                  stroke="#4a7bff"
-                  strokeWidth="1.2"
-                  strokeLinecap="round"
-                  opacity="0.4"
-                />
-                <path
-                  d="M41 7v6M41 7h-6"
-                  stroke="#4a7bff"
-                  strokeWidth="1.2"
-                  strokeLinecap="round"
-                  opacity="0.4"
-                />
-                <path
-                  d="M7 41v-6M7 41h6"
-                  stroke="#4a7bff"
-                  strokeWidth="1.2"
-                  strokeLinecap="round"
-                  opacity="0.4"
-                />
-                <path
-                  d="M41 41v-6M41 41h-6"
-                  stroke="#4a7bff"
-                  strokeWidth="1.2"
-                  strokeLinecap="round"
-                  opacity="0.4"
-                />
-              </svg>
-              <h3 className="what-name cs text-[22px] max-sm:text-xl font-semibold tracking-[-0.5px] text-dark mb-4 leading-tight">
-                Média
-              </h3>
-              <h3 className="what-name en text-[22px] max-sm:text-xl font-semibold tracking-[-0.5px] text-dark mb-4 leading-tight">
-                Media
-              </h3>
-              <p className="what-desc cs text-sm font-light leading-[1.75] text-mid">
-                Podcast CTRL+ALT, videokontent, digitální vzdělávání. Vytváříme
-                obsah, který skutečně vzdělává. Na platformách, kde mladí lidé
-                jsou.
-              </p>
-              <p className="what-desc en text-sm font-light leading-[1.75] text-mid">
-                CTRL+ALT Podcast, video content, digital education. We create
-                content that truly educates. On platforms where young people
-                actually are.
-              </p>
-            </Link>
-
             {/* 04 — Summit */}
             <Link
               to="/summit"
@@ -641,12 +622,12 @@ export function HomePageContent() {
                 International Summit
               </h3>
               <p className="what-desc cs text-sm font-light leading-[1.75] text-mid">
-                CTRL Summit 2026 je první mezinárodní konference pro mladou
-                středoevropskou generaci. Brno, léto 2026, dva dny.
+                CTRL Summit 2027 je první mezinárodní konference pro mladou
+                středoevropskou generaci. Brno, říjen 2027.
               </p>
               <p className="what-desc en text-sm font-light leading-[1.75] text-mid">
-                CTRL Summit 2026 is the first international conference for the
-                young Central European generation. Brno, summer 2026, two days.
+                CTRL Summit 2027 is the first international conference for the
+                young Central European generation. Brno, October 2027.
               </p>
             </Link>
           </div>

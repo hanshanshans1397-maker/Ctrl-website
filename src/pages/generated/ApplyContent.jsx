@@ -33,11 +33,15 @@ const HEAR_ABOUT_LABELS = {
 const CELLS = [
   ["pr", "PR a komunikace", "PR and communications"],
   ["social", "Sociální sítě", "Social media"],
-  ["podcast", "Podcast", "Podcast"],
   ["research", "Research", "Research"],
   ["design", "Grafika a design", "Graphics and design"],
   ["video", "Video", "Video"],
   ["intl", "Mezinárodní vztahy", "International relations"],
+  [
+    "diplomacy",
+    "Chci se zapojit do diplomatické a mezinárodní práce",
+    "I want to get involved in diplomatic and international work",
+  ],
   ["events", "Eventy", "Events"],
   ["nevim", "Ještě nevím", "Not sure yet"],
 ];
@@ -863,7 +867,7 @@ export function ApplyPageContent() {
             Digital Resilience
           </div>
           <div className="ticker-item flex shrink-0 items-center gap-11 px-11 font-mono text-[11px] font-normal tracking-[2px] text-mid uppercase">
-            CTRL Summit 2026
+            CTRL Summit 2027
           </div>
           <div className="ticker-item cs flex shrink-0 items-center gap-11 px-11 font-mono text-[11px] font-normal tracking-[2px] text-mid uppercase">
             AI povědomí

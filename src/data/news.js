@@ -605,7 +605,7 @@ export const NEWS = [
         en: ["Launched", "16 Dec", "Online campaigns"],
       },
     },
-    category: { cs: "Spolupráce", en: "Cooperation" },
+    category: { cs: "Diplomacie", en: "Diplomacy" },
     title: {
       cs: "Den hejtmanem + workshopy pro kandidáty",
       en: "Den hejtmanem and workshops for the candidates",

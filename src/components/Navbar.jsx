@@ -25,6 +25,16 @@ const NAV_ITEMS = [
     ),
   },
   {
+    to: '/diplomacie', cs: 'Diplomacie', en: 'Diplomacy',
+    icon: (cls) => (
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.3" className={cls}>
+        <path d="M8 1.7 2.2 5h11.6L8 1.7Z" strokeLinejoin="round" />
+        <path d="M3.6 5.6v6.2M6.5 5.6v6.2M9.5 5.6v6.2M12.4 5.6v6.2" strokeLinecap="round" />
+        <path d="M2.2 12.2h11.6" strokeLinecap="round" />
+      </svg>
+    ),
+  },
+  {
     to: '/news', cs: 'Aktuality', en: 'News',
     icon: (cls) => (
       <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.3" className={cls}>

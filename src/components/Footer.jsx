@@ -134,6 +134,13 @@ export function Footer() {
                 <span className="en">About</span>
               </Link>
               <Link
+                to="/diplomacie"
+                className="mb-2 block text-[13px] font-light text-[rgba(245,245,243,0.4)] no-underline transition-colors duration-200 hover:text-bg"
+              >
+                <span className="cs">Diplomacie</span>
+                <span className="en">Diplomacy</span>
+              </Link>
+              <Link
                 to="/news"
                 className="mb-2 block text-[13px] font-light text-[rgba(245,245,243,0.4)] no-underline transition-colors duration-200 hover:text-bg"
               >
@@ -144,7 +151,7 @@ export function Footer() {
                 to="/summit"
                 className="mb-2 block text-[13px] font-light text-[rgba(245,245,243,0.4)] no-underline transition-colors duration-200 hover:text-bg"
               >
-                Summit 2026
+                Summit 2027
               </Link>
               <Link
                 to="/workshops"

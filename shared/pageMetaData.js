@@ -5,14 +5,26 @@ export const PAGE_META = {
     cs: {
       title: 'CTRL Europe | Digitální odolnost pro novou evropskou generaci',
       description:
-        'CTRL Europe — Budujeme digitální odolnost pro novou evropskou generaci.',
+        'CTRL Europe – digitální odolnost a hlas mladé generace v evropské politice. Workshopy, výzkum, konference a diplomacie ze střední Evropy.',
       image: '/og-image.jpg',
     },
     en: {
       title: 'CTRL Europe | Digital resilience for a new European generation',
       description:
-        'CTRL Europe — Building digital resilience for a new European generation.',
+        'CTRL Europe – digital resilience and the voice of the young generation in European policy. Workshops, research, conferences and diplomacy from Central Europe.',
       image: '/og-image.jpg',
+    },
+  },
+  diplomacy: {
+    cs: {
+      title: 'Diplomacie a advokace | CTRL Europe',
+      description:
+        'Hlas mladých tam, kde se rozhoduje. Diplomatická a advokační práce CTRL Europe — s veřejnou správou, v Evropě i v mezinárodní síti.',
+    },
+    en: {
+      title: 'Diplomacy and advocacy | CTRL Europe',
+      description:
+        'Young voices where decisions are made. CTRL Europe works on diplomacy and advocacy so young people’s proposals reach those who shape the rules of the digital world.',
     },
   },
   about: {
@@ -67,16 +79,16 @@ export const PAGE_META = {
   },
   summit: {
     cs: {
-      title: 'CTRL Summit 2026 | CTRL Europe',
+      title: 'CTRL Summit 2027 | CTRL Europe',
       description:
-        'CTRL Summit 2026 — vlajková konference CTRL Europe v Brně.',
-      image: '/2026.png',
+        'CTRL Summit 2027 — vlajková konference CTRL Europe v Brně.',
+      image: '/2027.png',
     },
     en: {
-      title: 'CTRL Summit 2026 | CTRL Europe',
+      title: 'CTRL Summit 2027 | CTRL Europe',
       description:
-        'CTRL Summit 2026 — the flagship CTRL Europe conference in Brno.',
-      image: '/2026.png',
+        'CTRL Summit 2027 — the flagship CTRL Europe conference in Brno.',
+      image: '/2027.png',
     },
   },
   events: {
@@ -186,6 +198,7 @@ export const PAGE_META = {
 export const PATH_TO_PAGE_KEY = {
   '/': 'home',
   '/about': 'about',
+  '/diplomacie': 'diplomacy',
   '/news': 'aktuality',
   '/join': 'join',
   '/apply': 'apply',

@@ -39,9 +39,9 @@ export const CONTACT_DIRECTORY = [
     email: "irismariazamfir@gmail.com",
     phone: "+420 733 475 773",
     scopeCs:
-      "Cesty a program prezidenta, informace k jeho práci, domlouvání schůzek a první kontakt pro organizace.",
+      "Cesty a program prezidenta, informace k jeho práci, domlouvání schůzek a první kontakt pro organizace. První kontakt pro instituce a mezinárodní partnery.",
     scopeEn:
-      "The president's travel and programme, information on his work, scheduling meetings, and the first contact for organizations.",
+      "The president's travel and programme, information on his work, scheduling meetings, and the first contact for organizations. The first contact for institutions and international partners.",
   },
   {
     id: jakub.id,

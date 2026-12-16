@@ -35,7 +35,7 @@ const PHRASES = [
     ["en", "Digital Resilience"],
   ],
   ["jihomoravský kraj"],
-  ["CTRL Summit 2026"],
+  ["CTRL Summit 2027"],
   [
     ["cs", "Mediální gramotnost"],
     ["en", "Media Literacy"],
