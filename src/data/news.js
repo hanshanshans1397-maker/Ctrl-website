@@ -298,6 +298,262 @@ const ERASMUS_FAKTICKY_PHOTOS = [
 
 export const NEWS = [
   {
+    slug: "internship-programme-2026",
+    date: "2026-12-17",
+    published: "2026-12-17",
+    banner: {
+      variant: "watermark",
+      mark: { cs: "07", en: "07" },
+      date: { cs: "2026/2027", en: "2026/2027" },
+      title: { cs: "Internship", en: "Internship" },
+      lead: {
+        cs: "Souvislá odborná praxe",
+        en: "A continuous student placement",
+      },
+      points: {
+        cs: ["7 oblastí", "2–4 týdny", "Brno"],
+        en: ["7 fields", "2–4 weeks", "Brno"],
+      },
+    },
+    category: { cs: "Praxe", en: "Internship" },
+    title: {
+      cs: "Otevíráme souvislou odbornou praxi",
+      en: "Internship Programme 2026/2027",
+    },
+    excerpt: {
+      cs: "Sedm oblastí, od kybernetické bezpečnosti po grafiku. Praxe na dva až čtyři týdny v Brně, prezenčně, hybridně nebo na dálku. Přihláška do výběrového řízení je otevřená.",
+      en: "Seven fields, from cybersecurity to graphic design. A placement of two to four weeks in Brno, on site, hybrid or remote. Applications for the selection are open.",
+    },
+    meta: {
+      cs: {
+        title: "Otevíráme souvislou odbornou praxi | CTRL Europe",
+        description:
+          "CTRL Europe Internship Programme 2026/2027. Odborná praxe pro studenty středních a vysokých škol v sedmi oblastech. Přihláška s životopisem a motivací.",
+      },
+      en: {
+        title: "Internship Programme 2026/2027 | CTRL Europe",
+        description:
+          "CTRL Europe Internship Programme 2026/2027. A placement for secondary-school and university students across seven fields. Apply with a CV and a short letter.",
+      },
+    },
+    sections: [
+      {
+        type: "marquee",
+        phrases: {
+          cs: ["Sedm oblastí.", "Dva až čtyři týdny.", "Brno."],
+          en: ["Seven fields.", "Two to four weeks.", "Brno."],
+        },
+      },
+      { type: "graphic" },
+      {
+        type: "p",
+        cs: "CTRL Europe, z. s., otevírá CTRL Europe Internship Programme 2026/2027. Je to souvislá odborná praxe pro studenty středních a vysokých škol: teorie se potká s projekty mezinárodní studentské organizace, ne s úkoly do šuplíku.",
+        en: "CTRL Europe is opening the CTRL Europe Internship Programme 2026/2027. It is a continuous placement for secondary-school and university students: theory meets the projects of an international student organisation, not exercises that stay in a drawer.",
+      },
+      {
+        type: "p",
+        cs: "Hledáme lidi, které zajímá digitální bezpečnost, nové technologie, mediální gramotnost, mezinárodní spolupráce a ochrana demokratických hodnot. Zkušenost z práce není podmínka. Rozhoduje motivace, zájem o obor a ochota učit se.",
+        en: "We are looking for people curious about digital security, new technology, media literacy, international cooperation and the protection of democratic values. Work experience is not required. What counts is motivation, interest in the field and a willingness to learn.",
+      },
+      {
+        type: "facts",
+        items: [
+          {
+            label: { cs: "Délka", en: "Length" },
+            value: { cs: "2–4 týdny", en: "2–4 weeks" },
+          },
+          {
+            label: { cs: "Rozsah", en: "Hours" },
+            value: { cs: "80–160 h", en: "80–160 h" },
+          },
+          {
+            label: { cs: "Forma", en: "Format" },
+            value: { cs: "dle dohody", en: "as agreed" },
+          },
+          {
+            label: { cs: "Místo", en: "Place" },
+            value: { cs: "Brno", en: "Brno" },
+          },
+        ],
+      },
+      {
+        type: "h2",
+        id: "pozice",
+        cs: "Sedm otevřených oblastí",
+        en: "Seven open fields",
+      },
+      {
+        type: "p",
+        cs: "Každá karta je zároveň přihláška. Vyberete oblast a formulář níže si ji zapamatuje. Hlásit se mohou i studenti příbuzných oborů, pokud jejich zaměření sedí k tomu, co organizace dělá.",
+        en: "Each card is also an application. Choose a field and the form below keeps it. Students in related subjects can apply too, when their studies fit what the organisation does.",
+      },
+      { type: "roles" },
+      {
+        type: "h2",
+        id: "podminky",
+        cs: "Kdo se může přihlásit",
+        en: "Who can apply",
+      },
+      {
+        type: "timeline",
+        items: [
+          {
+            time: "01",
+            cs: "Aktivní studium na střední nebo vysoké škole.",
+            en: "You are enrolled at a secondary school or a university.",
+          },
+          {
+            time: "02",
+            cs: "Obor odpovídá některé z otevřených oblastí, nebo je jí blízký.",
+            en: "Your subject matches one of the open fields, or sits close to it.",
+          },
+          {
+            time: "03",
+            cs: "Zvládnete pracovat sami i v týmu a berete úkoly vážně.",
+            en: "You can work alone and in a team, and you take the work seriously.",
+          },
+          {
+            time: "04",
+            cs: "Předchozí praxe není potřeba. Stačí chuť učit se.",
+            en: "Earlier placements are not needed. The will to learn is.",
+          },
+        ],
+      },
+      {
+        type: "h2",
+        id: "rozsah",
+        cs: "Jak je praxe uspořádaná",
+        en: "How the placement is organised",
+      },
+      {
+        type: "p",
+        cs: "Standardně trvá dva až čtyři týdny, zhruba 80 až 160 hodin, nebo podle požadavků školy. Forma je prezenční, hybridní nebo distanční, podle pozice a dohody. Místem je Brno a další místa, kam aktuální projekty sahají. Praxe je standardně neplacená, pokud se nedohodneme jinak. Termín a rozvrh domlouváme s každým studentem a případně i s jeho školou.",
+        en: "It usually lasts two to four weeks, about 80 to 160 hours, or whatever the school requires. It can be on site, hybrid or remote, depending on the role and what we agree. The place is Brno, and other places when a project needs them. The placement is unpaid unless we agree otherwise. Dates and hours are set with each student and, where it applies, with their school.",
+      },
+      {
+        type: "h2",
+        id: "vyber",
+        cs: "Jak probíhá výběr",
+        en: "How selection works",
+      },
+      {
+        type: "timeline",
+        items: [
+          {
+            time: "01",
+            cs: "Životopis.",
+            en: "A CV.",
+          },
+          {
+            time: "02",
+            cs: "Krátký motivační dopis s preferovanou oblastí.",
+            en: "A short motivation letter naming the field you prefer.",
+          },
+          {
+            time: "03",
+            cs: "Posouzení dosavadních znalostí, dovedností a projektů.",
+            en: "A look at what you already know, what you can do, and any projects.",
+          },
+          {
+            time: "04",
+            cs: "Případný pohovor, osobně nebo online.",
+            en: "An interview if we need one, in person or online.",
+          },
+        ],
+      },
+      {
+        type: "p",
+        cs: "Vybrané studenty bereme podle kapacity organizace, odborného zaměření a projektů, které zrovna běží.",
+        en: "We choose students according to the organisation’s capacity, the subject, and the projects that are actually running.",
+      },
+      {
+        type: "h2",
+        id: "prubeh",
+        cs: "Co se během praxe děje",
+        en: "What happens during the placement",
+      },
+      {
+        type: "p",
+        cs: "Každý přijatý student dostane mentora nebo odpovědnou osobu. Úkoly odpovídají studijnímu zaměření a tomu, co už umí.",
+        en: "Every accepted student gets a mentor or a person responsible for the work. Tasks match their studies and what they already know.",
+      },
+      {
+        type: "timeline",
+        items: [
+          {
+            time: "01",
+            cs: "Úvodní zaškolení a seznámení s organizací.",
+            en: "An introduction to the organisation.",
+          },
+          {
+            time: "02",
+            cs: "Konkrétní úkoly a projekty.",
+            en: "Concrete tasks and projects.",
+          },
+          {
+            time: "03",
+            cs: "Průběžné konzultace s mentorem.",
+            en: "Ongoing consultation with the mentor.",
+          },
+          {
+            time: "04",
+            cs: "Vyhodnocení výsledků a závěrečné zhodnocení praxe.",
+            en: "A review of the results and a closing assessment of the placement.",
+          },
+        ],
+      },
+      {
+        type: "h2",
+        id: "ziskate",
+        cs: "Co z praxe odnesete",
+        en: "What you take away",
+      },
+      {
+        type: "timeline",
+        items: [
+          {
+            time: "01",
+            cs: "Potvrzení o absolvování odborné praxe.",
+            en: "Confirmation that you completed the placement.",
+          },
+          {
+            time: "02",
+            cs: "Certifikát CTRL Europe Internship Programme.",
+            en: "A CTRL Europe Internship Programme certificate.",
+          },
+          {
+            time: "03",
+            cs: "Individuální hodnocení odborných kompetencí a profesní reference.",
+            en: "An individual assessment of your skills, and a professional reference.",
+          },
+          {
+            time: "04",
+            cs: "Zkušenost z reálných projektů a možnost další spolupráce.",
+            en: "Experience on real projects, and a chance to keep working with CTRL Europe.",
+          },
+        ],
+      },
+      {
+        type: "quote",
+        cs: "Propojujeme mladé lidi, technologie a demokracii.",
+        en: "Connecting young people, technology and democracy.",
+        author: { cs: "CTRL Europe, Brno", en: "CTRL Europe, Brno" },
+      },
+      {
+        type: "h2",
+        id: "prihlaska",
+        cs: "Přihláška",
+        en: "Application",
+      },
+      {
+        type: "p",
+        cs: "Přihláška jde podat rovnou tady. Potřebujeme základní údaje, školu, preferovanou oblast, životopis a krátkou motivaci.",
+        en: "You can apply right here. We need the basics, your school, the field you prefer, a CV and a short letter.",
+      },
+      { type: "internship-apply" },
+    ],
+  },
+  {
     slug: "erasmus-fakticky",
     date: "2026-12-07",
     published: "2026-12-07",

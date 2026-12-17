@@ -14,6 +14,9 @@ import {
 } from '../ui/RunRegisterCta';
 import { ChallengeRegisterForm } from '../ui/ChallengeRegisterForm';
 import { CtrlDayRegisterForm } from '../ui/CtrlDayRegisterForm';
+import { InternshipApplyForm } from '../ui/InternshipApplyForm';
+import { InternshipGraphic } from './InternshipGraphic';
+import { InternshipRoles } from './InternshipRoles';
 import { getLenis } from '../../hooks/useLenis';
 import {
   ArticleFacts,
@@ -149,6 +152,18 @@ function ArticleBlock({ block }) {
     return <CtrlDayRegisterForm />;
   }
 
+  if (block.type === 'roles') {
+    return <InternshipRoles />;
+  }
+
+  if (block.type === 'graphic') {
+    return <InternshipGraphic />;
+  }
+
+  if (block.type === 'internship-apply') {
+    return <InternshipApplyForm />;
+  }
+
   if (block.type === 'facts') {
     return <ArticleFacts block={block} />;
   }
@@ -207,6 +222,7 @@ export function NewsArticle({ article }) {
   const hasRunRegister = article.sections.some((block) => block.type === 'register');
   const hasChallengeRegister = article.sections.some((block) => block.type === 'challenge-register');
   const hasCtrlDayRegister = article.sections.some((block) => block.type === 'ctrl-day-register');
+  const hasInternshipApply = article.sections.some((block) => block.type === 'internship-apply');
 
   return (
     <RunRegisterFrame enabled={hasRunRegister}>
@@ -261,6 +277,18 @@ export function NewsArticle({ article }) {
                 <button type="button" className="run-register-btn" onClick={scrollToRegister}>
                   <span className="cs">Registrovat se</span>
                   <span className="en">Register</span>
+                </button>
+              </div>
+            ) : null}
+            {hasInternshipApply ? (
+              <div className="article-register-lead">
+                <p className="article-register-lead__meta">
+                  <span className="cs">2026/2027 · 7 oblastí · Brno</span>
+                  <span className="en">2026/2027 · 7 fields · Brno</span>
+                </p>
+                <button type="button" className="btn-p" onClick={scrollToRegister}>
+                  <span className="cs">Přihlásit se</span>
+                  <span className="en">Apply</span>
                 </button>
               </div>
             ) : null}
