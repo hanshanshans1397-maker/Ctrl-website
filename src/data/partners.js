@@ -57,6 +57,13 @@ export const PARTNER_ORGS = [
     logo: '/partners/nordvpn.png',
     href: 'https://nordvpn.com/',
   },
+  {
+    id: 'gen-digital',
+    name: 'Gen Digital',
+    nameEn: 'Gen Digital',
+    logo: '/partners/gen-digital.png',
+    href: 'https://www.gendigital.com/',
+  },
 ];
 
 export const PAST_PARTNERS = [
