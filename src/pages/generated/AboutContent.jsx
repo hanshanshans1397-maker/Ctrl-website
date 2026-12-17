@@ -5,6 +5,7 @@ import { Flythrough } from "../../components/Flythrough";
 import { NationalCoordinators } from "../../components/NationalCoordinators";
 import { PartnersSection } from "../../components/PartnersSection";
 import { ContactDirectory } from "../../components/sections/ContactDirectory";
+import { CONTACT_DIRECTORY } from "../../data/contacts";
 import { TickerBar } from "../../components/TickerBar";
 import { CONTACT_EMAIL } from "../../utils/socialLinks";
 import {
@@ -12,6 +13,12 @@ import {
   BOARD_MEMBERS,
   BOARD_REST,
 } from "../../data/leadership";
+
+const CONTACT_IDS = new Set(CONTACT_DIRECTORY.map((person) => person.id));
+
+function contactAnchor(memberId) {
+  return CONTACT_IDS.has(memberId) ? `#contact-${memberId}` : "#contacts";
+}
 
 const CORE_VALUES = [
   {
@@ -905,7 +912,12 @@ export function AboutPageContent() {
           </div>
           <div className="board-mini mt-8 grid grid-cols-2 gap-3 lg:mt-10 xl:grid-cols-4">
             {BOARD_REST.map((member) => (
-              <BoardMemberCard key={member.id} member={member} variant="about" />
+              <BoardMemberCard
+                key={member.id}
+                member={member}
+                variant="about"
+                href={contactAnchor(member.id)}
+              />
             ))}
           </div>
         </div>

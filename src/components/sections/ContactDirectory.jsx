@@ -52,7 +52,7 @@ function ContactLink({ href, children }) {
 
 function PersonContact({ person, delay }) {
   return (
-    <article className={`rev ${delay} h-full`}>
+    <article id={`contact-${person.id}`} className={`rev ${delay} h-full scroll-mt-24`}>
       <div className="contact-card flex h-full flex-col border border-[rgba(11,16,32,0.08)] bg-card px-6 py-7 sm:px-7 sm:py-8">
         <div className="mb-5 flex items-center gap-3">
           {person.photo ? (

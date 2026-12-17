@@ -1,9 +1,11 @@
-export function BoardMemberCard({ member, variant = 'home', className = '' }) {
+export function BoardMemberCard({ member, variant = 'home', className = '', href }) {
   const isFeatured = Boolean(member.photo);
   const compact = variant === 'about';
+  const Tag = href ? 'a' : 'div';
 
   return (
-    <div
+    <Tag
+      href={href}
       className={`exec-card ${compact ? 'exec-card--about' : 'exec-card--home'} ${isFeatured ? 'exec-card--photo' : ''} ${className}`.trim()}
       data-enter={member.enter || 'pop'}
     >
@@ -30,6 +32,6 @@ export function BoardMemberCard({ member, variant = 'home', className = '' }) {
           <span className="en">{member.roleEn}</span>
         </div>
       </div>
-    </div>
+    </Tag>
   );
 }

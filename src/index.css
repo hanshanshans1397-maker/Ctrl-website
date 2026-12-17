@@ -8966,6 +8966,29 @@ body.lite-motion .perk-card--featured.rev.in .perk-pin {
   border: 1px solid rgba(11, 16, 32, 0.08);
 }
 
+/* Scroll choreography pushes cards behind the grid's own plane (negative z),
+   so the grid would swallow clicks until the animation finishes. */
+.board-mini,
+.board-grid {
+  pointer-events: none;
+}
+
+.board-mini > *,
+.board-grid > * {
+  pointer-events: auto;
+}
+
+a.exec-card {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+a.exec-card:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+}
+
 .exec-card {
   background: var(--color-card);
   display: flex;
