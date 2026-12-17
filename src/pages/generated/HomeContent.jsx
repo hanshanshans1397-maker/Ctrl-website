@@ -1,12 +1,10 @@
 import { Link } from "react-router-dom";
-import { AlgorithmFeed } from "../../components/AlgorithmFeed";
 import { AnimatedCounter } from "../../components/AnimatedCounter";
 import { BoardMemberCard } from "../../components/BoardMemberCard";
-import { DisinfoGapChart } from "../../components/DisinfoGapChart";
-import { FakeNewsQuiz } from "../../components/FakeNewsQuiz";
 import { Flythrough } from "../../components/Flythrough";
 import { TickerBar } from "../../components/TickerBar";
 import { BOARD_LEADERS, BOARD_REST } from "../../data/leadership";
+import { DigitalTypeQuiz } from "../../components/sections/DigitalTypeQuiz";
 import { NewsCard } from "../../components/sections/NewsCard";
 import { RunRegisterCta, RunRegisterFrame } from "../../components/ui/RunRegisterCta";
 import { NEWS } from "../../data/news";
@@ -242,69 +240,42 @@ export function HomePageContent() {
       </section>
 
       <section
-        className="sec py-[120px] px-[52px] max-lg:py-20 max-lg:px-6 max-[480px]:py-16 max-[480px]:px-5 bg-bg2"
-        id="try-it"
+        className="sec py-[120px] px-[52px] max-lg:py-20 max-lg:px-6 max-[480px]:py-16 max-[480px]:px-5 bg-bg"
+        id="digital-type"
       >
         <div className="inner max-w-[1300px] mx-auto">
-          <div className="section-head rev mb-14 max-lg:mb-10">
-            <span className="section-label">
-              <span className="cs">Vyzkoušejte si to</span>
-              <span className="en">Try it yourself</span>
-            </span>
-            <h2 className="section-title italic">
-              <span className="cs">
-                Ta propast <em>není abstraktní.</em>
+          <div className="grid grid-cols-1 items-center gap-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,400px)] lg:gap-20">
+            <div className="section-head rev">
+              <span className="section-label">
+                <span className="cs">Mini kvíz</span>
+                <span className="en">Mini quiz</span>
               </span>
-              <span className="en">
-                That gap <em>is not abstract.</em>
-              </span>
-            </h2>
-          </div>
-          <div className="grid grid-cols-1 items-start gap-14 lg:grid-cols-[minmax(0,400px)_minmax(0,1fr)] lg:gap-16 xl:gap-20">
-            <div className="rev d1">
-              <p className="mb-8 max-w-[400px] text-[15px] leading-[1.8] font-light text-mid">
+              <h2 className="section-title italic">
                 <span className="cs">
-                  Tohle je přesně ten typ zprávy, který na workshopech
-                  rozebíráme se studenty. Zkuste si sami, jestli poznáte, co je
-                  smyšlené — a proč.
+                  Jaký je tvůj digitální typ? <em>Zjisti to za minutu.</em>
                 </span>
                 <span className="en">
-                  This is exactly the kind of message we take apart with
-                  students in our workshops. See for yourself whether you can
-                  tell what is fabricated — and why.
+                  What is your digital type? <em>Find out in a minute.</em>
                 </span>
-              </p>
-              <FakeNewsQuiz />
-            </div>
-            <div className="rev d2 lg:pt-[4.75rem]">
-              <p className="mb-8 max-w-[440px] text-[15px] leading-[1.8] font-light text-mid">
+              </h2>
+              <p className="mt-8 max-w-[460px] text-[15px] leading-[1.8] font-light text-mid">
                 <span className="cs">
-                  76&nbsp;% mladých Evropanů se s dezinformacemi setkalo jen
-                  za poslední týden. Takhle často — a přesně tady začínají naše
-                  workshopy.
+                  Devět krátkých otázek přímo na displeji. Nic se neukládá
+                  ani neodesílá, vše se počítá jen ve tvém prohlížeči.
                 </span>
                 <span className="en">
-                  76% of young Europeans encountered disinformation in the past
-                  week alone. This is how often — and this is where our
-                  workshops start.
+                  Nine short questions right on the display. Nothing is saved
+                  or sent, everything is calculated in your browser only.
                 </span>
               </p>
-              <DisinfoGapChart />
+              <p className="mt-6 max-w-[460px] font-mono text-[11px] leading-[1.7] tracking-[0.3px] text-mid">
+                <span className="cs">Nejde o lékařský test, jen o rychlé zamyšlení.</span>
+                <span className="en">This is not a medical test, just a quick moment of reflection.</span>
+              </p>
             </div>
-          </div>
-          <div className="rev d3 mt-20 border-t border-separator pt-16 max-lg:mt-14 max-lg:pt-12">
-            <p className="mb-8 max-w-[540px] text-[15px] leading-[1.8] font-light text-mid">
-              <span className="cs">
-                A pak je tu ještě něco, co se ve škole skoro neučí: doporučovací
-                algoritmus. Tři kliknutí. Podívejte se, co udělají s feedem.
-              </span>
-              <span className="en">
-                And then there is something schools barely teach: the
-                recommendation algorithm. Three taps. Watch what they do to a
-                feed.
-              </span>
-            </p>
-            <AlgorithmFeed />
+            <div className="rev d2">
+              <DigitalTypeQuiz />
+            </div>
           </div>
         </div>
       </section>
@@ -757,14 +728,14 @@ export function HomePageContent() {
             <p className="text-[15px] font-light leading-[1.8] text-mid">
               <span className="cs">
                 Pravidelně zde zveřejňujeme soutěže, veřejné výzvy i další
-                oznámení od CTRL Europe. Stránka je otevřená všem — nemusíte být
+                oznámení od CTRL Europe. Stránka je otevřená všem: nemusíte být
                 členem, abyste se zapojili nebo měli přehled o tom, co u nás
                 právě probíhá.
               </span>
               <span className="en">
                 We regularly post competitions, public calls, workshop and
                 summit dates, and other announcements from CTRL Europe. The page
-                is open to everyone — you don&apos;t need to be a member to take
+                is open to everyone: you don&apos;t need to be a member to take
                 part or stay informed about what we&apos;re running.
               </span>
             </p>

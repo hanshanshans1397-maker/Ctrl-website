@@ -5892,67 +5892,87 @@ body.reduced-motion .disinfo-chart__fill {
   background: rgba(74, 123, 255, 0.26);
 }
 
-.algo-feed {
-  pointer-events: auto;
+/* home — digital type quiz on the phone display */
+.dtq-step {
+  animation: dtqStepIn 0.5s var(--ease-out-expo) both;
 }
 
-.algo-feed__shell {
-  pointer-events: auto;
-}
-
-.algo-feed__meter {
-  transition: transform 550ms var(--ease-out-expo);
-  transform-origin: left center;
-}
-
-.algo-feed__mix {
-  transform: scaleX(var(--mix));
-  transform-origin: left center;
-  transition: transform 550ms var(--ease-out-expo), opacity 200ms ease;
-}
-
-.algo-feed__card {
-  transition:
-    translate 180ms var(--ease-out-expo),
-    background-color 200ms ease;
-}
-
-.algo-feed__card:active:not(:disabled) {
-  translate: 0 1px;
-}
-
-.algo-feed__card[data-heat="3"] .algo-feed__heat i:nth-child(-n + 3),
-.algo-feed__card[data-heat="4"] .algo-feed__heat i:nth-child(-n + 4) {
-  background: var(--color-accent);
-  transform: scaleY(1.35);
-}
-
-.algo-feed__heat i {
-  transform-origin: bottom center;
-  transition: transform 400ms var(--ease-out-expo), background-color 200ms ease;
-}
-
-.algo-feed__card-in {
-  display: block;
-  pointer-events: none;
-  animation: algoCardIn 0.55s var(--ease-out-expo) both;
-}
-
-.algo-feed__card-in.is-hot {
-  animation-name: algoCardHotIn;
-}
-
-.algo-feed__result {
-  animation: quizResultIn 0.5s var(--ease-out-expo) both;
-}
-
-.algo-feed__reset {
+.dtq-card {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid rgba(11, 16, 32, 0.1);
+  border-radius: 14px;
+  background: var(--color-card);
+  color: var(--color-dark);
+  font: inherit;
+  font-size: 13px;
+  line-height: 1.4;
+  text-align: left;
   cursor: pointer;
-  transition: color 200ms ease, transform 160ms var(--ease-out-expo);
+  animation: dtqCardIn 0.5s var(--ease-out-expo) both;
+  transition:
+    transform 160ms var(--ease-out-expo),
+    background-color 200ms ease,
+    border-color 200ms ease,
+    color 200ms ease;
 }
 
-.algo-feed__reset:active {
-  transform: scale(0.97);
+.dtq-card:active {
+  transform: scale(0.98);
+}
+
+.dtq-card.is-picked {
+  border-color: var(--color-accent);
+  background: var(--color-accent-dim);
+  color: var(--color-accent);
+}
+
+.dtq-progress {
+  transition: width 0.5s var(--ease-out-expo);
+}
+
+.dtq-range {
+  accent-color: var(--color-accent);
+  height: 28px;
+  cursor: pointer;
+}
+
+@keyframes dtqStepIn {
+  from {
+    opacity: 0;
+    transform: translateX(26px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes dtqCardIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dtq-card:hover {
+    border-color: var(--color-accent);
+    background: #faf9f6;
+  }
+}
+
+body.reduced-motion .dtq-step,
+body.reduced-motion .dtq-card {
+  animation: none;
+}
+
+body.reduced-motion .dtq-progress {
+  transition: none;
 }
 
 @keyframes quizBubbleIn {
@@ -5992,28 +6012,6 @@ body.reduced-motion .disinfo-chart__fill {
   }
 }
 
-@keyframes algoCardIn {
-  from {
-    opacity: 0;
-    transform: translateY(22px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@keyframes algoCardHotIn {
-  from {
-    opacity: 0;
-    transform: translateX(32px) translateY(6px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0) translateY(0);
-  }
-}
-
 @media (hover: hover) and (pointer: fine) {
   .fake-news-action:hover {
     border-color: var(--color-accent);
@@ -6034,27 +6032,12 @@ body.reduced-motion .disinfo-chart__fill {
     background: rgba(74, 123, 255, 0.22);
   }
 
-  .algo-feed__card:hover:not(:disabled) {
-    background-color: #faf9f6;
-    translate: 6px 0;
-  }
-
-  .algo-feed__reset:hover {
-    color: var(--color-accent2);
-  }
-}
-
-body.reduced-motion .algo-feed__meter,
-body.reduced-motion .algo-feed__mix {
-  transition: none;
 }
 
 body.reduced-motion .fake-news-quiz__bubble,
 body.reduced-motion .fake-news-quiz__result,
 body.reduced-motion .fake-news-quiz__typing,
-body.reduced-motion .fake-news-banner,
-body.reduced-motion .algo-feed__card-in,
-body.reduced-motion .algo-feed__result {
+body.reduced-motion .fake-news-banner {
   animation: none;
 }
 
