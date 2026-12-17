@@ -115,10 +115,10 @@ export function DisinfoGapChart() {
           className="underline decoration-dotted underline-offset-2 transition-colors hover:text-accent"
         >
           <span className="cs">
-            Eurobarometr — Průzkum mládeže 2024, Evropský parlament
+            Eurobarometr: Průzkum mládeže 2024, Evropský parlament
           </span>
           <span className="en">
-            Eurobarometer — Youth Survey 2024, European Parliament
+            Eurobarometer: Youth Survey 2024, European Parliament
           </span>
         </a>
       </p>

@@ -43,8 +43,8 @@ export function buildSubscribedEmail({ email, lang, preferences, token }) {
   return {
     to: email,
     subject: isEn
-      ? 'You are subscribed — CTRL Europe'
-      : 'Jste přihlášeni — CTRL Europe',
+      ? 'You are subscribed · CTRL Europe'
+      : 'Jste přihlášeni · CTRL Europe',
     html: wrapConfirmationEmail({
       isEn,
       eyebrow: 'Newsletter',
@@ -72,8 +72,8 @@ export function buildAlreadySubscribedEmail({ email, lang, preferences, token })
   return {
     to: email,
     subject: isEn
-      ? 'You are already subscribed — CTRL Europe'
-      : 'Už jste přihlášeni — CTRL Europe',
+      ? 'You are already subscribed · CTRL Europe'
+      : 'Už jste přihlášeni · CTRL Europe',
     html: wrapConfirmationEmail({
       isEn,
       eyebrow: 'Newsletter',
@@ -101,8 +101,8 @@ export function buildPreferencesUpdatedEmail({ email, lang, preferences, token }
   return {
     to: email,
     subject: isEn
-      ? 'Newsletter preferences updated — CTRL Europe'
-      : 'Preference newsletteru aktualizovány — CTRL Europe',
+      ? 'Newsletter preferences updated · CTRL Europe'
+      : 'Preference newsletteru aktualizovány · CTRL Europe',
     html: wrapConfirmationEmail({
       isEn,
       eyebrow: 'Newsletter',
@@ -132,8 +132,8 @@ export function buildUnsubscribedEmail({ email, lang }) {
   return {
     to: email,
     subject: isEn
-      ? 'You are unsubscribed — CTRL Europe'
-      : 'Byli jste odhlášeni — CTRL Europe',
+      ? 'You are unsubscribed · CTRL Europe'
+      : 'Byli jste odhlášeni · CTRL Europe',
     html: wrapConfirmationEmail({
       isEn,
       eyebrow: 'Newsletter',

@@ -71,7 +71,7 @@ function renderDiplomacy(lang) {
     )
     .join('');
   const visits = DIPLOMACY.timeline.items
-    .map((item) => `<li>${text(item.title)}${item.meta ? ` — ${text(item.meta)}` : ''}</li>`)
+    .map((item) => `<li>${text(item.title)}${item.meta ? `: ${text(item.meta)}` : ''}</li>`)
     .join('');
 
   return `<article lang="${lang}">

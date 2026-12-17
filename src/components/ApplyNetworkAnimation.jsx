@@ -29,8 +29,8 @@ const STEP_COPY = [
   {
     labelCs: "Hledáš svou buňku",
     labelEn: "Finding your cell",
-    captionCs: "Každý v skupině přispívá jinak — najdeš si své místo.",
-    captionEn: "Everyone in the group contributes differently — you'll find your place.",
+    captionCs: "Každý v skupině přispívá jinak. Najdeš si své místo.",
+    captionEn: "Everyone in the group contributes differently. You'll find your place.",
   },
   {
     labelCs: "Přidáváš dovednosti",
@@ -47,8 +47,8 @@ const STEP_COPY = [
   {
     labelCs: "Skoro u cíle",
     labelEn: "Almost there",
-    captionCs: "Poslední krok — a přibydeš do skupiny.",
-    captionEn: "One last step — and you'll join the group.",
+    captionCs: "Poslední krok, a přibydeš do skupiny.",
+    captionEn: "One last step, and you'll join the group.",
   },
 ];
 

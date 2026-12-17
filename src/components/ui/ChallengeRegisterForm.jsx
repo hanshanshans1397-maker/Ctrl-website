@@ -275,8 +275,8 @@ export function ChallengeRegisterForm() {
             onChange={(event) => setNote(event.target.value)}
             placeholder={
               isEn
-                ? 'Anything we should know — a teacher coming along, dietary needs…'
-                : 'Cokoli, co máme vědět — přijede učitel, diety…'
+                ? 'Anything we should know: a teacher coming along, dietary needs…'
+                : 'Cokoli, co máme vědět: přijede učitel, diety…'
             }
           />
         </div>

@@ -57,7 +57,7 @@ export async function handleEventInquiry(body = {}) {
 
   await sendEmail(
     buildWorkshopInquiryEmail({
-      subject: `CTRL Europe — Akce — ${organization}`,
+      subject: `CTRL Europe: Akce · ${organization}`,
       replyTo: email,
       fields: [
         ["Jméno", name],

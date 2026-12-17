@@ -382,11 +382,11 @@ export function RunRegisterCta({ band = true }) {
           </span>
           <span className="run-register-band__lede">
             <span className="cs">
-              Kapacita je omezená. Stačí e-mail, jméno a typ vstupného — v jednom
+              Kapacita je omezená. Stačí e-mail, jméno a typ vstupného, v jednom
               formuláři můžete přihlásit víc lidí.
             </span>
             <span className="en">
-              Capacity is limited. Just e-mail, name and ticket type — you can
+              Capacity is limited. Just e-mail, name and ticket type; you can
               register several people in one form.
             </span>
           </span>

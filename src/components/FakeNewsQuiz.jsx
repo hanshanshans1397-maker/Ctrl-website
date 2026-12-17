@@ -16,9 +16,9 @@ const CARDS = [
         en: "supposedly",
         flag: {
           reasonCs:
-            "Slovo „prý“ distancuje autora od tvrzení — nikdo za ním nestojí.",
+            "Slovo „prý“ distancuje autora od tvrzení: nikdo za ním nestojí.",
           reasonEn:
-            "“Supposedly” distances the author from the claim — nobody stands behind it.",
+            "“Supposedly” distances the author from the claim: nobody stands behind it.",
         },
       },
       {
@@ -47,8 +47,8 @@ const CARDS = [
     isFake: false,
     parts: [
       {
-        cs: "Pruhy zebry jsou jedinečné jako otisky prstů — žádní dva jedinci nemají stejný vzor.",
-        en: "Zebra stripes are as unique as fingerprints — no two individuals share the same pattern.",
+        cs: "Pruhy zebry jsou jedinečné jako otisky prstů: žádní dva jedinci nemají stejný vzor.",
+        en: "Zebra stripes are as unique as fingerprints: no two individuals share the same pattern.",
       },
     ],
     explanationCs:
@@ -108,7 +108,7 @@ const CARDS = [
       },
     ],
     explanationCs:
-      "Opravdu. Jejich krev obsahuje měď místo železa — proto je modrá. Krátké, konkrétní, bez výzvy k akci.",
+      "Opravdu. Jejich krev obsahuje měď místo železa, proto je modrá. Krátké, konkrétní, bez výzvy k akci.",
     explanationEn:
       "Really true. Their blood uses copper instead of iron, which is why it is blue. Short, specific, no call to action.",
   },
@@ -432,7 +432,7 @@ export function FakeNewsQuiz() {
                       <span className="en">Not quite</span>
                     </>
                   )}
-                  {" — "}
+                  {": "}
                   {card.isFake ? (
                     <>
                       <span className="cs">je to fake</span>

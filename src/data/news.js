@@ -532,7 +532,7 @@ export const NEWS = [
     },
     excerpt: {
       cs: "11. prosince pro náš tým uspořádá školení společnost Gen Digital, která stojí za značkami jako Norton nebo Avast.",
-      en: "On 11 December, Gen Digital — the company behind brands such as Norton and Avast — will hold a training session for our team.",
+      en: "On 11 December, Gen Digital (the company behind brands such as Norton and Avast) will hold a training session for our team.",
     },
     meta: {
       cs: {
@@ -557,7 +557,7 @@ export const NEWS = [
       {
         type: "p",
         cs: "11. prosince pro náš tým uspořádá školení společnost Gen Digital, která stojí za značkami jako Norton nebo Avast. Naši lektoři a členové se dozví víc o aktuálních kybernetických hrozbách, podvodech a ochraně v online světě. Hned to pak předáme dál na workshopech pro školy a veřejnost.",
-        en: "On 11 December, Gen Digital — the company behind brands such as Norton and Avast — will hold a training session for our team. Our lecturers and members will learn more about current cyber threats, scams and staying safe online. We will then pass it straight on in our workshops for schools and the public.",
+        en: "On 11 December, Gen Digital (the company behind brands such as Norton and Avast) will hold a training session for our team. Our lecturers and members will learn more about current cyber threats, scams and staying safe online. We will then pass it straight on in our workshops for schools and the public.",
       },
       {
         type: "facts",
@@ -792,7 +792,7 @@ export const NEWS = [
       {
         type: "p",
         cs: "Děkujeme Středočeskému inovačnímu centru za pozvání a za dlouhodobou podporu. Pokud budete na INNOFORU, zastavte se u nás, rádi vám ukážeme, co děláme, a probereme možnou spolupráci.",
-        en: "Thank you to the Central Bohemian Innovation Center for the invitation and for its long-term support. If you will be at INNOFORUM, stop by and see us — we will be glad to show you what we do and to talk about possible cooperation.",
+        en: "Thank you to the Central Bohemian Innovation Center for the invitation and for its long-term support. If you will be at INNOFORUM, stop by and see us; we will be glad to show you what we do and to talk about possible cooperation.",
       },
     ],
   },
@@ -847,7 +847,7 @@ export const NEWS = [
       {
         type: "p",
         cs: "CTRL Challenge je digitální vyšetřovací soutěž pro studentské týmy. Čeká vás skutečný případ manipulace a dezinformací, který budete muset rozkrýt krok za krokem: prověřit podezřelá videa a fotky, odhalit falešné účty a weby, sledovat, kdo za kampaní stojí, a svá zjištění doložit důkazy. A to všechno bez pomoci umělé inteligence, jen s vlastní hlavou a týmovou spoluprací.",
-        en: "CTRL Challenge is a digital investigation contest for student teams. A real case of manipulation and disinformation is waiting, and you will have to open it step by step: check suspicious videos and photos, uncover fake accounts and websites, follow who is behind the campaign, and back up what you find with evidence. All of it without artificial intelligence — just your own head and the team.",
+        en: "CTRL Challenge is a digital investigation contest for student teams. A real case of manipulation and disinformation is waiting, and you will have to open it step by step: check suspicious videos and photos, uncover fake accounts and websites, follow who is behind the campaign, and back up what you find with evidence. All of it without artificial intelligence: just your own head and the team.",
       },
       {
         type: "facts",
@@ -982,7 +982,7 @@ export const NEWS = [
       {
         type: "p",
         cs: "V první přednášce jsme ukázali, jak snadno dnes vznikne falešné video, fotka nebo naklonovaný hlas, a hlavně jak se podle toho dají vést podvody: od falešných investic se známými tvářemi až po zprávy typu „mami, mám nové číslo, pošli peníze“. Studenti si odnesli, podle čeho se dá podvrh poznat a proč je ještě důležitější ověřovat, odkud obsah pochází.",
-        en: "In the first talk we showed how easily a fake video, photo or cloned voice can be made today — and above all how that fuels scams: from fake investments featuring familiar faces to messages like “mum, I’ve got a new number, send money.” Students left knowing how to spot a forgery and why it matters even more to check where content comes from.",
+        en: "In the first talk we showed how easily a fake video, photo or cloned voice can be made today, and above all how that fuels scams: from fake investments featuring familiar faces to messages like “mum, I’ve got a new number, send money.” Students left knowing how to spot a forgery and why it matters even more to check where content comes from.",
       },
       {
         type: "h2",
@@ -1019,8 +1019,8 @@ export const NEWS = [
             width: 720,
             height: 1280,
             caption: {
-              cs: "Jak vzniká tvůj feed — přednáška na Gymnáziu Vídeňská",
-              en: "How your feed is made — a talk at Gymnázium Vídeňská",
+              cs: "Jak vzniká tvůj feed: přednáška na Gymnáziu Vídeňská",
+              en: "How your feed is made: a talk at Gymnázium Vídeňská",
             },
           },
           {
@@ -1177,7 +1177,7 @@ export const NEWS = [
       {
         type: "p",
         cs: "Pro kandidáty na „hejtmana na den“ připravíme workshopy o tom, jak fungují politické kampaně online a na sociálních sítích. Ukážeme, jak se kampaň sestavuje, jak oslovit voliče, jak funguje cílení a algoritmy, ale také kde končí férová komunikace a začíná manipulace. Kandidáti si tak odnesou nejen praktické tipy pro vlastní kampaň, ale i schopnost rozpoznat, když se o ně někdo pokouší jinými než poctivými prostředky.",
-        en: "For candidates for “governor for a day” we will prepare workshops on how political campaigns work online and on social media. We will show how a campaign is put together, how to reach voters, how targeting and algorithms work — and also where fair communication ends and manipulation begins. Candidates will leave not only with practical tips for their own campaign, but with the ability to recognise when someone is trying to influence them by less than honest means.",
+        en: "For candidates for “governor for a day” we will prepare workshops on how political campaigns work online and on social media. We will show how a campaign is put together, how to reach voters, how targeting and algorithms work, and also where fair communication ends and manipulation begins. Candidates will leave not only with practical tips for their own campaign, but with the ability to recognise when someone is trying to influence them by less than honest means.",
       },
       {
         type: "quote",
@@ -1284,7 +1284,7 @@ export const NEWS = [
       {
         type: "p",
         cs: "Studenti se rozdělili do týmů po pěti a stali se redakcemi studentského zpravodaje. Ve fiktivních volbách hejtmana školství kandidovali tři lidé a jeden z nich tajně chystal zavedení školy i v sobotu. Po sítích se přitom celý den šířila videa, články, fotky a „zaručené“ informace o všech třech. Týmy měly 50 minut na to, aby zjistily, kdo jim lže.",
-        en: "Students split into teams of five and became newsrooms for a student paper. In a fictional election for education commissioner, three people were running — and one of them was secretly planning Saturday school. All day, videos, articles, photos and “guaranteed” tips about all three spread online. Teams had 50 minutes to find out who was lying to them.",
+        en: "Students split into teams of five and became newsrooms for a student paper. In a fictional election for education commissioner, three people were running, and one of them was secretly planning Saturday school. All day, videos, articles, photos and “guaranteed” tips about all three spread online. Teams had 50 minutes to find out who was lying to them.",
       },
       {
         type: "p",
@@ -1340,7 +1340,7 @@ export const NEWS = [
       {
         type: "p",
         cs: "Studenti hlasovali dvakrát: hned po úvodní debatě a znovu na konci hry. Po debatě většinou zvítězil sympatický kandidát Daniel Šťastný, tedy právě ten, kdo za celou kampaní lží stál. Na konci hry ale pokaždé vyhrála kandidátka Tereza Vlčková, na kterou se celý den útočilo vytrženými citacemi.",
-        en: "Students voted twice: right after the opening debate and again at the end of the game. After the debate, the likeable candidate Daniel Šťastný usually won — the very person behind the lying campaign. By the end of the game, though, the winner was always Tereza Vlčková, the candidate attacked all day with quotes taken out of context.",
+        en: "Students voted twice: right after the opening debate and again at the end of the game. After the debate, the likeable candidate Daniel Šťastný usually won: the very person behind the lying campaign. By the end of the game, though, the winner was always Tereza Vlčková, the candidate attacked all day with quotes taken out of context.",
       },
       {
         type: "p",
@@ -1391,12 +1391,12 @@ export const NEWS = [
       {
         type: "p",
         cs: [
-          "Hru o volby a workshopy o dezinformacích a online manipulaci bereme i na další školy — zdarma. Napiš na ",
+          "Hru o volby a workshopy o dezinformacích a online manipulaci bereme i na další školy, zdarma. Napiš na ",
           { text: CONTACT_EMAIL, href: `mailto:${CONTACT_EMAIL}` },
           ".",
         ],
         en: [
-          "We also bring the election game and workshops on disinformation and online manipulation to other schools — free of charge. Write to ",
+          "We also bring the election game and workshops on disinformation and online manipulation to other schools, free of charge. Write to ",
           { text: CONTACT_EMAIL, href: `mailto:${CONTACT_EMAIL}` },
           ".",
         ],
@@ -1444,12 +1444,12 @@ export const NEWS = [
       {
         type: "p",
         cs: [
-          "Brno, 3. října 2026 — Přibližně sto běžců se zapojilo do charitativního běhu CTRL Run 2026, který uspořádala studentská nezisková organizace CTRL Europe. Akce spojila sport, komunitu a podporu prevence digitálních závislostí. Po odečtení organizačních nákladů se podařilo získat 10 031 Kč, které budou předány organizaci ",
+          "Brno, 3. října 2026. Přibližně sto běžců se zapojilo do charitativního běhu CTRL Run 2026, který uspořádala studentská nezisková organizace CTRL Europe. Akce spojila sport, komunitu a podporu prevence digitálních závislostí. Po odečtení organizačních nákladů se podařilo získat 10 031 Kč, které budou předány organizaci ",
           { text: "Podané ruce", href: PODANE_RUCE },
           ".",
         ],
         en: [
-          "Brno, 3 October 2026 — About a hundred runners took part in CTRL Run 2026, a charity run organised by the student non-profit CTRL Europe. The event brought together sport, community and support for the prevention of digital addictions. After organisational costs, it raised 10,031 CZK, which will be given to ",
+          "Brno, 3 October 2026. About a hundred runners took part in CTRL Run 2026, a charity run organised by the student non-profit CTRL Europe. The event brought together sport, community and support for the prevention of digital addictions. After organisational costs, it raised 10,031 CZK, which will be given to ",
           { text: "Podané ruce", href: PODANE_RUCE },
           ".",
         ],
@@ -1594,8 +1594,8 @@ export const NEWS = [
       },
       {
         type: "p",
-        cs: "Organizace podobné události vyžaduje mnoho práce, která často zůstává v pozadí — od plánování a komunikace s partnery přes přípravu programu až po zajištění samotného průběhu běhu.",
-        en: "An event like this takes a lot of work that often stays in the background — from planning and talking to partners, through building the programme, to keeping the run itself on track.",
+        cs: "Organizace podobné události vyžaduje mnoho práce, která často zůstává v pozadí: od plánování a komunikace s partnery přes přípravu programu až po zajištění samotného průběhu běhu.",
+        en: "An event like this takes a lot of work that often stays in the background: from planning and talking to partners, through building the programme, to keeping the run itself on track.",
       },
       {
         type: "p",
@@ -1625,8 +1625,8 @@ export const NEWS = [
       },
       {
         type: "p",
-        cs: "Pět kilometrů, přibližně sto běžců a 10 031 Kč určených na pomoc druhým — to jsou konkrétní výsledky dne, za kterým stálo úsilí mladých organizátorů, dobrovolníků a podporovatelů.",
-        en: "Five kilometres, about a hundred runners and 10,031 CZK for helping others — those are the concrete results of a day built by young organisers, volunteers and supporters.",
+        cs: "Pět kilometrů, přibližně sto běžců a 10 031 Kč určených na pomoc druhým: to jsou konkrétní výsledky dne, za kterým stálo úsilí mladých organizátorů, dobrovolníků a podporovatelů.",
+        en: "Five kilometres, about a hundred runners and 10,031 CZK for helping others: those are the concrete results of a day built by young organisers, volunteers and supporters.",
       },
       {
         type: "quote",
@@ -1695,13 +1695,13 @@ export const NEWS = [
       },
       {
         type: "p",
-        cs: "Od 23. do 29. října 2026 vyrážíme na Slovensko na mezinárodní výměnu pořádanou ve spolupráci s organizací Fak(e)ticky — naším dlouholetým partnerem v mediální gramotnosti a fact-checkingu.",
-        en: "From 23 to 29 October 2026 we are heading to Slovakia for an international exchange organised with Fak(e)ticky — our long-standing partner in media literacy and fact-checking.",
+        cs: "Od 23. do 29. října 2026 vyrážíme na Slovensko na mezinárodní výměnu pořádanou ve spolupráci s organizací Fak(e)ticky, naším dlouholetým partnerem v mediální gramotnosti a fact-checkingu.",
+        en: "From 23 to 29 October 2026 we are heading to Slovakia for an international exchange organised with Fak(e)ticky, our long-standing partner in media literacy and fact-checking.",
       },
       {
         type: "p",
-        cs: "Cílem je propojit mladé lidi ze středoevropského regionu, kteří se stejně jako my zajímají o digitální gramotnost, kritické myšlení a boj proti dezinformacím — a naučit se navzájem věci, které v naší práci skutečně používáme.",
-        en: "The aim is to connect young people from Central Europe who, like us, care about digital literacy, critical thinking and pushing back against disinformation — and to teach each other things we actually use in our work.",
+        cs: "Cílem je propojit mladé lidi ze středoevropského regionu, kteří se stejně jako my zajímají o digitální gramotnost, kritické myšlení a boj proti dezinformacím, a naučit se navzájem věci, které v naší práci skutečně používáme.",
+        en: "The aim is to connect young people from Central Europe who, like us, care about digital literacy, critical thinking and pushing back against disinformation, and to teach each other things we actually use in our work.",
       },
       {
         type: "facts",
@@ -1732,8 +1732,8 @@ export const NEWS = [
       },
       {
         type: "p",
-        cs: "Fak(e)ticky je organizace zaměřená na mediální gramotnost, fact-checking a kritické myšlení — dělají přesně to co my, jen z jiného úhlu. Tam, kde my učíme rozpoznávat manipulaci a deepfakes, oni učí, jak ověřovat fakta a pracovat se zdroji.",
-        en: "Fak(e)ticky works on media literacy, fact-checking and critical thinking — the same field as us, from another angle. Where we teach people to spot manipulation and deepfakes, they teach how to verify facts and work with sources.",
+        cs: "Fak(e)ticky je organizace zaměřená na mediální gramotnost, fact-checking a kritické myšlení. Dělají přesně to co my, jen z jiného úhlu. Tam, kde my učíme rozpoznávat manipulaci a deepfakes, oni učí, jak ověřovat fakta a pracovat se zdroji.",
+        en: "Fak(e)ticky works on media literacy, fact-checking and critical thinking: the same field as us, from another angle. Where we teach people to spot manipulation and deepfakes, they teach how to verify facts and work with sources.",
       },
       {
         type: "p",
@@ -1784,8 +1784,8 @@ export const NEWS = [
       },
       {
         type: "p",
-        cs: "Je to taky první krok k dlouhodobější spolupráci s Fak(e)ticky — společné workshopy, výzkum a možná i společná účast na CTRL Summitu příští rok.",
-        en: "It is also the first step toward a longer cooperation with Fak(e)ticky — joint workshops, research, and possibly a shared presence at CTRL Summit next year.",
+        cs: "Je to taky první krok k dlouhodobější spolupráci s Fak(e)ticky: společné workshopy, výzkum a možná i společná účast na CTRL Summitu příští rok.",
+        en: "It is also the first step toward a longer cooperation with Fak(e)ticky: joint workshops, research, and possibly a shared presence at CTRL Summit next year.",
       },
       {
         type: "h2",
@@ -1904,12 +1904,12 @@ export const NEWS = [
       {
         type: "p",
         cs: [
-          "Workshop o dezinformacích, deepfakes a manipulaci bereme i na školy — zdarma. Napiš na ",
+          "Workshop o dezinformacích, deepfakes a manipulaci bereme i na školy, zdarma. Napiš na ",
           { text: CONTACT_EMAIL, href: `mailto:${CONTACT_EMAIL}` },
           ".",
         ],
         en: [
-          "We also bring the workshop on disinformation, deepfakes and manipulation into schools — free of charge. Write to ",
+          "We also bring the workshop on disinformation, deepfakes and manipulation into schools, free of charge. Write to ",
           { text: CONTACT_EMAIL, href: `mailto:${CONTACT_EMAIL}` },
           ".",
         ],
@@ -1940,8 +1940,8 @@ export const NEWS = [
       en: "Become a digital investigator",
     },
     excerpt: {
-      cs: "8. prosince pořádáme CTRL Challenge — vyšetřovací kybernetickou soutěž pro středoškoláky, kde týmy řeší reálné případy manipulace a dezinformací.",
-      en: "On 8 December we are holding CTRL Challenge — an investigative cybersecurity competition for secondary-school students, where teams work real cases of manipulation and disinformation.",
+      cs: "8. prosince pořádáme CTRL Challenge, vyšetřovací kybernetickou soutěž pro středoškoláky, kde týmy řeší reálné případy manipulace a dezinformací.",
+      en: "On 8 December we are holding CTRL Challenge, an investigative cybersecurity competition for secondary-school students, where teams work real cases of manipulation and disinformation.",
     },
     meta: {
       cs: {
@@ -1965,8 +1965,8 @@ export const NEWS = [
       },
       {
         type: "p",
-        cs: "8. prosince pořádáme CTRL Challenge — vyšetřovací kybernetickou soutěž pro středoškoláky a gymnazisty. Týmy vyšetřují reálné případy manipulace a dezinformací.",
-        en: "On 8 December we are holding CTRL Challenge — an investigative cybersecurity competition for secondary-school and grammar-school students. Teams investigate real cases of manipulation and disinformation.",
+        cs: "8. prosince pořádáme CTRL Challenge, vyšetřovací kybernetickou soutěž pro středoškoláky a gymnazisty. Týmy vyšetřují reálné případy manipulace a dezinformací.",
+        en: "On 8 December we are holding CTRL Challenge, an investigative cybersecurity competition for secondary-school and grammar-school students. Teams investigate real cases of manipulation and disinformation.",
       },
       {
         type: "h2",
@@ -1981,8 +1981,8 @@ export const NEWS = [
       },
       {
         type: "p",
-        cs: "Reálný případ digitální manipulace čeká na vyšetření. Žádná umělá inteligence nepomůže — na místě bude technicky zajištěno, že nebude dostupná. Jen vy, důkazy a váš úsudek.",
-        en: "A real case of digital manipulation is waiting to be investigated. Artificial intelligence will not help — the room will be set up so it is not available. Just you, the evidence and your judgement.",
+        cs: "Reálný případ digitální manipulace čeká na vyšetření. Žádná umělá inteligence nepomůže: na místě bude technicky zajištěno, že nebude dostupná. Jen vy, důkazy a váš úsudek.",
+        en: "A real case of digital manipulation is waiting to be investigated. Artificial intelligence will not help: the room will be set up so it is not available. Just you, the evidence and your judgement.",
       },
       {
         type: "facts",
@@ -2016,8 +2016,8 @@ export const NEWS = [
         items: [
           {
             time: "01",
-            cs: "Bez umělé inteligence. Vyšetřování probíhá na technice, kde je AI záměrně nedostupná — rozhoduje vlastní úsudek.",
-            en: "No artificial intelligence. The investigation runs on equipment where AI is deliberately unavailable — your own judgement decides.",
+            cs: "Bez umělé inteligence. Vyšetřování probíhá na technice, kde je AI záměrně nedostupná; rozhoduje vlastní úsudek.",
+            en: "No artificial intelligence. The investigation runs on equipment where AI is deliberately unavailable; your own judgement decides.",
           },
           {
             time: "02",
@@ -2031,8 +2031,8 @@ export const NEWS = [
           },
           {
             time: "04",
-            cs: "Bez nutných znalostí. Zapojit se může kdokoliv ze střední školy nebo gymnázia — rozšířené znalosti kyberbezpečnosti nejsou potřeba.",
-            en: "No specialist knowledge required. Anyone from a secondary school or grammar school can take part — you do not need an advanced background in cybersecurity.",
+            cs: "Bez nutných znalostí. Zapojit se může kdokoliv ze střední školy nebo gymnázia; rozšířené znalosti kyberbezpečnosti nejsou potřeba.",
+            en: "No specialist knowledge required. Anyone from a secondary school or grammar school can take part; you do not need an advanced background in cybersecurity.",
           },
         ],
       },
@@ -2070,8 +2070,8 @@ export const NEWS = [
       },
       {
         type: "quote",
-        cs: "Bez AI, bez nápovědy — jen vlastní hlava a důkazy na stole.",
-        en: "No AI, no hints — just your own head and the evidence on the table.",
+        cs: "Bez AI, bez nápovědy: jen vlastní hlava a důkazy na stole.",
+        en: "No AI, no hints: just your own head and the evidence on the table.",
         author: {
           cs: "CTRL Europe",
           en: "CTRL Europe",
@@ -2197,7 +2197,7 @@ export const NEWS = [
       {
         type: "p",
         cs: "Program nebude stejný pro všechny. Dopoledne proběhnou tři bloky paralelních přednášek, v každém bloku zhruba tři najednou, celkem 10 až 12 přednášek. Až zveřejníme seznam, každý účastník si předem vybere, na které chce jít. Přednášky povedou odborníci, se kterými CTRL Europe spolupracuje, například psychologové, psychiatři, pedagogové, odborníci na kybernetickou bezpečnost a umělou inteligenci, a také mladí lektoři CTRL Europe.",
-        en: "The programme will not be the same for everyone. The morning has three blocks of parallel talks, about three at a time in each block, 10 to 12 talks in all. Once we publish the list, every participant chooses in advance which ones to attend. The talks will be led by practitioners CTRL Europe works with — psychologists, psychiatrists, teachers, specialists in cybersecurity and artificial intelligence — and by young lecturers from CTRL Europe.",
+        en: "The programme will not be the same for everyone. The morning has three blocks of parallel talks, about three at a time in each block, 10 to 12 talks in all. Once we publish the list, every participant chooses in advance which ones to attend. The talks will be led by practitioners CTRL Europe works with (psychologists, psychiatrists, teachers, specialists in cybersecurity and artificial intelligence) and by young lecturers from CTRL Europe.",
       },
       {
         type: "timeline",
@@ -2430,8 +2430,8 @@ export const NEWS = [
       },
       {
         type: "p",
-        cs: "Gymnázium Vídeňská patří dlouhodobě mezi nejaktivnější střední školy v Brně — je zdrojem studentů, kteří stojí za soutěžemi jako Den hejtmanem JMK, se kterým CTRL Europe úzce spolupracuje.",
-        en: "Gymnázium Vídeňská has long been one of the most active secondary schools in Brno — a source of the students behind competitions such as Den hejtmanem JMK, with which CTRL Europe works closely.",
+        cs: "Gymnázium Vídeňská patří dlouhodobě mezi nejaktivnější střední školy v Brně: je zdrojem studentů, kteří stojí za soutěžemi jako Den hejtmanem JMK, se kterým CTRL Europe úzce spolupracuje.",
+        en: "Gymnázium Vídeňská has long been one of the most active secondary schools in Brno: a source of the students behind competitions such as Den hejtmanem JMK, with which CTRL Europe works closely.",
       },
       {
         type: "p",
@@ -2478,33 +2478,33 @@ export const NEWS = [
       },
       {
         type: "h3",
-        cs: "01 — AI podvod: jak umělá inteligence vytváří lži, kterým věříš",
-        en: "01 — The AI con: how artificial intelligence builds lies you believe",
+        cs: "01. AI podvod: jak umělá inteligence vytváří lži, kterým věříš",
+        en: "01. The AI con: how artificial intelligence builds lies you believe",
       },
       {
         type: "p",
-        cs: "Video politika, který nikdy nic takového neřekl. Fotka celebrity na místě, kde nikdy nebyla. Deepfakes jsou dnes dostupné každému — stačí pár kliknutí a pár minut. Ukážeme si na živých příkladech, jak vznikají, proč jim věří i chytří lidé a jak se dají, alespoň prozatím, rozpoznat. Odnesete si konkrétní nástroje a triky, jak rozeznat obsah generovaný umělou inteligencí od reality.",
-        en: "A video of a politician who never said any of it. A photo of a celebrity in a place they never were. Deepfakes are available to anyone now — a few clicks and a few minutes. We'll show live examples of how they are made, why even smart people believe them, and how they can, for now, be spotted. You'll leave with concrete tools and tricks for telling AI-generated content from reality.",
+        cs: "Video politika, který nikdy nic takového neřekl. Fotka celebrity na místě, kde nikdy nebyla. Deepfakes jsou dnes dostupné každému: stačí pár kliknutí a pár minut. Ukážeme si na živých příkladech, jak vznikají, proč jim věří i chytří lidé a jak se dají, alespoň prozatím, rozpoznat. Odnesete si konkrétní nástroje a triky, jak rozeznat obsah generovaný umělou inteligencí od reality.",
+        en: "A video of a politician who never said any of it. A photo of a celebrity in a place they never were. Deepfakes are available to anyone now: a few clicks and a few minutes. We'll show live examples of how they are made, why even smart people believe them, and how they can, for now, be spotted. You'll leave with concrete tools and tricks for telling AI-generated content from reality.",
       },
       {
         type: "h3",
-        cs: "02 — Kdo tě ovládá? Manipulace na sociálních sítích a v digitálním prostoru",
-        en: "02 — Who's in control of you? Manipulation on social media and in digital space",
+        cs: "02. Kdo tě ovládá? Manipulace na sociálních sítích a v digitálním prostoru",
+        en: "02. Who's in control of you? Manipulation on social media and in digital space",
       },
       {
         type: "p",
-        cs: "Deepfakes, upravené fotky, cíleně zkreslené informace — manipulace v digitálním prostoru je dnes propracovanější než kdy dřív. Ukážeme si konkrétní techniky manipulace a naučíme se je rozpoznávat dřív, než nás ovlivní. Odnesete si pochopení, jak manipulace funguje a jak se jí bránit.",
-        en: "Deepfakes, edited photos, deliberately distorted information — manipulation in digital space is more sophisticated than ever. We'll look at specific techniques and learn to recognise them before they shape us. You'll leave understanding how manipulation works and how to resist it.",
+        cs: "Deepfakes, upravené fotky, cíleně zkreslené informace: manipulace v digitálním prostoru je dnes propracovanější než kdy dřív. Ukážeme si konkrétní techniky manipulace a naučíme se je rozpoznávat dřív, než nás ovlivní. Odnesete si pochopení, jak manipulace funguje a jak se jí bránit.",
+        en: "Deepfakes, edited photos, deliberately distorted information: manipulation in digital space is more sophisticated than ever. We'll look at specific techniques and learn to recognise them before they shape us. You'll leave understanding how manipulation works and how to resist it.",
       },
       {
         type: "h3",
-        cs: "03 — Proč nemůžeš přestat scrollovat: digitální závislosti a jak z toho ven",
-        en: "03 — Why you can't stop scrolling: digital addictions and a way out",
+        cs: "03. Proč nemůžeš přestat scrollovat: digitální závislosti a jak z toho ven",
+        en: "03. Why you can't stop scrolling: digital addictions and a way out",
       },
       {
         type: "p",
-        cs: "Algoritmy sociálních sítí jsou navržené s jedním cílem — udržet tě u obrazovky co nejdéle. A funguje to. Ukážeme si, proč jsou aplikace navržené jako digitální pasti a co to dělá s naším mozkem a pozorností. Odnesete si konkrétní tipy na digitální hygienu a zdravější návyky.",
-        en: "Social media algorithms are designed with one goal — to keep you at the screen for as long as possible. And it works. We'll show why apps are built as digital traps and what that does to the brain and to attention. You'll leave with concrete tips for digital hygiene and healthier habits.",
+        cs: "Algoritmy sociálních sítí jsou navržené s jedním cílem: udržet tě u obrazovky co nejdéle. A funguje to. Ukážeme si, proč jsou aplikace navržené jako digitální pasti a co to dělá s naším mozkem a pozorností. Odnesete si konkrétní tipy na digitální hygienu a zdravější návyky.",
+        en: "Social media algorithms are designed with one goal: to keep you at the screen for as long as possible. And it works. We'll show why apps are built as digital traps and what that does to the brain and to attention. You'll leave with concrete tips for digital hygiene and healthier habits.",
       },
       {
         type: "quote",
@@ -2523,8 +2523,8 @@ export const NEWS = [
       },
       {
         type: "p",
-        cs: "Tahle přednáška není jednorázová záležitost. Je součástí dlouhodobé spolupráce mezi CTRL Europe a středními školami v Jihomoravském kraji — a otevírá dveře k dalším workshopům, spolupráci na soutěžích a možná i nové školní buňce CTRL Europe přímo na Vídeňské.",
-        en: "This talk is not a one-off. It is part of a long-term cooperation between CTRL Europe and secondary schools in the South Moravian Region — and it opens the door to further workshops, work on competitions, and possibly a new CTRL Europe school cell right at Vídeňská.",
+        cs: "Tahle přednáška není jednorázová záležitost. Je součástí dlouhodobé spolupráce mezi CTRL Europe a středními školami v Jihomoravském kraji, a otevírá dveře k dalším workshopům, spolupráci na soutěžích a možná i nové školní buňce CTRL Europe přímo na Vídeňské.",
+        en: "This talk is not a one-off. It is part of a long-term cooperation between CTRL Europe and secondary schools in the South Moravian Region, and it opens the door to further workshops, work on competitions, and possibly a new CTRL Europe school cell right at Vídeňská.",
       },
       {
         type: "h2",
@@ -2604,8 +2604,8 @@ export const NEWS = [
       },
       {
         type: "p",
-        cs: "Akce už proběhla. CTRL Europe uspořádal v sobotu 3. října 2026 charitativní běh CTRL Run u sportovního areálu Komec v Brně-Komárově. Bojujeme proti závislostem na digitálních technologiích — a proto jsme se rozhodli udělat něco jednoduchého a přímého: vylákat lidi od obrazovek ven, mezi lidi, do pohybu.",
-        en: "This event has already taken place. CTRL Europe held the CTRL Run charity run on Saturday 3 October 2026 at the Komec sports complex in Brno-Komárov. We fight addiction to digital technology — so we decided to do something simple and direct: get people away from screens, out among people, and moving.",
+        cs: "Akce už proběhla. CTRL Europe uspořádal v sobotu 3. října 2026 charitativní běh CTRL Run u sportovního areálu Komec v Brně-Komárově. Bojujeme proti závislostem na digitálních technologiích, a proto jsme se rozhodli udělat něco jednoduchého a přímého: vylákat lidi od obrazovek ven, mezi lidi, do pohybu.",
+        en: "This event has already taken place. CTRL Europe held the CTRL Run charity run on Saturday 3 October 2026 at the Komec sports complex in Brno-Komárov. We fight addiction to digital technology, so we decided to do something simple and direct: get people away from screens, out among people, and moving.",
       },
       {
         type: "p",
@@ -2663,8 +2663,8 @@ export const NEWS = [
       },
       {
         type: "p",
-        cs: "Každý účastník je automaticky v tombole — ceny v hodnotě několika desítek tisíc korun od JUKO petfood, HUDY a dalších partnerů. Losování proběhne v 17:20.",
-        en: "Every participant is automatically entered into the raffle — prizes worth several tens of thousands of crowns from JUKO petfood, HUDY and other partners. The draw takes place at 17:20.",
+        cs: "Každý účastník je automaticky v tombole: ceny v hodnotě několika desítek tisíc korun od JUKO petfood, HUDY a dalších partnerů. Losování proběhne v 17:20.",
+        en: "Every participant is automatically entered into the raffle: prizes worth several tens of thousands of crowns from JUKO petfood, HUDY and other partners. The draw takes place at 17:20.",
       },
       {
         type: "h2",
@@ -2742,8 +2742,8 @@ export const NEWS = [
       },
       {
         type: "p",
-        cs: "Kapacita je omezená. Běh nemá soutěžní charakter — čas se neměří a tempo si určuje každý sám. Výtěžek ze vstupného na běh jde Společnosti Podané ruce; vstupné jen na seznamovačku ne.",
-        en: "Capacity is limited. The run is not a race — times are not recorded and each participant sets their own pace. Proceeds from run entry go to Společnost Podané ruce; mixer-only tickets do not.",
+        cs: "Kapacita je omezená. Běh nemá soutěžní charakter: čas se neměří a tempo si určuje každý sám. Výtěžek ze vstupného na běh jde Společnosti Podané ruce; vstupné jen na seznamovačku ne.",
+        en: "Capacity is limited. The run is not a race: times are not recorded and each participant sets their own pace. Proceeds from run entry go to Společnost Podané ruce; mixer-only tickets do not.",
       },
       {
         type: "table",
@@ -2765,8 +2765,8 @@ export const NEWS = [
             en: ["Family (run)", "600 CZK · max. 2 adults and 3 children"],
           },
           {
-            cs: ["Studentské — jen afterparty", "90 Kč"],
-            en: ["Student — afterparty only", "90 CZK"],
+            cs: ["Studentské: jen afterparty", "90 Kč"],
+            en: ["Student: afterparty only", "90 CZK"],
           },
         ],
       },
@@ -2845,8 +2845,8 @@ export const NEWS = [
             label: { cs: "Mapy.cz", en: "Mapy.cz" },
             open: { cs: "Otevřít na Mapy.cz", en: "Open in Mapy.cz" },
             title: {
-              cs: "Brno-jih — 5 km",
-              en: "Brno-jih — 5 km",
+              cs: "Brno-jih, 5 km",
+              en: "Brno-jih, 5 km",
             },
             embed: MAPY_EMBED,
             href: MAPY_ROUTE,
@@ -2856,8 +2856,8 @@ export const NEWS = [
             label: { cs: "Strava", en: "Strava" },
             open: { cs: "Otevřít na Stravě", en: "Open in Strava" },
             title: {
-              cs: "Charitativní běh — CTRL Europe Run",
-              en: "Charity run — CTRL Europe Run",
+              cs: "Charitativní běh: CTRL Europe Run",
+              en: "Charity run: CTRL Europe Run",
             },
             embed: `https://strava-embeds.com/route/${STRAVA_ROUTE_ID}`,
             href: STRAVA_ROUTE,
@@ -2867,23 +2867,23 @@ export const NEWS = [
       {
         type: "h2",
         id: "vecer",
-        cs: "Večer: Odlož ten telefon — a seznam se",
-        en: "Evening: Put the phone down — and meet someone",
+        cs: "Večer: Odlož ten telefon a seznam se",
+        en: "Evening: Put the phone down and meet someone",
       },
       {
         type: "p",
-        cs: "Po běhu proběhla seznamovací akce určená především studentům. Bez scrollování, bez profilových fotek, bez matchování přes obrazovku — telefon stranou a setkání s novými lidmi.",
-        en: "After the run there was a mixer aimed primarily at students. No scrolling, no profile photos, no matching through a screen — phones aside, and meeting new people.",
+        cs: "Po běhu proběhla seznamovací akce určená především studentům. Bez scrollování, bez profilových fotek, bez matchování přes obrazovku: telefon stranou a setkání s novými lidmi.",
+        en: "After the run there was a mixer aimed primarily at students. No scrolling, no profile photos, no matching through a screen: phones aside, and meeting new people.",
       },
       {
         type: "p",
-        cs: "Aktivity a hry se odehrají na parníku. Dostaneš číslo, napíšeš kontakt a jméno, seznamuješ se — a na konci odevzdáš seznam. Při oboustranném MATCH dostanete kontakt po akci. Nikdo nedostane tvůj kontakt bez tvého vědomí.",
-        en: "Activities and games take place on a steamboat. You receive a number, write your contact and name, socialize — and hand in the list at the end. On a mutual MATCH you both get the contact after the event. Nobody gets your details without you knowing.",
+        cs: "Aktivity a hry se odehrají na parníku. Dostaneš číslo, napíšeš kontakt a jméno, seznamuješ se, a na konci odevzdáš seznam. Při oboustranném MATCH dostanete kontakt po akci. Nikdo nedostane tvůj kontakt bez tvého vědomí.",
+        en: "Activities and games take place on a steamboat. You receive a number, write your contact and name, socialize, and hand in the list at the end. On a mutual MATCH you both get the contact after the event. Nobody gets your details without you knowing.",
       },
       {
         type: "p",
-        cs: "Dobrovolné náramky jen napovídají, s čím přicházíš. Tombola s cenami od partnerů je součástí programu (losování v 17:20) — detaily najdeš výše u startovního balíčku.",
-        en: "Optional wristbands simply signal what you’re open to. The partner-prize raffle is part of the programme (draw at 17:20) — see details above under the starter pack.",
+        cs: "Dobrovolné náramky jen napovídají, s čím přicházíš. Tombola s cenami od partnerů je součástí programu (losování v 17:20); detaily najdeš výše u startovního balíčku.",
+        en: "Optional wristbands simply signal what you’re open to. The partner-prize raffle is part of the programme (draw at 17:20); see details above under the starter pack.",
       },
       {
         type: "table",
@@ -2893,20 +2893,20 @@ export const NEWS = [
         },
         rows: [
           {
-            cs: ["Modrý", "single — one night / friend"],
-            en: ["Blue", "single — one night / friend"],
+            cs: ["Modrý", "single: one night / friend"],
+            en: ["Blue", "single: one night / friend"],
           },
           {
-            cs: ["Zelený", "single — něco vážného"],
-            en: ["Green", "single — something serious"],
+            cs: ["Zelený", "single: něco vážného"],
+            en: ["Green", "single: something serious"],
           },
           {
             cs: ["Červený", "taken / pouze doprovod"],
             en: ["Red", "taken / accompaniment only"],
           },
           {
-            cs: ["Barevný (doplňkový)", "stejné pohlaví — přidáš k náramku výše"],
-            en: ["Extra coloured band", "same sex — add it to one of the bands above"],
+            cs: ["Barevný (doplňkový)", "stejné pohlaví: přidáš k náramku výše"],
+            en: ["Extra coloured band", "same sex: add it to one of the bands above"],
           },
         ],
       }

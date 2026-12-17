@@ -19,7 +19,7 @@ export const PAGE_META = {
     cs: {
       title: 'Diplomacie a advokace | CTRL Europe',
       description:
-        'Hlas mladých tam, kde se rozhoduje. Diplomatická a advokační práce CTRL Europe — s veřejnou správou, v Evropě i v mezinárodní síti.',
+        'Hlas mladých tam, kde se rozhoduje. Diplomatická a advokační práce CTRL Europe s veřejnou správou, v Evropě i v mezinárodní síti.',
     },
     en: {
       title: 'Diplomacy and advocacy | CTRL Europe',
@@ -45,25 +45,25 @@ export const PAGE_META = {
     cs: {
       title: 'Aktuality | CTRL Europe',
       description:
-        'Novinky, články a výzkum z CTRL Europe — události, projekty a oznámení.',
+        'Novinky, články a výzkum z CTRL Europe: události, projekty a oznámení.',
     },
     en: {
       title: 'News | CTRL Europe',
       description:
-        'News, articles and research from CTRL Europe — events, projects and announcements.',
+        'News, articles and research from CTRL Europe: events, projects and announcements.',
     },
   },
   join: {
     cs: {
       title: 'Zapojit se | CTRL Europe',
       description:
-        'Připojte se k síti CTRL Europe — pro jednotlivce, organizace a partnery.',
+        'Připojte se k síti CTRL Europe: pro jednotlivce, organizace a partnery.',
       image: '/photos/member-heart.jpg',
     },
     en: {
       title: 'Get involved | CTRL Europe',
       description:
-        'Join the CTRL Europe network — for individuals, organisations and partners.',
+        'Join the CTRL Europe network: for individuals, organisations and partners.',
       image: '/photos/member-heart.jpg',
     },
   },
@@ -81,13 +81,13 @@ export const PAGE_META = {
     cs: {
       title: 'CTRL Summit 2027 | CTRL Europe',
       description:
-        'CTRL Summit 2027 — vlajková konference CTRL Europe v Brně.',
+        'CTRL Summit 2027: vlajková konference CTRL Europe v Brně.',
       image: '/2027.png',
     },
     en: {
       title: 'CTRL Summit 2027 | CTRL Europe',
       description:
-        'CTRL Summit 2027 — the flagship CTRL Europe conference in Brno.',
+        'CTRL Summit 2027: the flagship CTRL Europe conference in Brno.',
       image: '/2027.png',
     },
   },
@@ -121,12 +121,12 @@ export const PAGE_META = {
     cs: {
       title: 'Newsletter | CTRL Europe',
       description:
-        'Přihlaste se k newsletteru CTRL Europe — summit, workshopy, běh a aktuality.',
+        'Přihlaste se k newsletteru CTRL Europe: summit, workshopy, běh a aktuality.',
     },
     en: {
       title: 'Newsletter | CTRL Europe',
       description:
-        'Subscribe to the CTRL Europe newsletter — summit, workshops, run, and updates.',
+        'Subscribe to the CTRL Europe newsletter: summit, workshops, run, and updates.',
     },
   },
   newsletterUnsubscribe: {

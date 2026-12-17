@@ -95,7 +95,7 @@ export async function handleWorkshopInquiry(body = {}) {
 
     await sendEmail(
       buildWorkshopInquiryEmail({
-        subject: `CTRL Europe — Poptávka workshopu — ${organization}`,
+        subject: `CTRL Europe: Poptávka workshopu · ${organization}`,
         replyTo: email,
         fields: [
           ["Jméno a příjmení", name],
@@ -128,7 +128,7 @@ export async function handleWorkshopInquiry(body = {}) {
 
   await sendEmail(
     buildWorkshopInquiryEmail({
-      subject: `CTRL Europe — Partnerská škola — ${school}`,
+      subject: `CTRL Europe: Partnerská škola · ${school}`,
       replyTo: email,
       fields: [
         ["Název školy", school],

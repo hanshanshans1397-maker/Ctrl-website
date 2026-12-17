@@ -193,12 +193,12 @@ export default function NewsletterPage() {
                     >
                       <span className="cs">
                         Tento e-mail už je přihlášený. Právě jsme vám poslali e-mail s tlačítkem{' '}
-                        <strong>Změnit předvolby</strong> — tam si vyberete nová témata. Nic
+                        <strong>Změnit předvolby</strong>: tam si vyberete nová témata. Nic
                         nevidíte? Zkontrolujte spam.
                       </span>
                       <span className="en">
                         This email is already subscribed. We just sent you an email with a{' '}
-                        <strong>Change preferences</strong> button — pick your new topics there.
+                        <strong>Change preferences</strong> button: pick your new topics there.
                         Nothing there? Check your spam folder.
                       </span>
                     </p>

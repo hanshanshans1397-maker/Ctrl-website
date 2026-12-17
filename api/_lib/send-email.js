@@ -254,8 +254,8 @@ export async function sendEmail({ subject, html, to, replyTo }) {
 export function buildApplyEmail(body) {
   const isEn = body.lang === "en";
   const subject = isEn
-    ? "CTRL Europe — Member Application"
-    : "CTRL Europe — Přihláška člena";
+    ? "CTRL Europe: Member Application"
+    : "CTRL Europe: Přihláška člena";
   const title = subject;
 
   const rows = [
@@ -294,8 +294,8 @@ export function buildApplyConfirmationEmail(body) {
   const firstName = String(body.firstName ?? "").trim();
 
   const subject = isEn
-    ? "Thank you for your application — CTRL Europe"
-    : "Děkujeme za přihlášku — CTRL Europe";
+    ? "Thank you for your application · CTRL Europe"
+    : "Děkujeme za přihlášku · CTRL Europe";
 
   const greeting = isEn
     ? `Hi${firstName ? ` ${firstName}` : ""},`
@@ -316,7 +316,7 @@ export function buildApplyConfirmationEmail(body) {
 
   const outro = isEn
     ? "We will review your application and get back to you within a few business days with next steps. If you are under 15, we may need consent from a legal guardian."
-    : "Tvou přihlášku projdeme a brzy se ti ozveme s dalšími informacemi — obvykle do několika pracovních dní. Pokud je ti méně než 15 let, budeme potřebovat souhlas zákonného zástupce.";
+    : "Tvou přihlášku projdeme a brzy se ti ozveme s dalšími informacemi, obvykle do několika pracovních dní. Pokud je ti méně než 15 let, budeme potřebovat souhlas zákonného zástupce.";
 
   return {
     subject,
@@ -337,7 +337,7 @@ const TICKET_LABELS = {
   Studentské: { cs: "Studentské", en: "Student" },
   Rodinné: { cs: "Rodinné", en: "Family" },
   "Studentské afterparty": {
-    cs: "Studentské — jen afterparty",
+    cs: "Studentské: jen afterparty",
     en: "Student afterparty only",
   },
 };
@@ -375,12 +375,12 @@ export function buildRunRegisterConfirmationEmail({ email, people, lang }) {
     .split(/\s+/)[0];
 
   const peopleLines = people
-    .map((person) => `${person.name} — ${formatTicketForEmail(person, isEn)}`)
+    .map((person) => `${person.name}: ${formatTicketForEmail(person, isEn)}`)
     .join("\n");
 
   const subject = isEn
-    ? "CTRL Run registration confirmed — CTRL Europe"
-    : "Potvrzení registrace na CTRL Run — CTRL Europe";
+    ? "CTRL Run registration confirmed · CTRL Europe"
+    : "Potvrzení registrace na CTRL Run · CTRL Europe";
 
   const greeting = isEn
     ? `Hi${firstName ? ` ${firstName}` : ""},`
@@ -438,7 +438,7 @@ export function buildRunRegisterConfirmationEmail({ email, people, lang }) {
 export function buildChallengeRegisterOrgEmail(registration) {
   const members = registration.members.map((name, index) => `${index + 1}. ${name}`).join('\n');
   return buildWorkshopInquiryEmail({
-    subject: `CTRL Challenge — nová registrace: ${registration.school}`,
+    subject: `CTRL Challenge: nová registrace: ${registration.school}`,
     replyTo: registration.email,
     fields: [
       ['Škola', registration.school],
@@ -471,8 +471,8 @@ export function buildChallengeRegisterConfirmationEmail(registration, lang) {
 
   return {
     subject: isEn
-      ? 'CTRL Challenge registration received — CTRL Europe'
-      : 'Přihláška na CTRL Challenge dorazila — CTRL Europe',
+      ? 'CTRL Challenge registration received · CTRL Europe'
+      : 'Přihláška na CTRL Challenge dorazila · CTRL Europe',
     html: wrapConfirmationEmail({
       isEn,
       eyebrow: 'CTRL Challenge',
@@ -481,8 +481,8 @@ export function buildChallengeRegisterConfirmationEmail(registration, lang) {
         ? `Hi${firstName ? ` ${firstName}` : ''},`
         : `Dobrý den${firstName ? `, ${firstName}` : ''},`,
       intro: isEn
-        ? 'Thank you for registering a team for CTRL Challenge. Places fill in the order applications arrive — we will write if anything else is needed.'
-        : 'Děkujeme za přihlášku týmu na CTRL Challenge. Místa se plní podle pořadí přihlášek — ozveme se, kdybychom ještě něco potřebovali.',
+        ? 'Thank you for registering a team for CTRL Challenge. Places fill in the order applications arrive; we will write if anything else is needed.'
+        : 'Děkujeme za přihlášku týmu na CTRL Challenge. Místa se plní podle pořadí přihlášek; ozveme se, kdybychom ještě něco potřebovali.',
       summaryTitle: isEn ? 'Your registration' : 'Vaše přihláška',
       rows,
       outro: isEn
@@ -502,7 +502,7 @@ export function buildCtrlDayRegisterOrgEmail(registration) {
   const isSchool = registration.kind === 'school';
   const count = isSchool ? registration.studentCount : 1;
   return buildWorkshopInquiryEmail({
-    subject: `CTRL Day — nová registrace: ${registration.school}`,
+    subject: `CTRL Day: nová registrace: ${registration.school}`,
     replyTo: registration.email,
     fields: [
       ['Typ', isSchool ? 'Škola' : 'Student'],
@@ -555,8 +555,8 @@ export function buildCtrlDayRegisterConfirmationEmail(registration, lang) {
 
   return {
     subject: isEn
-      ? 'CTRL Day registration received — CTRL Europe'
-      : 'Přihláška na CTRL Day dorazila — CTRL Europe',
+      ? 'CTRL Day registration received · CTRL Europe'
+      : 'Přihláška na CTRL Day dorazila · CTRL Europe',
     html: wrapConfirmationEmail({
       isEn,
       eyebrow: 'CTRL Day',
@@ -565,8 +565,8 @@ export function buildCtrlDayRegisterConfirmationEmail(registration, lang) {
         ? `Hi${firstName ? ` ${firstName}` : ''},`
         : `Dobrý den${firstName ? `, ${firstName}` : ''},`,
       intro: isEn
-        ? 'Thank you for registering for CTRL Day. Entry is free. There are 130 places and we take them in the order applications arrive — we will write if anything else is needed. You will choose the morning talks once we publish the list.'
-        : 'Děkujeme za přihlášku na CTRL Day. Vstup je zdarma. Míst je 130 a bereme je podle pořadí přihlášek — ozveme se, kdybychom ještě něco potřebovali. Dopolední přednášky si vyberete, až zveřejníme jejich seznam.',
+        ? 'Thank you for registering for CTRL Day. Entry is free. There are 130 places and we take them in the order applications arrive; we will write if anything else is needed. You will choose the morning talks once we publish the list.'
+        : 'Děkujeme za přihlášku na CTRL Day. Vstup je zdarma. Míst je 130 a bereme je podle pořadí přihlášek; ozveme se, kdybychom ještě něco potřebovali. Dopolední přednášky si vyberete, až zveřejníme jejich seznam.',
       summaryTitle: isEn ? 'Your registration' : 'Vaše přihláška',
       rows,
       outro: isEn

@@ -22,13 +22,13 @@ export function NewsletterSuccess({ email, preferences, options, onReset }) {
 
       <p className="cs">
         Napíšeme vám na <strong className="newsletter-success__email">{email.trim()}</strong>, až
-        bude něco nového z témat níže. Potvrzení by mělo dorazit do pár minut — v něm najdete
+        bude něco nového z témat níže. Potvrzení by mělo dorazit do pár minut; v něm najdete
         tlačítko <strong>Změnit předvolby</strong>. Nic nevidíte? Zkontrolujte spam.
       </p>
       <p className="en">
         We&apos;ll write to <strong className="newsletter-success__email">{email.trim()}</strong>{' '}
         when there is something new in the topics below. A confirmation should arrive within a few
-        minutes — look for the <strong>Change preferences</strong> button. Nothing there? Check
+        minutes; look for the <strong>Change preferences</strong> button. Nothing there? Check
         your spam folder.
       </p>
 

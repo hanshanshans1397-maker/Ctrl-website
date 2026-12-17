@@ -47,7 +47,7 @@ export function NewsInvite({ src, width, height, title, caption }) {
   const titleId = useId();
   const labelCs = title?.cs ?? 'Pozvánka';
   const labelEn = title?.en ?? 'Invitation';
-  const alt = `${labelCs} — CTRL Europe`;
+  const alt = `${labelCs} · CTRL Europe`;
 
   useEffect(() => {
     const dialog = dialogRef.current;

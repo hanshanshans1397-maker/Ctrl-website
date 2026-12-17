@@ -21,12 +21,12 @@ export const ADVISOR = {
   roleEn: "Chair",
   base: "Česko",
   bioCs: [
-    "Jsem pedagog s praxí od roku 2015. Prošla jsem celým vzdělávacím systémem — od školní družiny přes základní školu až po výuku odborných předmětů na střední škole. Vím jak vzdělávání funguje zevnitř. A vím kde selhává.",
+    "Jsem pedagog s praxí od roku 2015. Prošla jsem celým vzdělávacím systémem: od školní družiny přes základní školu až po výuku odborných předmětů na střední škole. Vím jak vzdělávání funguje zevnitř. A vím kde selhává.",
     "Vystudovala jsem ekonomickou fakultu v Praze, doplnila o pedagogické vzdělání a průběžně prohlubuju své znalosti v oblasti pedagogiky, komunikace a inovativních metod výuky. Jako koordinátor Podnikavosti a lektorka finanční gramotnosti se zaměřuju na jedno: aby studenti dokázali převést teorii do praxe.",
     "Věřím, že organizace jako CTRL Europe potřebuje pevný základ. Právní, organizační i hodnotový. To je moje role.",
   ],
   bioEn: [
-    "I have been a teacher since 2015. I have worked through the entire education system — from after-school care through primary school to teaching vocational subjects at secondary school. I know how education works from the inside. And I know where it fails.",
+    "I have been a teacher since 2015. I have worked through the entire education system: from after-school care through primary school to teaching vocational subjects at secondary school. I know how education works from the inside. And I know where it fails.",
     "I graduated from the Faculty of Economics in Prague, added pedagogical training, and I continually deepen my knowledge of pedagogy, communication and innovative teaching methods. As an Entrepreneurship Coordinator and financial literacy lecturer, I focus on one thing: that students can turn theory into practice.",
     "I believe an organization like CTRL Europe needs a solid foundation. Legal, organizational and values-based. That is my role.",
   ],
@@ -40,8 +40,8 @@ export const ADVISOR = {
       en: "Pedagogical studies",
     },
     {
-      cs: "Goethe Zertifikat B2 — němčina",
-      en: "Goethe-Zertifikat B2 — German",
+      cs: "Goethe Zertifikat B2 (němčina)",
+      en: "Goethe-Zertifikat B2 (German)",
     },
     {
       cs: "Koordinátor Podnikavosti",

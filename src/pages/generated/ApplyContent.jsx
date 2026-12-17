@@ -509,11 +509,11 @@ export function ApplyPageContent() {
                       </span>
                       <p className="section-sub cs">
                         Buňky jsou specializované týmy v rámci CTRL Europe.
-                        Vyber tu, která tě nejvíc zajímá — klidně víc než jednu.
+                        Vyber tu, která tě nejvíc zajímá, klidně víc než jednu.
                       </p>
                       <p className="section-sub en">
                         Cells are specialized teams within CTRL Europe. Pick the
-                        one that interests you most — feel free to choose more
+                        one that interests you most; feel free to choose more
                         than one.
                       </p>
 
@@ -551,11 +551,11 @@ export function ApplyPageContent() {
                         <span className="en">What you can do</span>
                       </span>
                       <p className="section-sub cs">
-                        Žádná zkušenost nevyžadována — chceme jen vědět, kde bys
+                        Žádná zkušenost nevyžadována. Chceme jen vědět, kde bys
                         mohl/a být užitečný/á.
                       </p>
                       <p className="section-sub en">
-                        No experience required — we just want to know where you
+                        No experience required. We just want to know where you
                         could be useful.
                       </p>
 
@@ -616,10 +616,10 @@ export function ApplyPageContent() {
                         <span className="en">How much time you have</span>
                       </span>
                       <p className="section-sub cs">
-                        Žádný závazek navíc — jen ať víme, s čím můžeme počítat.
+                        Žádný závazek navíc, jen ať víme, s čím můžeme počítat.
                       </p>
                       <p className="section-sub en">
-                        No extra commitment — we just need to know what to
+                        No extra commitment; we just need to know what to
                         expect.
                       </p>
 
