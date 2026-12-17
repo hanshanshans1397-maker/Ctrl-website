@@ -23,6 +23,16 @@ function PartnerCard({ item }) {
         {item.note ? <span className="partner-card__note cs">{item.note}</span> : null}
         {item.noteEn ? <span className="partner-card__note en">{item.noteEn}</span> : null}
       </span>
+      {item.href ? (
+        <span className="partner-card__cta">
+          <span className="partner-card__host">{item.href.replace(/^https?:\/\/(www\.)?/, '').replace(/\/.*$/, '')}</span>
+          <span className="partner-card__visit">
+            <span className="cs">Navštívit</span>
+            <span className="en">Visit</span>
+            <span aria-hidden="true" className="partner-card__arrow">↗</span>
+          </span>
+        </span>
+      ) : null}
     </>
   );
 
@@ -69,7 +79,7 @@ function PartnerGroup({ id, labelCs, labelEn, items, showLabel }) {
           <span className="en">{labelEn}</span>
         </div>
       ) : null}
-      <div className={`partner-group__grid${showLabel ? '' : ' partner-group__grid--row'}`}>
+      <div className={`partner-group__grid partner-group__grid--${id}`}>
         {items.map((item) => (
           <PartnerCard key={item.id} item={item} />
         ))}
@@ -129,7 +139,7 @@ export function PartnersSection() {
             <span className="en">Organizations we work with.</span>
           </p>
         </div>
-        <div className={`mt-12 lg:mt-16${showLabels ? ' grid gap-10 lg:grid-cols-2 lg:gap-14' : ''}`}>
+        <div className="mt-12 flex flex-col gap-12 lg:mt-16 lg:gap-14">
           {GROUPS.map((group) => (
             <PartnerGroup
               key={group.id}
