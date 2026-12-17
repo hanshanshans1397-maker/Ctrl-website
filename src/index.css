@@ -2479,16 +2479,14 @@ body.reduced-motion .workshop-facts:not(.in) .workshop-spec-note {
     display: none;
   }
 
+  /* Stacked cards are rarely equal height — a 50% rule cuts through copy.
+     ::after is already the accent hover bar on .what-card, so use a border. */
   .how-row::before {
-    content: "";
-    position: absolute;
-    left: var(--how-line-inset);
-    right: var(--how-line-inset);
-    top: calc(50% - 0.5px);
-    height: 1px;
-    z-index: 0;
-    pointer-events: none;
-    background: var(--color-separator);
+    content: none;
+  }
+
+  .how-row > .what-card + .what-card {
+    border-top: 1px solid var(--color-separator);
   }
 }
 
@@ -2549,46 +2547,51 @@ body.reduced-motion .workshop-facts:not(.in) .workshop-spec-note {
     0 calc(50% - 0.5px);
 }
 
+/* Same uneven-height trap as .what-grid — drop the overlay and use borders. */
 @media (max-width: 1023px) {
   .offer-grid.sep-grid::before {
-    background-image:
-      linear-gradient(var(--color-separator), var(--color-separator)),
-      linear-gradient(to right, var(--color-separator), var(--color-separator)),
-      linear-gradient(to right, var(--color-separator), var(--color-separator)),
-      linear-gradient(to right, var(--color-separator), var(--color-separator));
-    background-size: 1px 100%, 100% 1px, 100% 1px, 100% 1px;
-    background-position:
-      calc(50% - 0.5px) 0,
-      0 calc(25% - 0.5px),
-      0 calc(50% - 0.5px),
-      0 calc(75% - 0.5px);
+    content: none;
+  }
+
+  .offer-grid.sep-grid > *:nth-child(odd) {
+    border-right: 1px solid var(--color-separator);
+  }
+
+  .offer-grid.sep-grid > *:nth-child(-n + 6) {
+    border-bottom: 1px solid var(--color-separator);
   }
 }
 
 @media (max-width: 639px) {
-  .offer-grid.sep-grid::before {
-    background-image:
-      linear-gradient(to right, var(--color-separator), var(--color-separator)),
-      linear-gradient(to right, var(--color-separator), var(--color-separator)),
-      linear-gradient(to right, var(--color-separator), var(--color-separator)),
-      linear-gradient(to right, var(--color-separator), var(--color-separator)),
-      linear-gradient(to right, var(--color-separator), var(--color-separator)),
-      linear-gradient(to right, var(--color-separator), var(--color-separator)),
-      linear-gradient(to right, var(--color-separator), var(--color-separator));
-    background-size: 100% 1px;
-    background-position:
-      0 calc(12.5% - 0.5px),
-      0 calc(25% - 0.5px),
-      0 calc(37.5% - 0.5px),
-      0 calc(50% - 0.5px),
-      0 calc(62.5% - 0.5px),
-      0 calc(75% - 0.5px),
-      0 calc(87.5% - 0.5px);
+  .offer-grid.sep-grid > *:nth-child(odd) {
+    border-right: none;
+  }
+
+  .offer-grid.sep-grid > *:nth-child(-n + 6) {
+    border-bottom: none;
+  }
+
+  .offer-grid.sep-grid > * + * {
+    border-top: 1px solid var(--color-separator);
   }
 }
 
+/* Tablet/phone: percentage overlays assume equal cell heights. Cards with
+   uneven copy (diplomacy vs research) get a rule cutting through the text
+   and a dead band below it. Paint real borders on the cards instead. */
 @media (max-width: 1023px) {
-  .what-grid.sep-grid::before,
+  .what-grid.sep-grid::before {
+    content: none;
+  }
+
+  .what-grid.sep-grid > *:nth-child(odd) {
+    border-right: 1px solid var(--color-separator);
+  }
+
+  .what-grid.sep-grid > *:nth-child(-n + 2) {
+    border-bottom: 1px solid var(--color-separator);
+  }
+
   .numbers-grid.sep-grid::before {
     background-image:
       linear-gradient(var(--color-separator), var(--color-separator)),
@@ -2661,16 +2664,16 @@ body.reduced-motion .workshop-facts:not(.in) .workshop-spec-note {
 }
 
 @media (max-width: 639px) {
-  .what-grid.sep-grid::before {
-    background-image:
-      linear-gradient(to right, var(--color-separator), var(--color-separator)),
-      linear-gradient(to right, var(--color-separator), var(--color-separator)),
-      linear-gradient(to right, var(--color-separator), var(--color-separator));
-    background-size: 100% 1px, 100% 1px, 100% 1px;
-    background-position:
-      0 calc(25% - 0.5px),
-      0 calc(50% - 0.5px),
-      0 calc(75% - 0.5px);
+  .what-grid.sep-grid > *:nth-child(odd) {
+    border-right: none;
+  }
+
+  .what-grid.sep-grid > *:nth-child(-n + 2) {
+    border-bottom: none;
+  }
+
+  .what-grid.sep-grid > * + * {
+    border-top: 1px solid var(--color-separator);
   }
 }
 
@@ -2717,30 +2720,14 @@ body.reduced-motion .workshop-facts:not(.in) .workshop-spec-note {
 }
 
 @media (max-width: 767px) {
-  .for-grid.sep-grid::before {
-    background-image:
-      linear-gradient(to right, var(--color-separator), var(--color-separator)),
-      linear-gradient(to right, var(--color-separator), var(--color-separator));
-    background-size: 100% 1px;
-    background-position:
-      0 calc(33.333% - 0.5px),
-      0 calc(66.666% - 0.5px);
+  .for-grid.sep-grid::before,
+  .for-grid--rows.sep-grid::before {
+    content: none;
   }
 
-  .for-grid--rows.sep-grid::before {
-    background-image:
-      linear-gradient(to right, var(--color-separator), var(--color-separator)),
-      linear-gradient(to right, var(--color-separator), var(--color-separator)),
-      linear-gradient(to right, var(--color-separator), var(--color-separator)),
-      linear-gradient(to right, var(--color-separator), var(--color-separator)),
-      linear-gradient(to right, var(--color-separator), var(--color-separator));
-    background-size: 100% 1px;
-    background-position:
-      0 calc(16.666% - 0.5px),
-      0 calc(33.333% - 0.5px),
-      0 calc(50% - 0.5px),
-      0 calc(66.666% - 0.5px),
-      0 calc(83.333% - 0.5px);
+  .for-grid.sep-grid > * + *,
+  .for-grid--rows.sep-grid > * + * {
+    border-top: 1px solid var(--color-separator);
   }
 }
 

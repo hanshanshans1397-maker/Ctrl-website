@@ -192,20 +192,20 @@ export function Navbar({ navRef, menuOpen, darkNav, isSolid, onToggleMenu, onClo
       >
         <Link
           to="/"
-          className="flex items-center no-underline"
+          className="flex h-full items-center no-underline"
           onClick={closeAll}
         >
           <img
-            src="/ctrl-logo.png"
+            src="/ctrl_logo_cropped.png"
             alt="CTRL Europe"
-            width={874}
-            height={620}
+            width={833}
+            height={340}
             decoding="async"
             fetchpriority="high"
-            className={`h-7 w-auto max-[480px]:h-6 transition-[filter] duration-300 ${darkNav ? 'lg:brightness-0 lg:invert' : ''}`}
+            className={`h-7 w-auto max-[480px]:h-[22px] transition-[filter] duration-300 ${darkNav ? 'lg:brightness-0 lg:invert' : ''}`}
           />
         </Link>
-        <div className="flex items-center gap-7 max-[480px]:gap-3">
+        <div className="flex h-full items-center gap-7 max-[480px]:gap-3">
           {NAV_ITEMS.map((item) => (
             <Link key={item.to} to={item.to} className={navLinkClass(item)} onClick={closeAll}>
               <NavLabel item={item} />
@@ -259,7 +259,7 @@ export function Navbar({ navRef, menuOpen, darkNav, isSolid, onToggleMenu, onClo
           </div>
           <button
             type="button"
-            className={`relative z-[1001] ml-2 flex flex-col gap-[5px] border-none bg-transparent p-2 lg:hidden max-[480px]:ml-0 max-[480px]:p-2.5 ${menuOpen ? 'open' : ''}`}
+            className={`relative z-[1001] ml-2 flex h-10 w-10 shrink-0 flex-col items-center justify-center gap-[5px] border-none bg-transparent p-0 lg:hidden max-[480px]:ml-0 max-[480px]:h-9 max-[480px]:w-9 ${menuOpen ? 'open' : ''}`}
             aria-label="Menu"
             onClick={onToggleMenu}
           >
