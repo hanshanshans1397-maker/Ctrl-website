@@ -499,23 +499,20 @@ export function buildChallengeRegisterConfirmationEmail(registration, lang) {
 }
 
 export function buildCtrlDayRegisterOrgEmail(registration) {
-  const students = (
-    registration.kind === 'school' ? registration.students : [registration.name]
-  )
-    .map((name, index) => `${index + 1}. ${name}`)
-    .join('\n');
+  const isSchool = registration.kind === 'school';
+  const count = isSchool ? registration.studentCount : 1;
   return buildWorkshopInquiryEmail({
     subject: `CTRL Day — nová registrace: ${registration.school}`,
     replyTo: registration.email,
     fields: [
-      ['Typ', registration.kind === 'school' ? 'Škola' : 'Student'],
+      ['Typ', isSchool ? 'Škola' : 'Student'],
       ['Jméno', registration.name],
       ['E-mail', registration.email],
       ['Telefon', registration.phone],
       ['Škola', registration.school],
       ['Město', registration.city],
-      ['Počet', String(registration.kind === 'school' ? registration.students.length : 1)],
-      ['Studenti', students],
+      ['Počet', String(count)],
+      ['Studenti', isSchool ? String(count) : `1. ${registration.name}`],
       ['Poznámka', registration.note],
     ],
   });
@@ -526,10 +523,8 @@ export function buildCtrlDayRegisterConfirmationEmail(registration, lang) {
   const siteUrl = getSiteUrl();
   const articleUrl = `${siteUrl}/news/ctrl-day`;
   const firstName = registration.name.trim().split(/\s+/)[0];
-  const students = (
-    registration.kind === 'school' ? registration.students : [registration.name]
-  ).join('\n');
   const isSchool = registration.kind === 'school';
+  const students = isSchool ? String(registration.studentCount) : registration.name;
 
   const rows = [
     confirmationRow(isEn ? 'When' : 'Kdy', isEn ? '19 January 2027' : '19. ledna 2027'),
@@ -546,7 +541,16 @@ export function buildCtrlDayRegisterConfirmationEmail(registration, lang) {
       isEn ? 'Registering' : 'Přihláška',
       isSchool ? (isEn ? 'School group' : 'Skupina ze školy') : (isEn ? 'Myself' : 'Sám za sebe'),
     ),
-    confirmationRow(isEn ? 'Students' : 'Studenti', students),
+    confirmationRow(
+      isSchool
+        ? isEn
+          ? 'Number of students'
+          : 'Počet studentů'
+        : isEn
+          ? 'Students'
+          : 'Studenti',
+      students,
+    ),
   ].join('');
 
   return {

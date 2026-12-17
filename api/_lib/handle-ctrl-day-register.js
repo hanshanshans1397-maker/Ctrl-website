@@ -17,8 +17,8 @@ function badRequest(message, fields) {
   return error;
 }
 
-function sheetStudents(registration) {
-  return registration.kind === 'school' ? registration.students : [registration.name];
+function sheetCount(registration) {
+  return registration.kind === 'school' ? registration.studentCount : 1;
 }
 
 function deliverEmails(registration, lang) {
@@ -44,7 +44,7 @@ export async function handleCtrlDayRegisterSubmission(body = {}, { defer } = {})
     throw badRequest('Invalid registration', check.fields);
   }
 
-  const students = sheetStudents(registration);
+  const count = sheetCount(registration);
   const webhookUrl = getCtrlDaySheetsWebhookUrl();
 
   if (webhookUrl) {
@@ -57,8 +57,8 @@ export async function handleCtrlDayRegisterSubmission(body = {}, { defer } = {})
         phone: registration.phone,
         school: registration.school,
         city: registration.city,
-        count: students.length,
-        students: students.join('\n'),
+        count,
+        students: registration.kind === 'school' ? String(count) : registration.name,
         note: registration.note,
       },
       'CTRL Day register',

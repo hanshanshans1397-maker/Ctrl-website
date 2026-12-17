@@ -279,27 +279,31 @@ export function CtrlDayRegisterForm() {
           <div className={`field${isInvalid('students') ? ' is-invalid' : ''}`}>
             <FieldLabel
               htmlFor="ctrl-day-students"
-              cs="Studenti *"
-              en="Students *"
+              cs="Počet studentů *"
+              en="Number of students *"
             />
-            <textarea
+            <input
               id="ctrl-day-students"
               name="students"
-              rows={5}
+              type="text"
+              inputMode="numeric"
+              autoComplete="off"
               value={students}
-              onChange={(event) => setStudents(event.target.value)}
+              onChange={(event) =>
+                setStudents(event.target.value.replace(/\D/g, '').slice(0, 2))
+              }
               required
               aria-invalid={isInvalid('students') || undefined}
-              placeholder={'Anna Nováková\nPetr Svoboda\nEva Dvořáková'}
+              placeholder="12"
             />
             <p className="challenge-register__hint">
               <span className="cs">
-                Každé jméno na samostatný řádek, nejvýš {MAX_GROUP_STUDENTS} studentů v jedné
-                přihlášce. Kontaktní osoba je pedagogický doprovod.
+                Napište jen počet, nejvýš {MAX_GROUP_STUDENTS} studentů v jedné přihlášce.
+                Kontaktní osoba je pedagogický doprovod.
               </span>
               <span className="en">
-                One name per line, up to {MAX_GROUP_STUDENTS} students on one form. The contact
-                person is the teacher coming with the group.
+                Enter only the number, up to {MAX_GROUP_STUDENTS} students on one form. The
+                contact person is the teacher coming with the group.
               </span>
             </p>
           </div>
