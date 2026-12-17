@@ -2,6 +2,23 @@ export const SPONSORS = [];
 
 export const PARTNER_ORGS = [
   {
+    id: 'brno',
+    name: 'Město Brno',
+    nameEn: 'City of Brno',
+    note: 'Záštitu na CTRL Day udělila 3. náměstkyně primátora města Brna JUDr. Irena Matonohová',
+    noteEn:
+      'Patronage of CTRL Day was granted by JUDr. Irena Matonohová, 3rd Deputy Mayor of the City of Brno',
+    logo: '/partners/brno.png',
+    href: 'https://www.brno.cz/w/irena-matonohova',
+  },
+  {
+    id: 'jmk',
+    name: 'Jihomoravský kraj',
+    nameEn: 'South Moravian Region',
+    logo: '/partners/jmk.png',
+    href: 'https://www.kr-jihomoravsky.cz/',
+  },
+  {
     id: 'sic',
     name: 'Středočeské inovační centrum',
     nameEn: 'Central Bohemian Innovation Centre',
@@ -63,6 +80,13 @@ export const PARTNER_ORGS = [
     nameEn: 'Gen Digital',
     logo: '/partners/gen-digital.png',
     href: 'https://www.gendigital.com/',
+  },
+  {
+    id: 'webnode',
+    name: 'Webnode',
+    nameEn: 'Webnode',
+    logo: '/partners/webnode.png',
+    href: 'https://www.webnode.cz/',
   },
 ];
 

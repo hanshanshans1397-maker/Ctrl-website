@@ -781,6 +781,7 @@ body.reduced-motion #heroBottom {
 
 .ticker-wrap,
 .ticker-inner {
+  width: max-content;
   animation: var(--animate-ticker);
   will-change: transform;
   transform: translateZ(0);
@@ -9336,10 +9337,33 @@ a.exec-card:focus-visible {
   color: var(--color-accent);
 }
 
+.partner-card__copy {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
 .partner-card__name {
   min-width: 0;
   font-size: 15px;
   font-weight: 600;
+  line-height: 1.35;
+}
+
+.partner-card__note {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--color-mid);
+}
+
+@media (max-width: 640px) {
+  .partner-card:has(.partner-card__note) {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
 }
 
 .council-rail {

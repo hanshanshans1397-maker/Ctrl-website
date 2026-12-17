@@ -17,8 +17,12 @@ function PartnerCard({ item }) {
           {item.placeholder ? '—' : item.name.slice(0, 1)}
         </span>
       )}
-      <span className="partner-card__name cs">{item.name}</span>
-      <span className="partner-card__name en">{nameEn}</span>
+      <span className="partner-card__copy">
+        <span className="partner-card__name cs">{item.name}</span>
+        <span className="partner-card__name en">{nameEn}</span>
+        {item.note ? <span className="partner-card__note cs">{item.note}</span> : null}
+        {item.noteEn ? <span className="partner-card__note en">{item.noteEn}</span> : null}
+      </span>
     </>
   );
 
