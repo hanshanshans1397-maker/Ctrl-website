@@ -3750,8 +3750,10 @@ body.reduced-motion .run-register-dock {
     text-align: center;
   }
 
-  .run-register-btn {
+  .run-register-btn,
+  .article-register-lead .btn-p {
     width: 100%;
+    justify-content: center;
   }
 
   body.run-register-dock-on {
@@ -10542,8 +10544,53 @@ body.lite-motion .newsletter-signal__link.is-on .newsletter-signal__pulse {
 }
 
 .apply-page .field.is-invalid input,
-.apply-page .field.is-invalid textarea {
+.apply-page .field.is-invalid textarea,
+.apply-page .field.is-invalid .internship-file__face {
   border-bottom-color: #9f1239;
+}
+
+.internship-file {
+  position: relative;
+}
+
+.internship-file input {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.internship-file__face {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 46px;
+  border-bottom: 1px solid var(--color-separator);
+}
+
+.internship-file__name {
+  min-width: 0;
+  overflow: hidden;
+  font-size: 14.5px;
+  line-height: 1.35;
+  color: var(--color-mid);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.internship-file__action {
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: var(--color-dark);
 }
 
 .challenge-register--success {

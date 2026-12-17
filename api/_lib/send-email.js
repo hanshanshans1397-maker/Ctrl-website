@@ -219,7 +219,7 @@ export function wrapConfirmationEmail({
 </html>`;
 }
 
-export async function sendEmail({ subject, html, to, replyTo }) {
+export async function sendEmail({ subject, html, to, replyTo, attachments }) {
   const apiKey = getResendApiKey();
   const from = getResendFromEmail();
   const recipient = to || getApplyToEmail();
@@ -240,6 +240,7 @@ export async function sendEmail({ subject, html, to, replyTo }) {
       subject,
       html,
       ...(replyTo ? { reply_to: replyTo } : {}),
+      ...(attachments?.length ? { attachments } : {}),
     }),
   });
 
@@ -579,6 +580,73 @@ export function buildCtrlDayRegisterConfirmationEmail(registration, lang) {
     }),
     to: registration.email,
     replyTo: 'info@ctrleurope.com',
+  };
+}
+
+const LEVEL_LABELS = {
+  secondary: { cs: "Střední škola", en: "Secondary school" },
+  university: { cs: "Vysoká škola", en: "University" },
+};
+
+export function buildInternshipApplyOrgEmail(application, role) {
+  const level = LEVEL_LABELS[application.level]?.cs ?? application.role;
+  return buildWorkshopInquiryEmail({
+    subject: `Internship — ${role?.name ?? application.role}: ${application.firstName} ${application.lastName}`,
+    replyTo: application.email,
+    fields: [
+      ["Jméno", `${application.firstName} ${application.lastName}`],
+      ["E-mail", application.email],
+      ["Telefon", application.phone],
+      ["Škola", application.school],
+      ["Stupeň", level],
+      ["Obor", application.field],
+      ["Ročník", application.year],
+      ["Pozice", role?.name ?? application.role],
+      ["Zaměření", role?.cs ?? ""],
+      ["Motivace", application.motivation],
+      ["Životopis", application.cv.name],
+    ],
+  });
+}
+
+export function buildInternshipApplyConfirmationEmail(application, role, lang) {
+  const isEn = lang === "en";
+  const siteUrl = getSiteUrl();
+  const articleUrl = `${siteUrl}/news/internship-programme-2026`;
+  const level = LEVEL_LABELS[application.level]?.[isEn ? "en" : "cs"] ?? "";
+
+  const rows = [
+    confirmationRow(isEn ? "Placement" : "Pozice", role?.name ?? ""),
+    confirmationRow(isEn ? "School" : "Škola", application.school),
+    confirmationRow(isEn ? "Level" : "Stupeň", level),
+    confirmationRow(isEn ? "Field" : "Obor", application.field),
+  ].join("");
+
+  return {
+    subject: isEn
+      ? "We have your internship application — CTRL Europe"
+      : "Přihlášku na praxi máme — CTRL Europe",
+    html: wrapConfirmationEmail({
+      isEn,
+      eyebrow: "Internship Programme",
+      headline: isEn ? "Your application is in." : "Přihláška je u nás.",
+      greeting: isEn
+        ? `Hi ${application.firstName},`
+        : `Ahoj ${application.firstName},`,
+      intro: isEn
+        ? "Thank you for applying to the CTRL Europe Internship Programme 2026/2027. We have your CV and motivation letter. If we move forward, we will write to you about an interview, in person or online."
+        : "Děkujeme za přihlášku do CTRL Europe Internship Programme 2026/2027. Životopis i motivaci máme. Když postoupíte dál, ozveme se s termínem pohovoru, osobně nebo online.",
+      summaryTitle: isEn ? "What you applied for" : "Na co se hlásíte",
+      rows,
+      outro: isEn
+        ? "A placement is usually two to four weeks, in Brno, hybrid or remote, and agreed individually with you and, where needed, with your school. It is unpaid unless we agree otherwise."
+        : "Praxe trvá obvykle dva až čtyři týdny, v Brně, hybridně nebo na dálku, a termín domlouváme s vámi a případně se školou. Standardně je neplacená, pokud se nedohodneme jinak.",
+      ctaHref: articleUrl,
+      ctaLabel: isEn ? "Open the article" : "Otevřít aktualitu",
+      secondaryCtaHref: siteUrl,
+      secondaryCtaLabel: "ctrleurope.com",
+    }),
+    to: application.email,
   };
 }
 

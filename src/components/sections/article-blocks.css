@@ -39,6 +39,355 @@
   color: var(--color-dark);
 }
 
+/* Dark grid + network, same language as the site heroes */
+.internship-graphic {
+  position: relative;
+  margin: 4px -4rem 40px;
+  overflow: hidden;
+  background: var(--color-dark);
+}
+
+.internship-graphic::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(74, 123, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(74, 123, 255, 0.06) 1px, transparent 1px);
+  background-size: 80px 80px;
+}
+
+.internship-graphic::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse at 50% 46%,
+    rgba(74, 123, 255, 0.16) 0%,
+    transparent 62%
+  );
+  animation: heroGlow 6s ease-in-out infinite alternate;
+}
+
+.internship-graphic__svg {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.internship-graphic__link {
+  stroke: rgba(74, 123, 255, 0.45);
+  stroke-width: 1.2;
+  stroke-dasharray: 4 7;
+  animation: internshipDash 16s linear infinite;
+}
+
+.internship-graphic__pulse {
+  fill: none;
+  stroke: rgba(74, 123, 255, 0.45);
+  stroke-width: 1;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: internshipPulse 2.8s ease-in-out infinite;
+}
+
+.internship-graphic__pulse--2 {
+  animation-delay: 0.7s;
+}
+
+.internship-graphic__hub {
+  fill: rgba(74, 123, 255, 0.16);
+  stroke: #4a7bff;
+  stroke-width: 1.4;
+}
+
+.internship-graphic__mark {
+  fill: #f5f5f3;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.internship-graphic__node circle {
+  fill: rgba(74, 123, 255, 0.14);
+  stroke: #4a7bff;
+  stroke-width: 1.3;
+}
+
+.internship-graphic__node text {
+  fill: #4a7bff;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+}
+
+.internship-graphic__label {
+  fill: rgba(245, 245, 243, 0.86);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.internship-graphic__node {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.internship-graphic__packet {
+  fill: #4a7bff;
+  offset-distance: 0%;
+  animation: internshipPacket 4.6s linear infinite;
+}
+
+.internship-graphic__caption {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  padding: 0 28px 22px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  color: rgba(245, 245, 243, 0.62);
+}
+
+@keyframes internshipDash {
+  to {
+    stroke-dashoffset: -132;
+  }
+}
+
+@keyframes internshipPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.35;
+  }
+  50% {
+    transform: scale(1.18);
+    opacity: 0.9;
+  }
+}
+
+@keyframes internshipPacket {
+  to {
+    offset-distance: 100%;
+  }
+}
+
+body.reduced-motion .internship-graphic::after,
+body.reduced-motion .internship-graphic__link,
+body.reduced-motion .internship-graphic__pulse,
+body.reduced-motion .internship-graphic__packet {
+  animation: none;
+}
+
+body.reduced-motion .internship-graphic__packet {
+  opacity: 0;
+}
+
+@media (max-width: 1024px) {
+  .internship-graphic {
+    margin-left: -1.5rem;
+    margin-right: -1.5rem;
+  }
+}
+
+.internship-graphic__chips {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .internship-graphic {
+    margin-left: -1.25rem;
+    margin-right: -1.25rem;
+  }
+
+  .internship-graphic__svg {
+    display: none;
+  }
+
+  .internship-graphic__chips {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    margin: 18px 16px 8px;
+    padding: 0;
+    list-style: none;
+    background: rgba(74, 123, 255, 0.28);
+  }
+
+  .internship-graphic__chips li {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin: 0;
+    padding: 14px 12px;
+    background: rgba(11, 16, 32, 0.72);
+    color: rgba(245, 245, 243, 0.9);
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: -0.2px;
+  }
+
+  .internship-graphic__chips li:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .internship-graphic__chip-index {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    color: #4a7bff;
+  }
+
+  .internship-graphic__caption {
+    padding: 8px 18px 18px;
+  }
+}
+
+/* Internship roles — numbered cards that open the application */
+.article-roles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  margin: 8px 0 40px;
+  border: 1px solid var(--color-separator);
+  background: var(--color-separator);
+}
+
+.article-roles__card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  column-gap: 16px;
+  row-gap: 14px;
+  align-items: start;
+  width: 100%;
+  margin: 0;
+  padding: 22px 22px 18px;
+  border: 0;
+  background: var(--color-card);
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.article-roles__card:last-child {
+  grid-column: 1 / -1;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-rows: auto;
+  align-items: center;
+}
+
+.article-roles__card:hover,
+.article-roles__card:focus-visible {
+  background: var(--color-bg2);
+  outline: none;
+}
+
+.article-roles__index {
+  grid-row: 1 / span 2;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 1.2px;
+  color: var(--color-accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.article-roles__card:last-child .article-roles__index {
+  grid-row: auto;
+}
+
+.article-roles__name {
+  display: block;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+  line-height: 1.25;
+  color: var(--color-dark);
+}
+
+.article-roles__card:hover .article-roles__name,
+.article-roles__card:focus-visible .article-roles__name {
+  text-decoration: underline;
+  text-decoration-color: var(--color-accent);
+  text-underline-offset: 4px;
+}
+
+.article-roles__focus {
+  display: block;
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--color-mid);
+}
+
+.article-roles__apply {
+  grid-column: 2;
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 12px;
+  background: var(--color-dark);
+  color: var(--color-bg);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    transform 0.35s var(--ease-out-expo),
+    box-shadow 0.35s var(--ease-out-expo);
+}
+
+.article-roles__card:hover .article-roles__apply,
+.article-roles__card:focus-visible .article-roles__apply {
+  background: var(--color-accent);
+  color: #fff;
+  transform: translateY(-1px);
+  box-shadow: 0 0 0 1px var(--color-accent), 0 10px 28px rgba(74, 123, 255, 0.55);
+}
+
+.article-roles__card:last-child .article-roles__apply {
+  grid-column: auto;
+}
+
+@media (max-width: 720px) {
+  .article-roles {
+    grid-template-columns: 1fr;
+  }
+
+  .article-roles__card:last-child {
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    align-items: start;
+  }
+
+  .article-roles__card:last-child .article-roles__index {
+    grid-row: 1 / span 2;
+  }
+
+  .article-roles__card:last-child .article-roles__apply {
+    grid-column: 2;
+  }
+}
+
 /* Schedule — quiet vertical list */
 .article-timeline {
   list-style: none;
