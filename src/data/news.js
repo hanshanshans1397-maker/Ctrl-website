@@ -298,6 +298,153 @@ const ERASMUS_FAKTICKY_PHOTOS = [
 
 export const NEWS = [
   {
+    slug: "dekujeme-miroslav-jagos",
+    date: "2026-12-20",
+    published: "2026-12-20",
+    banner: {
+      variant: "watermark",
+      mark: { cs: "50k", en: "50k" },
+      date: { cs: "září 2026", en: "September 2026" },
+      title: { cs: "Děkujeme, Mirku", en: "Thank you, Mirek" },
+      lead: {
+        cs: "Dar 50 000 Kč pro CTRL Europe",
+        en: "A 50,000 CZK gift to CTRL Europe",
+      },
+      points: {
+        cs: ["Profi VZT", "CTRL RUN", "Workshopy"],
+        en: ["Profi VZT", "CTRL RUN", "Workshops"],
+      },
+    },
+    category: { cs: "Poděkování", en: "Thanks" },
+    title: {
+      cs: "Děkujeme, Mirku! Díky vám se mohl rozběhnout CTRL RUN",
+      en: "Thank you, Mirek! Thanks to you, CTRL RUN could take place",
+    },
+    excerpt: {
+      cs: "V září 2026 daroval Miroslav Jagoš z firmy Profi VZT klimatizace spolku CTRL Europe 50 000 Kč. Díky tomu se mohl uskutečnit CTRL RUN a pokračovat workshopy pro školy.",
+      en: "In September 2026, Miroslav Jagoš of Profi VZT klimatizace donated 50,000 CZK to CTRL Europe. The gift made CTRL RUN possible and allowed school workshops to continue.",
+    },
+    meta: {
+      cs: {
+        title: "Děkujeme, Mirku! Díky vám se mohl rozběhnout CTRL RUN | CTRL Europe",
+        description:
+          "Miroslav Jagoš z Profi VZT klimatizace daroval CTRL Europe 50 000 Kč. Díky tomu se mohl uskutečnit CTRL RUN a pokračovat workshopy o digitální prevenci.",
+      },
+      en: {
+        title: "Thank you, Mirek! Thanks to you, CTRL RUN could take place | CTRL Europe",
+        description:
+          "Miroslav Jagoš of Profi VZT klimatizace donated 50,000 CZK to CTRL Europe. The gift made CTRL RUN possible and allowed digital-prevention workshops to continue.",
+      },
+    },
+    sections: [
+      {
+        type: "marquee",
+        phrases: {
+          cs: ["50 000 Kč.", "CTRL RUN.", "Workshopy pro školy."],
+          en: ["50,000 CZK.", "CTRL RUN.", "Workshops for schools."],
+        },
+      },
+      {
+        type: "p",
+        cs: "Některé podpory přijdou ve chvíli, kdy je nejvíc potřebujete. Takovou jsme dostali letos v září od pana Miroslava Jagoše, majitele firmy Profi VZT klimatizace. Daroval CTRL Europe finanční dar ve výši 50 000 Kč.",
+        en: "Some support arrives just when you need it most. That is the kind we received this September from Miroslav Jagoš, owner of Profi VZT klimatizace. He gave CTRL Europe a financial gift of 50,000 CZK.",
+      },
+      {
+        type: "p",
+        cs: "Pro studentský spolek to není jen částka na účtu. Je to důvěra v myšlenku, na které celé CTRL stojí: studenti učí studenty. Mladí lidé dnes tráví v telefonu hodiny denně, ale málokdo je učí, jak se v online světě nenechat zmanipulovat a jak nedovolit, aby jim telefon bral čas, spánek a pozornost. A když už o tom někdo mluví, bývají to dospělí, kteří sociální sítě používají úplně jinak. Proto to děláme po svém: učíme vrstevníky jejich jazykem, protože víme, jak to na sítích skutečně chodí.",
+        en: "For a student association this is more than a sum on an account. It is trust in the idea CTRL stands on: students teach students. Young people now spend hours a day on their phones, yet few people teach them how not to be manipulated online, and how not to let the phone take their time, sleep and attention. And when someone does talk about it, it is often adults who use social networks in a completely different way. That is why we do it our way: we teach peers in their own language, because we know how things actually work on the networks.",
+      },
+      {
+        type: "facts",
+        items: [
+          {
+            label: { cs: "Dar", en: "Gift" },
+            value: { cs: "50 000 Kč", en: "50,000 CZK" },
+          },
+          {
+            label: { cs: "Od", en: "From" },
+            value: { cs: "Miroslav Jagoš", en: "Miroslav Jagoš" },
+          },
+          {
+            label: { cs: "Firma", en: "Company" },
+            value: { cs: "Profi VZT klimatizace", en: "Profi VZT klimatizace" },
+          },
+          {
+            label: { cs: "Kdy", en: "When" },
+            value: { cs: "září 2026", en: "September 2026" },
+          },
+        ],
+      },
+      {
+        type: "h2",
+        id: "ctrl-run",
+        cs: "CTRL RUN: odlož telefon a běž",
+        en: "CTRL RUN: put the phone down and run",
+      },
+      {
+        type: "p",
+        cs: [
+          "Díky panu Jagošovi se mohl uskutečnit ",
+          { text: "CTRL RUN", href: "/news/ctrl-run-2026" },
+          ", charitativní běh s heslem „Odlož ten telefon a sportuj“. Ukázal, že digitální prevence nemusí být jen přednáška ve třídě. Může to být i společný zážitek venku, bez obrazovky, s lidmi kolem sebe. Výtěžek z běhu jde na prevenci digitální závislosti u dětí, takže dar pana Jagoše pomáhá dál.",
+        ],
+        en: [
+          "Thanks to Mr Jagoš, ",
+          { text: "CTRL RUN", href: "/news/ctrl-run-2026" },
+          " could take place: a charity run with the slogan “Put the phone down and do sport.” It showed that digital prevention does not have to be only a classroom talk. It can also be a shared experience outdoors, without a screen, with people around you. Proceeds from the run go to the prevention of digital addiction in children, so Mr Jagoš’s gift keeps helping.",
+        ],
+      },
+      {
+        type: "gallery",
+        items: CTRL_RUN_PHOTOS.slice(0, 6),
+      },
+      {
+        type: "h2",
+        id: "workshopy",
+        cs: "Workshopy, které učí přemýšlet",
+        en: "Workshops that teach people to think",
+      },
+      {
+        type: "p",
+        cs: [
+          "Dar nám zároveň umožnil pokračovat ve ",
+          { text: "workshopech", href: "/workshops" },
+          " pro základní a střední školy. Žáci se v nich stávají vyšetřovateli: odhalují deepfaky, falešné zprávy a online podvody na vlastní kůži a odnášejí si konkrétní dovednosti, ne poučky. Mluvíme s nimi i o tom, jak jsou aplikace navržené tak, aby je udržely co nejdéle, a co s tím mohou udělat. Naši lektoři procházejí školením od odborníků, mimo jiné od psychiatra, neurologa, AI inženýra a pedagoga.",
+        ],
+        en: [
+          "The gift also allowed us to continue ",
+          { text: "workshops", href: "/workshops" },
+          " for primary and secondary schools. In them, pupils become investigators: they uncover deepfakes, fake news and online scams first-hand, and leave with concrete skills rather than slogans. We also talk with them about how apps are designed to keep them for as long as possible, and what they can do about it. Our lecturers are trained by experts, among them a psychiatrist, a neurologist, an AI engineer and a teacher.",
+        ],
+      },
+      {
+        type: "h2",
+        id: "proc",
+        cs: "Proč na tom záleží",
+        en: "Why this matters",
+      },
+      {
+        type: "p",
+        cs: "Online bezpečí se často řeší až ve chvíli, kdy se něco stane: když někoho okradou, zesměšní nebo když telefon začne řídit den. Pan Jagoš se rozhodl podpořit prevenci, tedy to, aby mladí lidé uměli rozpoznat manipulaci dřív, než jim ublíží. Takovou podporu od firem, které nemají s digitálním světem nic společného, si vážíme dvojnásob. Ukazuje, že bezpečí dětí na internetu je věc nás všech.",
+        en: "Online safety is often dealt with only after something happens: when someone is robbed, mocked, or when the phone starts running the day. Mr Jagoš chose to support prevention: helping young people recognise manipulation before it harms them. We value this kind of support twice as much when it comes from companies that have nothing to do with the digital world. It shows that children’s safety online is everyone’s concern.",
+      },
+      {
+        type: "p",
+        cs: "Za to mu patří obrovské díky od celého týmu CTRL Europe.",
+        en: "For that, he has the huge thanks of the whole CTRL Europe team.",
+      },
+      {
+        type: "quote",
+        cs: "Mirku, děkujeme, že věříte studentům.",
+        en: "Mirek, thank you for believing in students.",
+        author: {
+          cs: "Tým CTRL Europe",
+          en: "The CTRL Europe team",
+        },
+      },
+    ],
+  },
+  {
     slug: "prednaska-jankrejci",
     date: "2027-02-05",
     aliases: ["kdo-ovlada-tvuj-telefon"],
