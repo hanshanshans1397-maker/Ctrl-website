@@ -13,5 +13,9 @@ export default function NewsArticlePage() {
     return <Navigate to="/news" replace />;
   }
 
+  if (article.slug !== slug) {
+    return <Navigate to={`/news/${article.slug}`} replace />;
+  }
+
   return <NewsArticle article={article} />;
 }

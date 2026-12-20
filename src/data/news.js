@@ -298,8 +298,9 @@ const ERASMUS_FAKTICKY_PHOTOS = [
 
 export const NEWS = [
   {
-    slug: "kdo-ovlada-tvuj-telefon",
+    slug: "prednaska-jankrejci",
     date: "2027-02-05",
+    aliases: ["kdo-ovlada-tvuj-telefon"],
     published: "2026-12-20",
     banner: {
       variant: "watermark",
@@ -3470,7 +3471,11 @@ export const NEWS = [
 ];
 
 export function getNewsBySlug(slug) {
-  return NEWS.find((item) => item.slug === slug) ?? null;
+  return (
+    NEWS.find(
+      (item) => item.slug === slug || item.aliases?.includes(slug),
+    ) ?? null
+  );
 }
 
 export function formatNewsDate(iso, isEn) {
