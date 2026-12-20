@@ -298,6 +298,305 @@ const ERASMUS_FAKTICKY_PHOTOS = [
 
 export const NEWS = [
   {
+    slug: "kdo-ovlada-tvuj-telefon",
+    date: "2027-02-05",
+    published: "2026-12-20",
+    banner: {
+      variant: "watermark",
+      mark: { cs: "05", en: "05" },
+      date: { cs: "5. února 2027", en: "5 February 2027" },
+      title: { cs: "Kdo ovládá tvůj telefon?", en: "Who controls your phone?" },
+      lead: {
+        cs: "Večer o digitální závislosti a manipulaci",
+        en: "An evening on digital addiction and manipulation",
+      },
+      points: {
+        cs: ["KUMST Brno", "Zdarma", "Registrace"],
+        en: ["KUMST Brno", "Free", "Registration"],
+      },
+    },
+    category: { cs: "Přednáška", en: "Talk" },
+    title: {
+      cs: "Kdo ovládá tvůj telefon? Večer o digitální závislosti a manipulaci online",
+      en: "Who controls your phone? An evening on digital addiction and manipulation online",
+    },
+    excerpt: {
+      cs: "V pátek 5. února 2027 zveme do KUMSTu v Brně všechny, kdo chtějí pochopit, jak sociální sítě bojují o naši pozornost a jak se na nich manipuluje. Večer povede Jan Krejčí. Vstup je zdarma, registrace je nutná.",
+      en: "On Friday 5 February 2027 we invite everyone who wants to understand how social networks fight for our attention, and how manipulation works on them, to KUMST in Brno. The evening will be led by Jan Krejčí. Entry is free, registration is required.",
+    },
+    meta: {
+      cs: {
+        title: "Kdo ovládá tvůj telefon? | CTRL Europe",
+        description:
+          "Večer o digitální závislosti a manipulaci online. 5. února 2027 v KUMSTu v Brně, přednáší Jan Krejčí. Vstup zdarma, registrace nutná.",
+      },
+      en: {
+        title: "Who controls your phone? | CTRL Europe",
+        description:
+          "An evening on digital addiction and manipulation online. 5 February 2027 at KUMST in Brno, with Jan Krejčí. Free entry, registration required.",
+      },
+    },
+    sections: [
+      {
+        type: "marquee",
+        phrases: {
+          cs: ["5. února 2027.", "KUMST Brno.", "Vstup zdarma."],
+          en: ["5 February 2027.", "KUMST Brno.", "Free entry."],
+        },
+      },
+      {
+        type: "p",
+        cs: "Kolikrát denně otevřete Instagram, TikTok nebo Facebook, aniž byste věděli proč? A kolikrát jste za poslední týden uvěřili něčemu, co jste viděli ve feedu? V pátek 5. února 2027 zveme do KUMSTu v Brně všechny, kdo chtějí pochopit, jak sociální sítě bojují o naši pozornost a jak se na nich manipuluje. Večer povede Jan Krejčí, spoluzakladatel a prezident CTRL Europe. Vstup je zdarma, dobrovolné vstupné uvítáme. Kapacita sálu je omezená, proto je nutná registrace online.",
+        en: "How many times a day do you open Instagram, TikTok or Facebook without knowing why? And how many times in the past week did you believe something you saw in the feed? On Friday 5 February 2027 we invite everyone who wants to understand how social networks fight for our attention, and how manipulation works on them, to KUMST in Brno. The evening will be led by Jan Krejčí, co-founder and President of CTRL Europe. Entry is free, and a voluntary contribution is welcome. Hall capacity is limited, so online registration is required.",
+      },
+      {
+        type: "facts",
+        items: [
+          {
+            label: { cs: "Kdy", en: "When" },
+            value: { cs: "5. 2. 2027", en: "5 Feb 2027" },
+          },
+          {
+            label: { cs: "Kde", en: "Where" },
+            value: { cs: "KUMST Brno", en: "KUMST Brno" },
+          },
+          {
+            label: { cs: "Vstup", en: "Entry" },
+            value: { cs: "zdarma", en: "free" },
+          },
+          {
+            label: { cs: "Registrace", en: "Registration" },
+            value: { cs: "nutná", en: "required" },
+          },
+        ],
+      },
+      {
+        type: "h2",
+        id: "o-cem",
+        cs: "O čem večer bude",
+        en: "What the evening is about",
+      },
+      {
+        type: "p",
+        cs: "Sociální sítě nejsou navržené tak, aby nám pomáhaly. Jsou navržené tak, aby nás udržely co nejdéle u obrazovky. Nekonečný feed, notifikace v pravou chvíli i algoritmus, který přesně ví, co nás zaujme, nejsou náhoda. A stejné mechanismy, které nás drží u telefonu, využívají i ti, kdo chtějí ovlivnit naše názory, peníze nebo hlas.",
+        en: "Social networks are not designed to help us. They are designed to keep us at the screen for as long as possible. The endless feed, notifications at just the right moment, and an algorithm that knows exactly what will catch us are not an accident. And the same mechanisms that keep us on the phone are used by people who want to influence our opinions, our money or our vote.",
+      },
+      {
+        type: "p",
+        cs: "Večer je rozdělený do dvou bloků:",
+        en: "The evening is split into two parts:",
+      },
+      {
+        type: "h3",
+        cs: "Závislost na sociálních sítích: proč nejde přestat scrollovat",
+        en: "Social-media addiction: why it is so hard to stop scrolling",
+      },
+      {
+        type: "p",
+        cs: "Co se děje v mozku, když projíždíme feed. Jak poznat, že už sociální sítě ovládají nás, a ne my je. A co se dá v běžném životě opravdu změnit.",
+        en: "What happens in the brain when we scroll the feed. How to tell that social networks already control us, rather than the other way round. And what can actually change in everyday life.",
+      },
+      {
+        type: "h3",
+        cs: "Jak sociální sítě fungují a jak se na nich manipuluje",
+        en: "How social networks work, and how manipulation happens on them",
+      },
+      {
+        type: "p",
+        cs: "Jak algoritmus vybírá, co uvidíme, proč se nejrychleji šíří to, co nás naštve, a jak toho využívají dezinformace, deepfaky a podvody. Ukážeme si reálné příklady a naučíme se, na co si dát pozor, než něco sdílíme nebo na něco klikneme.",
+        en: "How the algorithm chooses what we see, why the things that anger us spread fastest, and how disinformation, deepfakes and scams use that. We will look at real examples and learn what to watch for before we share something or click.",
+      },
+      {
+        type: "p",
+        cs: "Po obou přednáškách následuje dobrovolná debata a otázky z publika. Kdo nemůže zůstat, může po přednáškách v klidu odejít. Kdo zůstane, může se zeptat na cokoli, co jeho nebo jeho děti na sociálních sítích trápí.",
+        en: "After both talks there is an optional discussion and questions from the audience. Anyone who cannot stay can leave after the talks. Anyone who stays can ask about anything that troubles them, or their children, on social networks.",
+      },
+      {
+        type: "h2",
+        id: "program",
+        cs: "Program",
+        en: "Programme",
+      },
+      {
+        type: "timeline",
+        items: [
+          {
+            time: "17:00",
+            cs: "Přednáška 1: Závislost na sociálních sítích (75 min)",
+            en: "Talk 1: Social-media addiction (75 min)",
+          },
+          {
+            time: "18:15",
+            cs: "Pauza (15 min)",
+            en: "Break (15 min)",
+          },
+          {
+            time: "18:30",
+            cs: "Přednáška 2: Jak sociální sítě fungují a jak se na nich manipuluje (75 min)",
+            en: "Talk 2: How social networks work, and how manipulation happens on them (75 min)",
+          },
+          {
+            time: "19:45",
+            cs: "Dobrovolná debata a otázky z publika",
+            en: "Optional discussion and questions from the audience",
+          },
+          {
+            time: "20:30",
+            cs: "Konec",
+            en: "End",
+          },
+        ],
+      },
+      {
+        type: "h2",
+        id: "pro-koho",
+        cs: "Pro koho",
+        en: "Who it is for",
+      },
+      {
+        type: "p",
+        cs: "Pro každého, kdo používá telefon. Pro rodiče, kteří chtějí rozumět světu svých dětí. Pro učitele, kteří to řeší ve třídě. A pro všechny, kdo mají pocit, že jim telefon bere víc času, než by chtěli. Žádné předchozí znalosti nejsou potřeba.",
+        en: "For anyone who uses a phone. For parents who want to understand their children's world. For teachers who deal with this in the classroom. And for anyone who feels the phone takes more of their time than they would like. No previous knowledge is needed.",
+      },
+      {
+        type: "h2",
+        id: "prakticke",
+        cs: "Praktické informace",
+        en: "Practical information",
+      },
+      {
+        type: "facts",
+        items: [
+          {
+            label: { cs: "Kdy", en: "When" },
+            value: { cs: "17:00–20:30", en: "17:00–20:30" },
+          },
+          {
+            label: { cs: "Kde", en: "Where" },
+            value: { cs: "Údolní 19, Brno", en: "Údolní 19, Brno" },
+          },
+          {
+            label: { cs: "Vstup", en: "Entry" },
+            value: { cs: "zdarma", en: "free" },
+          },
+          {
+            label: { cs: "Registrace", en: "Registration" },
+            value: { cs: "nutná online", en: "required online" },
+          },
+        ],
+      },
+      {
+        type: "p",
+        cs: "Přednášky běží od 17:00 do 19:45, s pauzou mezi nimi. Poté následuje dobrovolná debata do 20:30. Kapacita sálu je omezená, proto je nutná registrace online. Odkaz na registraci doplníme.",
+        en: "The talks run from 17:00 to 19:45, with a break in between. An optional discussion follows until 20:30. Hall capacity is limited, so online registration is required. We will add the registration link.",
+      },
+      {
+        type: "h2",
+        id: "prednasejici",
+        cs: "O přednášejícím",
+        en: "About the speaker",
+      },
+      {
+        type: "p",
+        cs: "Jan Krejčí je studentský expert na digitální závislosti a online manipulaci a jeden z nejvýraznějších studentských hlasů v Česku k tématu sociálních sítí. Je spoluzakladatelem a prezidentem CTRL Europe, které spoluzaložil v sedmnácti letech. Sám zažil, jak rychle a nenápadně může vzniknout problém s telefonem, a zjistil, že o tom mladé lidi skoro nikdo neučí.",
+        en: "Jan Krejčí is a student expert on digital addiction and online manipulation, and one of the most visible student voices in Czechia on social networks. He is co-founder and President of CTRL Europe, which he co-founded at seventeen. He has seen first-hand how quickly and quietly a problem with a phone can start, and found that almost nobody teaches young people about it.",
+      },
+      {
+        type: "p",
+        cs: "Má za sebou kolem 40 přednášek a workshopů na středních a vysokých školách i na konferencích. Přednášel například na Dnech AI, kde vedl workshopy pro studenty Gymnázia Cheb a přednášku pro rodiče v Karlových Varech, nebo na přednáškovém dni Gymnázia Brno, Vídeňská. Zahajoval soutěž Den hejtmanem Jihomoravského kraje, kterou sám vyhrál, a vedl workshopy pro její kandidáty o tom, jak fungují politické kampaně na sociálních sítích. Na pozvání Středočeského inovačního centra představil CTRL Europe na konferenci INNOFORUM 2026 v pražském DOXu. Pravidelně ho zvou také jako hosta do studentských podcastů.",
+        en: "He has given around 40 talks and workshops at secondary schools, universities and conferences. He spoke at AI Days, where he led workshops for students of Gymnázium Cheb and a talk for parents in Karlovy Vary, and at a lecture day at Gymnázium Brno, Vídeňská. He opened the South Moravian Region's Den hejtmanem competition, which he once won himself, and led workshops for its candidates on how political campaigns work on social networks. At the invitation of the Central Bohemian Innovation Centre he presented CTRL Europe at the INNOFORUM 2026 conference at DOX in Prague. Student podcasts also invite him regularly as a guest.",
+      },
+      {
+        type: "p",
+        cs: "Jeho přednášky nejsou suchý výklad. Studenty dokáže vtáhnout do tématu a udržet jejich pozornost i čtyři hodiny, mimo jiné díky originálním aktivitám, které si publikum během přednášky samo vyzkouší. Jeden vysokoškolský profesor jeho vystoupení shrnul takto:",
+        en: "His talks are not a dry lecture. He can pull students into the subject and hold their attention for four hours, among other things through original activities the audience tries during the talk. One university professor summed up his appearance like this:",
+      },
+      {
+        type: "quote",
+        cs: "Umí srozumitelně a pochopitelně vysvětlit i hodně těžké téma. Dává do toho obrovskou energii a dokáže publikum vtáhnout tak, že se do tématu ponoří a začne ho bavit, i když ho předtím vůbec nezajímalo.",
+        en: "He can explain even a very difficult subject clearly and understandably. He puts enormous energy into it and can draw the audience in so that they sink into the topic and start to enjoy it, even if it did not interest them at all before.",
+        author: {
+          cs: "Vysokoškolský profesor",
+          en: "University professor",
+        },
+      },
+      {
+        type: "p",
+        cs: "Za svou práci byl nominován na Cenu Jana Opletala.",
+        en: "For his work he was nominated for the Jan Opletal Award.",
+      },
+      {
+        type: "h2",
+        id: "o-ctrl",
+        cs: "O CTRL Europe",
+        en: "About CTRL Europe",
+      },
+      {
+        type: "p",
+        cs: "CTRL Europe je mezinárodní studentský neziskový spolek, který učí mladé lidi rozpoznávat manipulaci, dezinformace a deepfaky a zvládat digitální závislost. Stavíme na principu „studenti učí studenty“. Zapojeno je přes sto aktivních členů a síť stovek spolupracujících studentů ze střední a východní Evropy. Na obsahu spolupracujeme s dětskými psychiatry, psychology a pedagogy.",
+        en: "CTRL Europe is an international student non-profit that teaches young people to recognise manipulation, disinformation and deepfakes, and to handle digital addiction. We work on the principle that students teach students. More than a hundred active members are involved, plus a network of hundreds of collaborating students from Central and Eastern Europe. We work on the content with child psychiatrists, psychologists and teachers.",
+      },
+      {
+        type: "p",
+        cs: "Vedeme workshopy po celé České republice a nyní je rozšiřujeme i mimo ČR. Pořádáme také soutěže, eventy a konference, například:",
+        en: "We run workshops across the Czech Republic and are now expanding them beyond the country. We also organise competitions, events and conferences, for example:",
+      },
+      {
+        type: "timeline",
+        items: [
+          {
+            time: "01",
+            cs: "CTRL Challenge: soutěž středoškolských týmů, které vyšetřují případy dezinformací a své závěry obhajují v argumentačních soubojích před odbornou porotou. Poslední ročník proběhl 8. prosince 2026 v KUMSTu.",
+            en: "CTRL Challenge: a competition for secondary-school teams that investigate disinformation cases and defend their findings in argument duels before an expert jury. The latest edition took place on 8 December 2026 at KUMST.",
+          },
+          {
+            time: "02",
+            cs: "CTRL Day: konference pro středoškoláky s přednáškami odborníků, debatou a simulovaným studentským parlamentem. Ročník 2027 se koná 19. ledna v aule Krajského úřadu Jihomoravského kraje a převzalo nad ním záštitu město Brno.",
+            en: "CTRL Day: a conference for secondary-school students with expert talks, a debate and a simulated student parliament. The 2027 edition takes place on 19 January in the assembly hall of the South Moravian Regional Authority, under the patronage of the City of Brno.",
+          },
+          {
+            time: "03",
+            cs: "CTRL RUN: charitativní běh pod heslem „Odlož ten telefon“. Výtěžek z říjnového běhu v roce 2026 putoval přes Podané ruce na prevenci digitální závislosti u dětí.",
+            en: "CTRL RUN: a charity run under the slogan “Put the phone down.” Proceeds from the October 2026 run went through Podané ruce to the prevention of digital addiction in children.",
+          },
+          {
+            time: "04",
+            cs: "CTRL Debate: série debatních soutěží pro středoškoláky, v roce 2027 v Bratislavě, Vídni, Budapešti, Praze a Krakově.",
+            en: "CTRL Debate: a series of debate competitions for secondary-school students, in 2027 in Bratislava, Vienna, Budapest, Prague and Kraków.",
+          },
+          {
+            time: "05",
+            cs: "CTRL Summit: velká mezinárodní akce, kterou chystáme na říjen 2027.",
+            en: "CTRL Summit: a large international event we are preparing for October 2027.",
+          },
+        ],
+      },
+      {
+        type: "p",
+        cs: "S Krajským inovačním centrem Karlovarského kraje jsme připravili Dny AI s workshopy pro studenty v Chebu a přednáškou pro rodiče v Karlových Varech. Jsme partnerem soutěže Den hejtmanem Jihomoravského kraje, kde vedeme workshopy pro kandidáty. Naši členové vyjíždějí také na mezinárodní výměny Erasmus+.",
+        en: "With the Regional Innovation Centre of the Karlovy Vary Region we prepared AI Days, with workshops for students in Cheb and a talk for parents in Karlovy Vary. We are a partner of the South Moravian Region's Den hejtmanem competition, where we lead workshops for candidates. Our members also travel on Erasmus+ international exchanges.",
+      },
+      {
+        type: "p",
+        cs: "Spolupracujeme mimo jiné s Jihomoravským krajem, JIC, Středočeským inovačním centrem, Krajským inovačním centrem Karlovarského kraje, Podanými rukami, Fak(e)ticky a NordVPN.",
+        en: "We work, among others, with the South Moravian Region, JIC, the Central Bohemian Innovation Centre, the Regional Innovation Centre of the Karlovy Vary Region, Podané ruce, Fak(e)ticky and NordVPN.",
+      },
+      {
+        type: "p",
+        cs: [
+          "Dotazy pište na ",
+          { text: CONTACT_EMAIL, href: `mailto:${CONTACT_EMAIL}` },
+          ".",
+        ],
+        en: [
+          "Questions: write to ",
+          { text: CONTACT_EMAIL, href: `mailto:${CONTACT_EMAIL}` },
+          ".",
+        ],
+      },
+    ],
+  },
+  {
     slug: "internship-programme-2026",
     date: "2026-12-17",
     published: "2026-12-17",
