@@ -10,6 +10,7 @@ const STRAVA_ROUTE = `https://www.strava.com/routes/${STRAVA_ROUTE_ID}`;
 const MAPY_ROUTE = "https://mapy.com/s/jojavusaro";
 const MAPY_EMBED = "https://mapy.com/s/nedasuvaza";
 const PODANE_RUCE = "https://podaneruce.cz";
+const KLIMATIZACI = "https://www.klimatizaci.cz";
 
 const CTRL_RUN_PHOTOS = [
   {
@@ -346,8 +347,16 @@ export const NEWS = [
       },
       {
         type: "p",
-        cs: "Některé podpory přijdou ve chvíli, kdy je nejvíc potřebujete. Takovou jsme dostali letos v září od pana Miroslava Jagoše, majitele firmy Profi VZT klimatizace. Daroval CTRL Europe finanční dar ve výši 50 000 Kč.",
-        en: "Some support arrives just when you need it most. That is the kind we received this September from Miroslav Jagoš, owner of Profi VZT klimatizace. He gave CTRL Europe a financial gift of 50,000 CZK.",
+        cs: [
+          "Některé podpory přijdou ve chvíli, kdy je nejvíc potřebujete. Takovou jsme dostali letos v září od pana Miroslava Jagoše, majitele firmy ",
+          { text: "Profi VZT klimatizace", href: KLIMATIZACI },
+          ". Daroval CTRL Europe finanční dar ve výši 50 000 Kč.",
+        ],
+        en: [
+          "Some support arrives just when you need it most. That is the kind we received this September from Miroslav Jagoš, owner of ",
+          { text: "Profi VZT klimatizace", href: KLIMATIZACI },
+          ". He gave CTRL Europe a financial gift of 50,000 CZK.",
+        ],
       },
       {
         type: "p",
