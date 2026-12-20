@@ -14,6 +14,7 @@ import {
 } from '../ui/RunRegisterCta';
 import { ChallengeRegisterForm } from '../ui/ChallengeRegisterForm';
 import { CtrlDayRegisterForm } from '../ui/CtrlDayRegisterForm';
+import { LectureRegisterForm } from '../ui/LectureRegisterForm';
 import { InternshipApplyForm } from '../ui/InternshipApplyForm';
 import { InternshipGraphic } from './InternshipGraphic';
 import { InternshipRoles } from './InternshipRoles';
@@ -152,6 +153,10 @@ function ArticleBlock({ block }) {
     return <CtrlDayRegisterForm />;
   }
 
+  if (block.type === 'lecture-register') {
+    return <LectureRegisterForm />;
+  }
+
   if (block.type === 'roles') {
     return <InternshipRoles />;
   }
@@ -222,6 +227,7 @@ export function NewsArticle({ article }) {
   const hasRunRegister = article.sections.some((block) => block.type === 'register');
   const hasChallengeRegister = article.sections.some((block) => block.type === 'challenge-register');
   const hasCtrlDayRegister = article.sections.some((block) => block.type === 'ctrl-day-register');
+  const hasLectureRegister = article.sections.some((block) => block.type === 'lecture-register');
   const hasInternshipApply = article.sections.some((block) => block.type === 'internship-apply');
 
   return (
@@ -273,6 +279,18 @@ export function NewsArticle({ article }) {
                 <p className="article-register-lead__meta">
                   <span className="cs">19. ledna 2027 · Brno · do 5. ledna</span>
                   <span className="en">19 January 2027 · Brno · until 5 January</span>
+                </p>
+                <button type="button" className="run-register-btn" onClick={scrollToRegister}>
+                  <span className="cs">Registrovat se</span>
+                  <span className="en">Register</span>
+                </button>
+              </div>
+            ) : null}
+            {hasLectureRegister ? (
+              <div className="article-register-lead">
+                <p className="article-register-lead__meta">
+                  <span className="cs">5. února 2027 · KUMST Brno · zdarma</span>
+                  <span className="en">5 February 2027 · KUMST Brno · free</span>
                 </p>
                 <button type="button" className="run-register-btn" onClick={scrollToRegister}>
                   <span className="cs">Registrovat se</span>

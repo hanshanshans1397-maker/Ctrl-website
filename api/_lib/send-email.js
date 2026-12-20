@@ -583,6 +583,68 @@ export function buildCtrlDayRegisterConfirmationEmail(registration, lang) {
   };
 }
 
+export function buildLectureRegisterOrgEmail(registration) {
+  const name = `${registration.firstName} ${registration.lastName}`.trim();
+  return buildWorkshopInquiryEmail({
+    subject: `Přednáška 5. 2.: nová registrace: ${name}`,
+    replyTo: registration.email,
+    fields: [
+      ['Jméno', registration.firstName],
+      ['Příjmení', registration.lastName],
+      ['E-mail', registration.email],
+      ['Počet osob', String(registration.guestCount)],
+    ],
+  });
+}
+
+export function buildLectureRegisterConfirmationEmail(registration, lang) {
+  const isEn = lang === 'en';
+  const siteUrl = getSiteUrl();
+  const articleUrl = `${siteUrl}/news/prednaska-jankrejci`;
+  const firstName = registration.firstName;
+
+  const rows = [
+    confirmationRow(isEn ? 'When' : 'Kdy', isEn ? '5 February 2027, 17:00–20:30' : '5. února 2027, 17:00–20:30'),
+    confirmationRow(
+      isEn ? 'Where' : 'Kde',
+      isEn ? 'KUMST, Údolní 19, Brno' : 'KUMST, Údolní 19, Brno',
+    ),
+    confirmationRow(isEn ? 'Name' : 'Jméno', `${registration.firstName} ${registration.lastName}`),
+    confirmationRow(
+      isEn ? 'Number of people' : 'Počet osob',
+      String(registration.guestCount),
+    ),
+  ].join('');
+
+  return {
+    subject: isEn
+      ? 'Registration received · Who controls your phone?'
+      : 'Registrace dorazila · Kdo ovládá tvůj telefon?',
+    html: wrapConfirmationEmail({
+      isEn,
+      eyebrow: isEn ? 'Talk · KUMST Brno' : 'Přednáška · KUMST Brno',
+      headline: isEn ? 'You’re registered.' : 'Jste přihlášeni.',
+      greeting: isEn
+        ? `Hi${firstName ? ` ${firstName}` : ''},`
+        : `Dobrý den${firstName ? `, ${firstName}` : ''},`,
+      intro: isEn
+        ? 'Thank you for registering for the evening “Who controls your phone?” Entry is free. Hall capacity is limited, so places go in the order registrations arrive. We will write if anything else is needed.'
+        : 'Děkujeme za registraci na večer „Kdo ovládá tvůj telefon?“. Vstup je zdarma. Kapacita sálu je omezená, místa bereme podle pořadí registrací. Ozveme se, kdybychom ještě něco potřebovali.',
+      summaryTitle: isEn ? 'Your registration' : 'Vaše registrace',
+      rows,
+      outro: isEn
+        ? 'Questions? Write to info@ctrleurope.com. See you on 5 February at KUMST.'
+        : 'Máte otázky? Napište na info@ctrleurope.com. Uvidíme se 5. února v KUMSTu.',
+      ctaHref: articleUrl,
+      ctaLabel: isEn ? 'Open the announcement' : 'Otevřít aktualitu',
+      secondaryCtaHref: siteUrl,
+      secondaryCtaLabel: 'ctrleurope.com',
+    }),
+    to: registration.email,
+    replyTo: 'info@ctrleurope.com',
+  };
+}
+
 const LEVEL_LABELS = {
   secondary: { cs: "Střední škola", en: "Secondary school" },
   university: { cs: "Vysoká škola", en: "University" },

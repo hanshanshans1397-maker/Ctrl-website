@@ -13,6 +13,7 @@ import {
 import { handleRunRegisterSubmission } from './api/_lib/handle-run-register.js';
 import { handleChallengeRegisterSubmission } from './api/_lib/handle-challenge-register.js';
 import { handleCtrlDayRegisterSubmission } from './api/_lib/handle-ctrl-day-register.js';
+import { handleLectureRegisterSubmission } from './api/_lib/handle-lecture-register.js';
 import { handleInternshipApply } from './api/_lib/handle-internship-apply.js';
 
 function readJsonBody(req) {
@@ -132,6 +133,11 @@ export default defineConfig(({ mode }) => {
         {
           path: '/api/ctrl-day-register',
           handler: handleCtrlDayRegisterSubmission,
+          errorMessage: 'Failed to save registration',
+        },
+        {
+          path: '/api/lecture-register',
+          handler: handleLectureRegisterSubmission,
           errorMessage: 'Failed to save registration',
         },
         {

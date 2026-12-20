@@ -635,9 +635,21 @@ export const NEWS = [
       },
       {
         type: "p",
-        cs: "Přednášky běží od 17:00 do 19:45, s pauzou mezi nimi. Poté následuje dobrovolná debata do 20:30. Kapacita sálu je omezená, proto je nutná registrace online. Odkaz na registraci doplníme.",
-        en: "The talks run from 17:00 to 19:45, with a break in between. An optional discussion follows until 20:30. Hall capacity is limited, so online registration is required. We will add the registration link.",
+        cs: "Přednášky běží od 17:00 do 19:45, s pauzou mezi nimi. Poté následuje dobrovolná debata do 20:30. Kapacita sálu je omezená, proto je nutná registrace online.",
+        en: "The talks run from 17:00 to 19:45, with a break in between. An optional discussion follows until 20:30. Hall capacity is limited, so online registration is required.",
       },
+      {
+        type: "h2",
+        id: "registrace-nadpis",
+        cs: "Registrace",
+        en: "Registration",
+      },
+      {
+        type: "p",
+        cs: "Vstup je zdarma. Zaregistrujte se formulářem níže — stačí jméno, příjmení, počet osob a e-mail. Potvrzení přijde e-mailem.",
+        en: "Entry is free. Register with the form below — first name, last name, number of people and email are enough. A confirmation arrives by email.",
+      },
+      { type: "lecture-register" },
       {
         type: "h2",
         id: "prednasejici",
