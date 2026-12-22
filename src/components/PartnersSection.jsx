@@ -1,4 +1,4 @@
-import { PARTNER_ORGS, PAST_PARTNERS, SPONSORS } from '../data/partners';
+import { PARTNER_ORGS, PAST_PARTNERS, PATRONAGES, SPONSORS } from '../data/partners';
 
 function PartnerCard({ item }) {
   const nameEn = item.nameEn || item.name;
@@ -50,6 +50,12 @@ function PartnerCard({ item }) {
 }
 
 const GROUPS = [
+  {
+    id: 'patronages',
+    labelCs: 'Záštity',
+    labelEn: 'Patronage',
+    items: PATRONAGES,
+  },
   {
     id: 'sponsors',
     labelCs: 'Sponzoři',
