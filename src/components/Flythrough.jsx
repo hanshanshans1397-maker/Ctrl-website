@@ -1,3 +1,5 @@
+import { Imprint, Junction, Pulse, Routes } from "./ui/FlythroughMotifs";
+
 const COUNTRIES = [
   { cs: "Česká republika", en: "Czech Republic" },
   { cs: "Slovensko", en: "Slovakia" },
@@ -214,6 +216,10 @@ const VARIANTS = {
   scan: Scan,
   verify: Verify,
   gather: Gather,
+  pulse: Pulse,
+  junction: Junction,
+  routes: Routes,
+  imprint: Imprint,
 };
 
 /**
@@ -221,11 +227,11 @@ const VARIANTS = {
  * Each variant carries a piece of the CTRL story; none leaves a trace.
  * Motion lives in utils/flythroughMotion.js, keyed by `data-fly`.
  */
-export function Flythrough({ variant = "rail" }) {
+export function Flythrough({ variant = "rail", compact = false }) {
   const Content = VARIANTS[variant] ?? Rail;
   return (
     <section
-      className={`flythrough flythrough--${variant}`}
+      className={`flythrough flythrough--${variant}${compact ? " flythrough--compact" : ""}`}
       data-fly={variant}
       aria-hidden="true"
     >

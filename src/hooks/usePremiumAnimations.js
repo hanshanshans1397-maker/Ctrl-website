@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useLayoutEffect } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import {
@@ -10,6 +10,7 @@ import {
   applyMotionBodyClass,
 } from '../utils/motion';
 import { addScrambleTween } from '../utils/scramble';
+import { addTitleEntrance } from '../utils/titleEntrance';
 import { flythroughPass } from '../utils/flythroughMotion';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -119,9 +120,9 @@ function sectionBlockReveal() {
     if (contentRoot) processedRoots.add(contentRoot);
 
     const items = collectBlockItems(head).filter((el) => !el.hasAttribute('data-enter'));
-    const label = head.querySelector('.section-label, .page-label, .sec-label');
-    const title = head.querySelector('.section-title, .sec-title, .page-title, h2');
-    const titleEm = title?.querySelector('em');
+    const labels = head.querySelectorAll('.section-label, .page-label, .sec-label');
+    const titles = head.querySelectorAll('.section-title, .sec-title, .page-title, h2');
+    const hero = head.closest('.page-hero, #hero');
     // blockquotes with data-scrub-words are revealed word-by-word while scrolling
     const prose = head.querySelector('blockquote:not([data-scrub-words]), .section-lede');
     const grid = findGridContainer(head);
@@ -143,9 +144,8 @@ function sectionBlockReveal() {
         )
       : [];
 
-    if (!label && !title && !prose && !items.length && !trailing.length) return;
+    if (!labels.length && !titles.length && !prose && !items.length && !trailing.length) return;
 
-    const trigger = head.closest('section') || head.closest('[class*="sec-"]') || contentRoot || head.parentElement;
     prepareGsap(head);
     items.forEach(prepareGsap);
     if (contentRoot) prepareGsap(contentRoot);
@@ -155,25 +155,12 @@ function sectionBlockReveal() {
 
     const tl = gsap.timeline({
       scrollTrigger: {
-        trigger,
-        start: 'top 72%',
+        trigger: hero || head,
+        start: 'top 85%',
         once: true,
       },
     });
 
-    if (label) {
-      if (scrubOwnsTransform) gsap.set(label, { opacity: 0 });
-      else gsap.set(label, { opacity: 0, x: -18 });
-    }
-    if (title) {
-      if (scrubOwnsTransform) {
-        gsap.set(title, { opacity: 0 });
-        if (titleEm) gsap.set(titleEm, { opacity: 0 });
-      } else {
-        gsap.set(title, { opacity: 0, y: 64, skewY: 3.5, transformOrigin: 'left top' });
-        if (titleEm) gsap.set(titleEm, { opacity: 0, y: 12 });
-      }
-    }
     if (prose) {
       if (scrubOwnsTransform) gsap.set(prose, { opacity: 0 });
       else gsap.set(prose, { opacity: 0, y: 28 });
@@ -214,46 +201,25 @@ function sectionBlockReveal() {
       if (icon) prepareSvgIcon(icon);
     });
 
-    let t = 0;
+    let t = hero ? 0.1 : 0;
 
     tl.add(() => {
       head.classList.add('in');
       contentRoot?.classList.add('in');
     }, 0);
 
-    if (label) {
-      tl.to(
-        label,
-        scrubOwnsTransform
-          ? { opacity: 1, duration: 0.55, ease: EASE_PREMIUM }
-          : { opacity: 1, x: 0, duration: 0.55, ease: EASE_PREMIUM },
-        t,
-      );
-      // Decode effect: label text resolves from random glyphs.
-      const langSpans = label.querySelectorAll(':scope > span');
-      const scrambleTargets = langSpans.length ? langSpans : [label];
-      scrambleTargets.forEach((el) => addScrambleTween(tl, el, t, { duration: 0.75 }));
-      tl.add(() => label.classList.add('is-visible'), t);
+    if (labels.length) {
+      tl.from(labels, { opacity: 0, x: -14, duration: 0.5, ease: EASE_PREMIUM }, t);
+      labels.forEach((label) => {
+        const langSpans = label.querySelectorAll(':scope > span');
+        const targets = langSpans.length ? langSpans : [label];
+        targets.forEach((el) => addScrambleTween(tl, el, t, { duration: 0.55 }));
+      });
       t += 0.1;
     }
 
-    if (title) {
-      tl.to(
-        title,
-        scrubOwnsTransform
-          ? { opacity: 1, duration: 0.7, ease: EASE_PREMIUM }
-          : { opacity: 1, y: 0, skewY: 0, duration: 0.95, ease: EASE_PREMIUM },
-        t,
-      );
-      if (titleEm) {
-        tl.to(
-          titleEm,
-          scrubOwnsTransform
-            ? { opacity: 1, duration: 0.55, ease: EASE_PREMIUM }
-            : { opacity: 1, y: 0, duration: 0.7, ease: EASE_PREMIUM },
-          t + 0.22,
-        );
-      }
+    if (titles.length) {
+      titles.forEach((title) => addTitleEntrance(tl, title, t, { hero: Boolean(hero) }));
       t += 0.14;
     }
 
@@ -272,8 +238,8 @@ function sectionBlockReveal() {
       tl.to(
         heroSubs,
         scrubOwnsTransform
-          ? { opacity: 1, duration: 0.8, stagger: 0.05, ease: EASE_PREMIUM }
-          : { opacity: 1, y: 0, duration: 0.8, stagger: 0.05, ease: EASE_PREMIUM },
+          ? { opacity: 1, duration: 0.8, ease: EASE_PREMIUM }
+          : { opacity: 1, y: 0, duration: 0.8, ease: EASE_PREMIUM },
         t + 0.06,
       );
       t += 0.1;
@@ -646,12 +612,12 @@ function scrollChoreography() {
 
   // —— Copy on every section (this is the frequency: something moves at each heading) ——
   gsap.utils.toArray('.section-label, .page-label, .sec-label').forEach((el) => {
-    if (el.closest('.page-hero, #hero')) return;
+    if (el.closest('.page-hero, #hero, .section-head')) return;
     scrubFromTo(el, { x: -52 }, { x: 0 }, el, arrive);
   });
 
   gsap.utils.toArray('.section-title, .sec-title').forEach((title) => {
-    if (title.closest('.page-hero, #hero, #join, .newsletter-intro')) return;
+    if (title.closest('.page-hero, #hero, #join, .newsletter-intro, .section-head')) return;
     // Wrapping headings cannot take a Y scrub: Chrome stacks the line boxes
     // on top of each other and the second line falls through the text below.
     if (title.classList.contains('section-title--plain')) return;
@@ -893,15 +859,14 @@ function scrollChoreography() {
 }
 
 export function usePremiumAnimations(pathname) {
-  useEffect(() => {
-    applyMotionBodyClass();
-
-    if (prefersReducedMotion()) {
-      revealGsapElements();
-      return undefined;
-    }
-
-    const ctx = gsap.context(() => {
+  useLayoutEffect(() => {
+    const motion = gsap.matchMedia();
+    motion.add({ all: 'all', reduced: '(prefers-reduced-motion: reduce)' }, () => {
+      applyMotionBodyClass();
+      if (prefersReducedMotion()) {
+        revealGsapElements();
+        return;
+      }
       if (shouldUseLiteMotion()) {
         revealGsapElements();
       } else {
@@ -924,10 +889,10 @@ export function usePremiumAnimations(pathname) {
         scrollChoreography();
         if (!shouldUseLiteMotion()) flythroughPass();
       }
+      const frame = requestAnimationFrame(() => ScrollTrigger.refresh());
+      return () => cancelAnimationFrame(frame);
     });
 
-    requestAnimationFrame(() => ScrollTrigger.refresh());
-
-    return () => ctx.revert();
+    return () => motion.revert();
   }, [pathname]);
 }

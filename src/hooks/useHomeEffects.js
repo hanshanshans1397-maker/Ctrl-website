@@ -3,6 +3,7 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { EASE_PREMIUM, prefersReducedMotion, shouldUseLiteMotion, shouldUseScrollMotion } from '../utils/motion';
 import { addScrambleTween } from '../utils/scramble';
+import { addTitleEntrance } from '../utils/titleEntrance';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -18,7 +19,7 @@ function splitQuoteWords(quote) {
 function showHeroImmediately() {
   document
     .querySelectorAll(
-      '.hero-title .word span, .hero-meta, .hero-sub, .hero-ctas, #hero .hero-mobile-head, #hero .hero-mobile-body',
+      '.hero-title .word > span, .hero-meta, .hero-sub, .hero-ctas',
     )
     .forEach((el) => {
       // Tailwind v4 uses the `translate` property (not only `transform`).
@@ -27,66 +28,39 @@ function showHeroImmediately() {
       el.style.translate = 'none';
       el.style.transform = 'none';
       el.style.opacity = '1';
-      gsap.set(el, { x: 0, y: 0, yPercent: 0, opacity: 1 });
     });
 }
 
 export function useHomeEffects() {
   useLayoutEffect(() => {
-    // On lite devices, force the hero visible before paint — never pre-hide
-    // wrappers (a failed/delayed entrance tween used to leave a blank hero).
+    showHeroImmediately();
     if (shouldUseLiteMotion()) {
-      showHeroImmediately();
-    }
-  }, []);
-
-  useEffect(() => {
-    if (prefersReducedMotion() || shouldUseLiteMotion()) {
-      showHeroImmediately();
       return undefined;
     }
 
-    const tl = gsap.timeline({
-      defaults: { ease: EASE_PREMIUM },
-      // Never leave the title clipped at translateY(110%) if the tween is
-      // interrupted (Safari / React Strict Mode / tab backgrounding).
-      onInterrupt: showHeroImmediately,
+    const motion = gsap.matchMedia();
+    motion.add('(prefers-reduced-motion: no-preference)', () => {
+      const tl = gsap.timeline({ defaults: { ease: EASE_PREMIUM } });
+      const word = document.querySelector('.hero-title .word:not(.word--logo) > span');
+      const meta = document.querySelector('.hero-meta span');
+      tl.from('.hero-meta', { opacity: 0, x: -12, duration: 0.48 }, 0.08);
+      if (meta) addScrambleTween(tl, meta, 0.12, { duration: 0.75 });
+      tl.from('.hero-title .word--logo > span', {
+        y: '0.24em', scale: 0.86, rotation: -4, opacity: 0,
+        transformOrigin: 'left bottom', duration: 0.82, ease: 'back.out(1.6)',
+      }, 0.15);
+      if (word) addTitleEntrance(tl, word, 0.26, { hero: true });
+      tl.from('.hero-sub', { y: 18, opacity: 0, duration: 0.65 }, 0.4);
+      tl.from('.hero-ctas > a', {
+        opacity: 0, y: 14, duration: 0.55,
+        stagger: (i) => Math.floor(i / 2) * 0.09,
+        clearProps: 'transform',
+      }, 0.5);
+
+      const failSafe = window.setTimeout(() => tl.progress(1), 2200);
+      return () => window.clearTimeout(failSafe);
     });
-    const logoWord = document.querySelector('.hero-title .word--logo span');
-    const textWords = document.querySelectorAll('.hero-title .word:not(.word--logo) span');
-
-    // Rise in em (title font-size), not yPercent of the PNG — percent
-    // offsets jump when the image finishes loading and the box grows.
-    if (logoWord) {
-      tl.fromTo(
-        logoWord,
-        { y: '0.28em', opacity: 0 },
-        { y: 0, opacity: 1, duration: 1.05 },
-        0.15,
-      );
-    }
-    if (textWords.length) {
-      tl.fromTo(
-        textWords,
-        { y: '110%', opacity: 0 },
-        { y: 0, opacity: 1, duration: 1.05, stagger: 0.11 },
-        0.26,
-      );
-    }
-    tl.to('.hero-meta', { opacity: 1, duration: 0.6 }, 0.2);
-    // "BRNO · 2026" decodes from random glyphs — on-brand terminal feel.
-    const metaSpan = document.querySelector('.hero-meta span');
-    if (metaSpan) addScrambleTween(tl, metaSpan, 0.3, { duration: 1 });
-    tl.fromTo('.hero-sub, .hero-ctas', { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, stagger: 0.1 }, 0.28);
-
-    // Hard fallback: never leave the logo/title stuck mid-clip on flaky GPUs.
-    const failSafe = window.setTimeout(showHeroImmediately, 2200);
-
-    return () => {
-      window.clearTimeout(failSafe);
-      tl.kill();
-      showHeroImmediately();
-    };
+    return () => motion.revert();
   }, []);
 
   // Scroll-driven motion (desktop / capable devices only): hero depth,

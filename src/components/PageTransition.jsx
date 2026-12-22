@@ -11,8 +11,8 @@ import { shouldUseLiteMotion } from '../utils/motion';
 export function PageTransition({ children }) {
   const el = useRef(null);
   const curtainRef = useRef(null);
-  const hasMounted = useRef(false);
   const { pathname } = useLocation();
+  const previousPath = useRef(pathname);
 
   useLayoutEffect(() => {
     const node = el.current;
@@ -21,8 +21,9 @@ export function PageTransition({ children }) {
 
     gsap.set(node, { opacity: 1, y: 0, filter: 'none', clearProps: 'scale,transform' });
 
-    if (shouldUseLiteMotion() || !hasMounted.current) {
-      hasMounted.current = true;
+    const changed = previousPath.current !== pathname;
+    previousPath.current = pathname;
+    if (shouldUseLiteMotion() || !changed) {
       if (curtain) gsap.set(curtain, { yPercent: -101, visibility: 'hidden' });
       return undefined;
     }
@@ -31,7 +32,7 @@ export function PageTransition({ children }) {
 
     if (curtain) {
       gsap.set(curtain, { yPercent: 0, visibility: 'visible' });
-      tl.to(curtain, { yPercent: -101, duration: 0.7, ease: 'power3.inOut' }, 0.06);
+      tl.to(curtain, { yPercent: -101, duration: 0.46, ease: 'power3.inOut' }, 0);
       tl.set(curtain, { visibility: 'hidden' });
     }
 
@@ -39,7 +40,7 @@ export function PageTransition({ children }) {
       node,
       { opacity: 0.85, y: 26 },
       { opacity: 1, y: 0, duration: 0.65, ease: 'power3.out' },
-      curtain ? 0.22 : 0,
+      curtain ? 0.12 : 0,
     );
 
     return () => {

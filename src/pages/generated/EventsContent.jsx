@@ -1,3 +1,4 @@
+import { Flythrough } from "../../components/Flythrough";
 import { EventInquiryForm } from "../../components/events/EventInquiryForm";
 import { EventsGrid } from "../../components/events/EventsGrid";
 
@@ -70,6 +71,7 @@ export function EventsPageContent() {
       </section>
 
       <EventsGrid />
+      <Flythrough variant="verify" compact />
       <EventInquiryForm />
     </>
   );

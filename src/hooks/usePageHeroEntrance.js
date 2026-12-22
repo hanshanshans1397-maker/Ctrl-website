@@ -1,12 +1,14 @@
-import { useEffect, useLayoutEffect } from 'react';
+import { useLayoutEffect } from 'react';
 import gsap from 'gsap';
-import { EASE_PREMIUM, prefersReducedMotion, shouldUseLiteMotion } from '../utils/motion';
+import { EASE_PREMIUM, shouldUseLiteMotion } from '../utils/motion';
+import { addTitleEntrance } from '../utils/titleEntrance';
 
 function showPageHeroImmediately() {
   ['heroMeta', 'heroTitle', 'heroBottom'].forEach((id) => {
     const el = document.getElementById(id);
     if (!el) return;
     el.style.opacity = '1';
+    el.style.translate = 'none';
     el.style.transform = 'none';
   });
 
@@ -27,56 +29,26 @@ function showPageHeroImmediately() {
 
 export function usePageHeroEntrance({ splitText = false } = {}) {
   useLayoutEffect(() => {
-    if (shouldUseLiteMotion() || prefersReducedMotion()) {
-      showPageHeroImmediately();
-    }
-  }, [splitText]);
-
-  useEffect(() => {
-    if (prefersReducedMotion() || shouldUseLiteMotion()) {
-      showPageHeroImmediately();
-      return undefined;
-    }
+    showPageHeroImmediately();
+    if (shouldUseLiteMotion()) return undefined;
 
     const meta = document.getElementById('heroMeta');
     const title = document.getElementById('heroTitle');
     const bottom = document.getElementById('heroBottom');
-    const splitEls = document.querySelectorAll('.split-text');
-
-    const tl = gsap.timeline({
-      defaults: { ease: EASE_PREMIUM },
-      onInterrupt: showPageHeroImmediately,
+    const motion = gsap.matchMedia();
+    motion.add('(prefers-reduced-motion: no-preference)', () => {
+      const tl = gsap.timeline({ defaults: { ease: EASE_PREMIUM } });
+      if (meta) tl.from(meta, { opacity: 0, x: -16, duration: 0.55 }, 0.1);
+      if (splitText) {
+        // Summit includes a year rendered as an image, not a text node.
+        tl.from('.split-text .word > span', {
+          yPercent: 100, rotation: 4, opacity: 0, duration: 0.8, stagger: 0.12,
+        }, 0.22);
+      } else if (title) {
+        addTitleEntrance(tl, title, 0.22, { hero: true });
+      }
+      if (bottom) tl.from(bottom, { opacity: 0, y: 20, duration: 0.7 }, 0.4);
     });
-
-    if (meta) {
-      tl.fromTo(meta, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.65 }, 0.1);
-    }
-
-    if (splitText && splitEls.length) {
-      splitEls.forEach((el) => el.classList.add('in'));
-      const words = document.querySelectorAll('.split-text .word span');
-      tl.fromTo(
-        words,
-        { y: '110%', opacity: 0 },
-        { y: 0, opacity: 1, duration: 1, stagger: 0.09 },
-        0.15,
-      );
-    } else if (title) {
-      tl.fromTo(title, { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: 0.85 }, 0.18);
-    }
-
-    if (bottom) {
-      tl.fromTo(
-        bottom,
-        { opacity: 0, y: 24 },
-        { opacity: 1, y: 0, duration: 0.75 },
-        splitText ? 0.35 : 0.32,
-      );
-    }
-
-    return () => {
-      tl.kill();
-      showPageHeroImmediately();
-    };
+    return () => motion.revert();
   }, [splitText]);
 }

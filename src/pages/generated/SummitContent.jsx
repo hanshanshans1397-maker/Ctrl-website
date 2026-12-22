@@ -293,6 +293,8 @@ export function SummitPageContent() {
         </div>
       </section>
 
+      <Flythrough variant="signal" compact />
+
       <section className="sec bg-bg2 px-[52px] py-[120px] max-lg:px-6 max-lg:py-20 max-md:px-6 max-md:py-[72px] max-sm:px-5 max-sm:py-16">
         <div className="inner mx-auto max-w-[1300px] max-sm:max-w-full">
           <div className="section-head rev">

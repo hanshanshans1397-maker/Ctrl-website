@@ -1,0 +1,55 @@
+.hero-signals svg {
+  left: round(nearest, var(--x), 80px);
+  top: round(nearest, var(--y), 80px);
+  translate: -159.5px -79.5px;
+}
+
+.hero-signals svg:nth-child(2) {
+  rotate: 180deg;
+}
+
+.signal-trace,
+.signal-node,
+.signal-ring {
+  animation: signal-travel 6s linear var(--delay) infinite;
+}
+
+.signal-trace {
+  stroke-dasharray: 72 400;
+}
+
+.signal-node {
+  animation-name: signal-blink;
+}
+
+.signal-ring {
+  animation-name: signal-echo;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@keyframes signal-travel {
+  0% { stroke-dashoffset: 72; opacity: 0; }
+  10% { opacity: 0.48; }
+  32% { opacity: 0.48; }
+  44%, 100% { stroke-dashoffset: -400; opacity: 0; }
+}
+
+@keyframes signal-blink {
+  0%, 13%, 40%, 100% { opacity: 0.22; }
+  17%, 22% { opacity: 1; }
+}
+
+@keyframes signal-echo {
+  0%, 15% { opacity: 0; scale: 0.25; }
+  18% { opacity: 0.65; }
+  34%, 100% { opacity: 0; scale: 1.45; }
+}
+
+@supports not (left: round(nearest, 50%, 80px)) {
+  .hero-signals { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce), (max-width: 768px) {
+  .hero-signals { display: none; }
+}

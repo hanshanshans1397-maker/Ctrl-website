@@ -149,7 +149,7 @@ body.EN .topics-tag.en {
 
 /* scroll reveal (JS adds .in) */
 .rev {
-  @apply opacity-0 translate-y-7 transition-[opacity,transform] duration-[900ms];
+  @apply opacity-0 translate-y-7 transition-[opacity,translate,transform] duration-[900ms];
   transition-timing-function: var(--ease-out-expo);
   will-change: transform, opacity;
 }
@@ -192,11 +192,8 @@ body.lite-motion .split-text .word span {
 }
 
 body.lite-motion .hero-meta,
-body.lite-motion .hero-sub,
-body.lite-motion .hero-ctas,
 body.lite-motion .hero-title .word span,
 body.lite-motion #heroMeta,
-body.lite-motion #heroTitle,
 body.lite-motion #heroBottom,
 body.lite-motion .split-text .word span,
 body.lite-motion #hero .hero-mobile-head,
@@ -205,6 +202,29 @@ body.lite-motion .narrative-line > span {
   opacity: 1 !important;
   transform: none !important;
   translate: none !important;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  body.lite-motion #hero :is(.hero-mobile-head > div, .hero-title, .page-title, #heroTitle, .split-text) {
+    animation: intro-rise 580ms var(--ease-out-expo) backwards;
+  }
+
+  body.lite-motion #hero :is(.hero-sub, .page-sub, #heroBottom > *) {
+    animation: intro-rise 520ms 90ms var(--ease-out-expo) backwards;
+  }
+
+  body.lite-motion #hero .hero-ctas {
+    animation: intro-rise 480ms 170ms var(--ease-out-expo) backwards;
+  }
+
+  body.lite-motion .section-head.rev.in :is(.section-title, .sec-title) {
+    animation: intro-rise 500ms 70ms var(--ease-out-expo) backwards;
+  }
+}
+
+@keyframes intro-rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
 }
 
 body.lite-motion #hero::after,
@@ -344,6 +364,21 @@ body.reduced-motion .page-curtain {
   height: 100%;
   display: grid;
   place-items: center;
+}
+
+/* Use part of the neighbouring light section's padding for the illustration. */
+@media (min-width: 769px) and (prefers-reduced-motion: no-preference) {
+  body:not(.lite-motion) .flythrough--compact {
+    height: clamp(150px, 13vw, 184px);
+  }
+
+  body:not(.lite-motion) section.bg-bg:has(+ .flythrough--compact) {
+    padding-bottom: 32px;
+  }
+
+  body:not(.lite-motion) .flythrough--compact + section.bg-bg {
+    padding-top: 32px;
+  }
 }
 
 .flythrough__rail {
@@ -723,8 +758,8 @@ body.reduced-motion #heroBottom {
   aspect-ratio: 833 / 340;
 }
 
-.hero-title .word span,
-.split-text .word span {
+.hero-title .word > span,
+.split-text .word > span {
   @apply inline-block opacity-0;
   /* Use transform (not Tailwind translate-*) so GSAP + fail-safes share
      one property and can't leave glyphs stuck under overflow:hidden. */
@@ -734,11 +769,6 @@ body.reduced-motion #heroBottom {
 /* Softer initial offset in em — independent of PNG intrinsic height. */
 .hero-title .word--logo span {
   transform: translate3d(0, 0.28em, 0);
-}
-
-.split-text.in .word span {
-  @apply translate-y-0 opacity-100 transition-[transform,opacity] duration-[900ms];
-  transition-timing-function: var(--ease-out-expo);
 }
 
 /* narrative scroll */
@@ -1742,7 +1772,13 @@ body.EN .apply-people__caption.en {
     rgba(74, 123, 255, 0.12) 0%,
     transparent 65%
   );
-  animation: heroGlow 6s ease-in-out infinite alternate;
+}
+
+@media (prefers-reduced-motion: no-preference) and (min-width: 769px) {
+  #hero::after,
+  .page-hero.bg-dark::after {
+    animation: heroGlow 6s ease-in-out infinite alternate;
+  }
 }
 
 @keyframes heroGlow {
@@ -1999,13 +2035,21 @@ body.lite-motion #cur {
   background: var(--color-accent);
 }
 
-.section-head.rev.in .section-label::before,
-.section-head.rev.in .page-label::before,
-.section-head.rev.in .sec-label::before,
-.section-head .section-label.is-visible::before,
-.section-head .page-label.is-visible::before,
-.section-head .sec-label.is-visible::before {
-  width: 12px;
+@media (prefers-reduced-motion: no-preference) {
+  .section-head.in :is(.section-label, .page-label, .sec-label)::before {
+    transform-origin: left;
+    animation: label-signal 560ms var(--ease-out-expo) backwards;
+  }
+
+  :is(.btn-p, .btn-primary, .btn-ghost, .btn-g):active:not(:disabled) {
+    scale: 0.96;
+  }
+}
+
+@keyframes label-signal {
+  0% { transform: scale(0, 1); }
+  35% { transform: scale(1.45, 3); }
+  100% { transform: scale(1); }
 }
 
 /* photo strip cells */
@@ -2748,15 +2792,9 @@ body.reduced-motion .workshop-facts:not(.in) .workshop-spec-note {
   overflow: visible;
 }
 
-.section-head .section-title,
-.section-head .sec-title {
-  will-change: transform, opacity;
-}
-
 .section-head .section-title em,
 .section-head .sec-title em {
   display: inline-block;
-  will-change: transform, opacity;
 }
 /* join CTA heading char split */
 .join-word {
@@ -5883,23 +5921,60 @@ body.reduced-motion .disinfo-chart__fill {
 }
 
 /* home — digital type quiz on the phone display */
+.dtq-grid {
+  background:
+    linear-gradient(rgb(74 123 255 / 8%) 1px, transparent 1px) 0 0 / 80px 80px,
+    linear-gradient(90deg, rgb(74 123 255 / 8%) 1px, transparent 1px) 0 0 / 80px 80px,
+    radial-gradient(ellipse 45% 68% at 75% 50%, #1d3775, transparent);
+  mask-image: linear-gradient(100deg, transparent 8%, black 90%);
+}
+
+.dtq-phone.fake-news-quiz {
+  margin-inline: auto;
+  padding: 0;
+  max-width: 350px;
+}
+
+.dtq-phone .fake-news-phone__screen {
+  background: linear-gradient(155deg, #e8eeff, transparent 42%), #f8f7f4;
+}
+
+.dtq-phone .fake-news-phone__status {
+  padding-inline: 22px;
+}
+
+.dtq-phone .fake-news-phone__thread {
+  padding: 10px 20px 8px;
+  scrollbar-width: thin;
+}
+
+@media (max-width: 1023px) {
+  .dtq-phone.fake-news-quiz { max-width: none; }
+  .dtq-phone .fake-news-phone__screen { border-radius: 22px; }
+  .dtq-phone .fake-news-phone__thread { flex: 1 0 auto; }
+}
+
 .dtq-step {
-  animation: dtqStepIn 0.5s var(--ease-out-expo) both;
+  animation: dtqStepIn 380ms var(--ease-out-expo) backwards;
 }
 
 .dtq-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   width: 100%;
-  padding: 12px 14px;
-  border: 1px solid rgba(11, 16, 32, 0.1);
+  min-height: 60px;
+  padding: 12px;
+  border: 1px solid rgb(11 16 32 / 13%);
   border-radius: 14px;
-  background: var(--color-card);
+  background: white;
   color: var(--color-dark);
-  font: inherit;
-  font-size: 13px;
+  font-size: 14px;
+  font-weight: 500;
   line-height: 1.4;
   text-align: left;
   cursor: pointer;
-  animation: dtqCardIn 0.5s var(--ease-out-expo) both;
+  animation: dtqCardIn 340ms var(--ease-out-expo) backwards;
   transition:
     transform 160ms var(--ease-out-expo),
     background-color 200ms ease,
@@ -5907,24 +5982,31 @@ body.reduced-motion .disinfo-chart__fill {
     color 200ms ease;
 }
 
-.dtq-card:active {
-  transform: scale(0.98);
-}
-
-.dtq-card.is-picked {
-  border-color: var(--color-accent);
-  background: var(--color-accent-dim);
-  color: var(--color-accent);
-}
-
-.dtq-progress {
-  transition: width 0.5s var(--ease-out-expo);
-}
-
-.dtq-range {
-  accent-color: var(--color-accent);
+.dtq-card > span {
+  flex: 0 0 28px;
+  display: grid;
+  place-items: center;
   height: 28px;
-  cursor: pointer;
+  border-radius: 50%;
+  color: var(--color-dark2);
+  background: #edf0f7;
+  font: 500 13px var(--font-mono);
+}
+
+.dtq-card:focus-visible {
+  outline: 2px solid var(--color-accent2);
+  outline-offset: 2px;
+}
+
+.dtq-card[aria-pressed="true"] {
+  background: var(--color-accent2);
+  border-color: var(--color-accent2);
+  color: white;
+}
+
+.dtq-card[aria-pressed="true"] > span {
+  background: white;
+  color: var(--color-accent2);
 }
 
 @keyframes dtqStepIn {
@@ -5950,19 +6032,21 @@ body.reduced-motion .disinfo-chart__fill {
 }
 
 @media (hover: hover) and (pointer: fine) {
-  .dtq-card:hover {
+  .dtq-card[aria-pressed="false"]:hover {
     border-color: var(--color-accent);
-    background: #faf9f6;
+    background: #f0f5ff;
   }
 }
 
-body.reduced-motion .dtq-step,
-body.reduced-motion .dtq-card {
-  animation: none;
+@media (prefers-reduced-motion: no-preference) {
+  .dtq-card:active { transform: scale(0.975); }
 }
 
-body.reduced-motion .dtq-progress {
-  transition: none;
+@media (prefers-reduced-motion: reduce) {
+  .dtq-step, .dtq-card {
+    animation: none;
+    transition: none;
+  }
 }
 
 @keyframes quizBubbleIn {

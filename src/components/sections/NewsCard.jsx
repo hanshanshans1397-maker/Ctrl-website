@@ -94,7 +94,11 @@ export function NewsCard({ article }) {
         <span className="mt-auto inline-flex items-center gap-2 font-mono text-[11px] font-medium tracking-[1.5px] text-dark uppercase">
           <span className="cs">Číst dál</span>
           <span className="en">Read more</span>
-          <span aria-hidden="true">&rarr;</span>
+          <span aria-hidden="true" className="overflow-hidden">
+            <span className="relative block motion-safe:before:absolute motion-safe:before:right-full motion-safe:before:content-['→'] motion-safe:transition-transform motion-safe:duration-300 motion-safe:ease-out-expo motion-safe:group-hover:translate-x-full motion-safe:group-focus-visible:translate-x-full">
+              &rarr;
+            </span>
+          </span>
         </span>
       </div>
     </Link>

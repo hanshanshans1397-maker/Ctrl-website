@@ -120,7 +120,7 @@ function network(section, tl, rtl) {
     tl.fromTo(
       edge,
       { strokeDashoffset: 1, opacity: 0 },
-      { strokeDashoffset: 0, opacity: 0.6, duration: 0.18, ease: 'none' },
+      { strokeDashoffset: 0, autoRound: false, opacity: 0.6, duration: 0.18, ease: 'none' },
       0.18 + i * 0.05,
     );
   });
@@ -235,7 +235,61 @@ function gather(section, tl) {
   tl.to([wrap], { opacity: 0, scale: 1.25, duration: EXIT_DUR, ease: 'none' }, EXIT_AT);
 }
 
-const VARIANTS = { rail, keys, signal, network, ticker, odometer, scan, verify, gather };
+// Pulse, junction and routes draw along different paths using the same clock.
+// Everything is reversible: a fast scroll back retraces the drawing exactly.
+function drawTraces(section, tl) {
+  const svg = section.querySelector('svg');
+  tl.fromTo(svg, { opacity: 0 }, { opacity: 1, duration: 0.12, ease: 'none' }, 0);
+  section.querySelectorAll('[data-trace]').forEach((trace) => {
+    const at = 0.09 + Number(trace.dataset.delay);
+    const duration = Number(trace.dataset.duration);
+    const ink = trace.querySelector('[data-ink]');
+    const tip = trace.querySelector('[data-tip]');
+    // pathLength is 1; GSAP's default pixel rounding would skip the whole path.
+    const travel = { autoRound: false, ease: 'none', duration };
+    tl.fromTo(ink, { strokeDashoffset: 1 }, { ...travel, strokeDashoffset: 0 }, at);
+    tl.fromTo(tip, { strokeDashoffset: 0 }, { ...travel, strokeDashoffset: -0.999 }, at);
+    tl.fromTo(tip, { opacity: 0 }, { opacity: 1, duration: 0.04 }, at - 0.04);
+    tl.to(tip, { opacity: 0, duration: 0.05 }, at + duration);
+  });
+  tl.to(svg, { opacity: 0, duration: EXIT_DUR, ease: 'none' }, EXIT_AT);
+}
+
+function junction(section, tl) {
+  drawTraces(section, tl);
+  const plus = section.querySelector('[data-plus]');
+  const ring = section.querySelector('[data-echo]');
+  tl.fromTo(plus,
+    { opacity: 0, rotation: -90, scale: 0.2, transformOrigin: 'center' },
+    { opacity: 1, rotation: 0, scale: 1, duration: 0.18, ease: 'back.out(1.5)' }, 0.34);
+  tl.fromTo(ring,
+    { opacity: 0, scale: 0.6, transformOrigin: 'center' },
+    { opacity: 0.7, scale: 1, duration: 0.1 }, 0.42);
+  tl.to(ring, { opacity: 0, scale: 2, duration: 0.32, ease: 'power1.out' }, 0.52);
+}
+
+function routes(section, tl) {
+  drawTraces(section, tl);
+  tl.fromTo(section.querySelectorAll('[data-stop]'),
+    { scale: 0.2, opacity: 0, transformOrigin: 'center' },
+    { scale: 1, opacity: 1, duration: 0.1, stagger: 0.15, ease: 'back.out(1.6)' }, 0.06);
+}
+
+function imprint(section, tl) {
+  const strips = section.querySelectorAll('[data-strip]');
+  const offset = (i) => (i % 2 === 0 ? -1 : 1) * (52 + noise(i + 1) * 70);
+  tl.fromTo(strips,
+    { y: offset, opacity: 0 },
+    { y: 0, opacity: 1, duration: 0.26, stagger: 0.016, ease: 'power2.out' }, 0.05);
+  tl.to(strips, {
+    y: (i) => -offset(i), opacity: 0, duration: 0.19, stagger: 0.01, ease: 'power2.in',
+  }, 0.7);
+}
+
+const VARIANTS = {
+  rail, keys, signal, network, ticker, odometer, scan, verify, gather,
+  pulse: drawTraces, junction, routes, imprint,
+};
 
 export function flythroughPass() {
   gsap.utils.toArray('.flythrough').forEach((section, i) => {

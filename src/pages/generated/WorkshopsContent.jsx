@@ -1,3 +1,4 @@
+import { Flythrough } from "../../components/Flythrough";
 import { AudienceSection } from "../../components/workshops/AudienceSection";
 import { FormatsSection } from "../../components/workshops/FormatsSection";
 import { PartnerSchoolsSection } from "../../components/workshops/PartnerSchoolsSection";
@@ -94,6 +95,7 @@ export function WorkshopsPageContent() {
       </section>
 
       <AudienceSection />
+      <Flythrough variant="scan" compact />
       <TopicsSection />
       <FormatsSection />
       <PricingSection />

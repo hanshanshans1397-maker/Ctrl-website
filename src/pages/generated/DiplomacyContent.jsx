@@ -1,3 +1,4 @@
+import { Flythrough } from "../../components/Flythrough";
 import { ClosingQuote } from "../../components/diplomacy/ClosingQuote";
 import { DiplomacyHero } from "../../components/diplomacy/DiplomacyHero";
 import { ImpartialitySection } from "../../components/diplomacy/ImpartialitySection";
@@ -12,6 +13,7 @@ export function DiplomacyPageContent() {
       <DiplomacyHero />
       <PillarsSection />
       <ProcessSection />
+      <Flythrough variant="routes" compact />
       <TimelineSection />
       <ImpartialitySection />
       <InstitutionsSection />

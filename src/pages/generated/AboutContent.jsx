@@ -923,6 +923,8 @@ export function AboutPageContent() {
         </div>
       </section>
 
+      <Flythrough variant="imprint" compact />
+
       <section
         className="sec layer-band layer-band--structure py-[120px] px-[52px] max-lg:py-20 max-lg:px-6 max-[480px]:py-16 max-[480px]:px-5 bg-bg2"
         id="about-structure"

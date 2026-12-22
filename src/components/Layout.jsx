@@ -4,6 +4,7 @@ import { Cursor } from './Cursor';
 import { Footer } from './Footer';
 import { Navbar } from './Navbar';
 import { PageTransition } from './PageTransition';
+import { HeroSignals } from './ui/HeroSignals';
 import { useLang } from '../context/LangContext';
 import {
   useFormI18n,
@@ -56,10 +57,10 @@ function useMagneticButtons(pathname) {
         const r = btn.getBoundingClientRect();
         const x = (e.clientX - r.left - r.width / 2) * 0.28;
         const y = (e.clientY - r.top - r.height / 2) * 0.28;
-        gsap.to(btn, { x, y, duration: 0.4, ease: 'power3.out', overwrite: true });
+        gsap.to(btn, { x, y, duration: 0.4, ease: 'power3.out', overwrite: 'auto' });
       };
       const onLeave = () => {
-        gsap.to(btn, { x: 0, y: 0, duration: 0.55, ease: 'power3.out', overwrite: true });
+        gsap.to(btn, { x: 0, y: 0, duration: 0.55, ease: 'power3.out', overwrite: 'auto' });
       };
       btn.addEventListener('mousemove', onMove);
       btn.addEventListener('mouseleave', onLeave);
@@ -180,6 +181,7 @@ export function Layout() {
       <PageTransition>
         <Outlet />
       </PageTransition>
+      <HeroSignals pathname={pathname} />
       <Footer />
     </>
   );

@@ -5,6 +5,7 @@ import { Flythrough } from "../../components/Flythrough";
 import { TickerBar } from "../../components/TickerBar";
 import { BOARD_LEADERS, BOARD_REST } from "../../data/leadership";
 import { DigitalTypeQuiz } from "../../components/sections/DigitalTypeQuiz";
+import { TOTAL_QUESTIONS } from "../../data/digitalTypeQuiz";
 import { NewsCard } from "../../components/sections/NewsCard";
 import { RunRegisterCta, RunRegisterFrame } from "../../components/ui/RunRegisterCta";
 import { NEWS } from "../../data/news";
@@ -239,43 +240,57 @@ export function HomePageContent() {
         </div>
       </section>
 
+      <Flythrough variant="pulse" compact />
+
       <section
-        className="sec py-[120px] px-[52px] max-lg:py-20 max-lg:px-6 max-[480px]:py-16 max-[480px]:px-5 bg-bg"
+        className="sec relative isolate scroll-mt-16 overflow-hidden bg-dark !py-20 max-lg:!py-16 max-sm:!py-12"
         id="digital-type"
+        aria-labelledby="digital-type-title"
       >
-        <div className="inner max-w-[1300px] mx-auto">
-          <div className="grid grid-cols-1 items-center gap-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,400px)] lg:gap-20">
-            <div className="section-head rev">
-              <span className="section-label">
+        <div className="dtq-grid pointer-events-none absolute inset-0 -z-10" aria-hidden="true" />
+        <div className="mx-auto grid max-w-[1200px] items-center gap-9 max-lg:max-w-[560px] lg:grid-cols-[1.1fr_1fr] lg:gap-16">
+          <div>
+            <div className="section-head rev !mb-0">
+              <span className="section-label !text-[#83a6ff]">
                 <span className="cs">Mini kvíz</span>
                 <span className="en">Mini quiz</span>
               </span>
-              <h2 className="section-title italic">
+              <h2 className="section-title !text-bg [&_em]:!text-[#83a6ff]" id="digital-type-title">
                 <span className="cs">
-                  Jaký je tvůj digitální typ? <em>Zjisti to za minutu.</em>
+                  Jaký je tvůj<br /><em>digitální typ?</em>
                 </span>
                 <span className="en">
-                  What is your digital type? <em>Find out in a minute.</em>
+                  What’s your<br /><em>digital type?</em>
                 </span>
               </h2>
-              <p className="mt-8 max-w-[460px] text-[15px] leading-[1.8] font-light text-mid">
+            </div>
+            <div className="rev d1 mt-7 max-sm:mt-5">
+              <p className="max-w-[440px] text-lg leading-relaxed text-bg/85 max-sm:text-base">
                 <span className="cs">
-                  Devět krátkých otázek přímo na displeji. Nic se neukládá
-                  ani neodesílá, vše se počítá jen ve tvém prohlížeči.
+                  Kdo má navrch – ty, nebo tvůj telefon? Zjisti, kdy po něm
+                  saháš ze zvyku a kolik dní ročně na něm strávíš.
                 </span>
                 <span className="en">
-                  Nine short questions right on the display. Nothing is saved
-                  or sent, everything is calculated in your browser only.
+                  Who’s in control – you or your phone? Find out when you reach
+                  for it out of habit and how many days a year you spend on it.
                 </span>
               </p>
-              <p className="mt-6 max-w-[460px] font-mono text-[11px] leading-[1.7] tracking-[0.3px] text-mid">
-                <span className="cs">Nejde o lékařský test, jen o rychlé zamyšlení.</span>
-                <span className="en">This is not a medical test, just a quick moment of reflection.</span>
+              <div className="mt-8 flex items-center gap-3 font-mono text-sm text-bg max-sm:mt-5">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" className="text-[#83a6ff]">
+                  <circle cx="12" cy="12" r="9" /><path d="M12 6v6l4 2" />
+                </svg>
+                <span className="cs">1 minuta</span><span className="en">1 minute</span>
+                <span aria-hidden="true" className="h-3 w-px bg-bg/30" />
+                <span className="cs">{TOTAL_QUESTIONS} otázek</span><span className="en">{TOTAL_QUESTIONS} questions</span>
+              </div>
+              <p className="mt-4 text-sm leading-relaxed text-bg/65">
+                <span className="cs">Pro zamyšlení, ne pro lékařskou diagnózu.</span>
+                <span className="en">For reflection, not a medical diagnosis.</span>
               </p>
             </div>
-            <div className="rev d2">
-              <DigitalTypeQuiz />
-            </div>
+          </div>
+          <div className="rev d2 relative isolate">
+            <DigitalTypeQuiz />
           </div>
         </div>
       </section>
@@ -621,18 +636,18 @@ export function HomePageContent() {
             </div>
             <div className="relative h-[380px] max-[640px]:h-[280px] overflow-hidden group">
               <img
-                src="/photos/hero.webp"
-                alt="Prezentace CTRL Europe"
-                className="strip-img absolute left-0 top-[-7%] w-full h-[114%] object-cover object-[center_30%] transition-[scale] duration-700 group-hover:scale-105"
+                src="/photos/news/innoforum/stanek-tym.webp"
+                alt="Tým CTRL Europe u stánku na InnoForu"
+                className="strip-img absolute left-0 top-[-7%] w-full h-[114%] object-cover object-[center_28%] transition-[scale] duration-700 group-hover:scale-105"
                 loading="lazy"
                 decoding="async"
               />
             </div>
             <div className="relative h-[380px] max-[640px]:h-[280px] overflow-hidden group">
               <img
-                src="/photos/member-heart.webp"
-                alt="Rozhovor členů CTRL"
-                className="strip-img absolute left-0 top-[-7%] w-full h-[114%] object-cover object-[32%_center] transition-[scale] duration-700 group-hover:scale-105"
+                src="/photos/news/dnyai/prednaska-otazky.webp"
+                alt="Přednáška CTRL: Díky. Otázky?"
+                className="strip-img absolute left-0 top-[-7%] w-full h-[114%] object-cover object-[center_38%] transition-[scale] duration-700 group-hover:scale-105"
                 loading="lazy"
                 decoding="async"
               />
@@ -816,6 +831,8 @@ export function HomePageContent() {
           </div>
         </div>
       </section>
+
+      <Flythrough variant="junction" compact />
 
       <section
         id="join"
