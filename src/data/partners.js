@@ -1,6 +1,6 @@
 export const SPONSORS = [];
 
-export const PARTNER_ORGS = [
+export const PATRONAGES = [
   {
     id: 'brno',
     name: 'Město Brno',
@@ -15,9 +15,15 @@ export const PARTNER_ORGS = [
     id: 'jmk',
     name: 'Jihomoravský kraj',
     nameEn: 'South Moravian Region',
+    note: 'Záštitu na CTRL Day udělil hejtman Jihomoravského kraje Jan Grolich',
+    noteEn:
+      'Patronage of CTRL Day was granted by Jan Grolich, Governor of the South Moravian Region',
     logo: '/partners/jmk.png',
     href: 'https://www.kr-jihomoravsky.cz/',
   },
+];
+
+export const PARTNER_ORGS = [
   {
     id: 'sic',
     name: 'Středočeské inovační centrum',

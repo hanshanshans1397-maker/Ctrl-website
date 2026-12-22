@@ -1,7 +1,7 @@
 import { Fragment } from "react";
-import { PARTNER_ORGS, PAST_PARTNERS } from "../data/partners";
+import { PARTNER_ORGS, PAST_PARTNERS, PATRONAGES } from "../data/partners";
 
-const TICKER_ORGS = [...PARTNER_ORGS, ...PAST_PARTNERS];
+const TICKER_ORGS = [...PATRONAGES, ...PARTNER_ORGS, ...PAST_PARTNERS];
 
 const ITEM =
   "ticker-item font-mono text-[11px] font-normal tracking-[2px] uppercase text-mid px-12 max-sm:px-5 whitespace-nowrap shrink-0 flex items-center gap-12";
